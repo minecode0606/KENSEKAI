@@ -1,0 +1,2279 @@
+[
+  {
+    "ID": "00000906",
+    "text": "동아리연합회 면접을 마치고 합격 소식을 들은 나는 담당 선배 배정을 기다리고 있었다.",
+    "role": "내레이션",
+    "character_figure": null,
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000907",
+    "before": "00000905"
+  },
+  {
+    "ID": "00000907",
+    "text": "신입생 친구, 아까 합격 소식 듣고 정말 좋아하는 것 같던데요?",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000908",
+    "before": "00000906"
+  },
+  {
+    "ID": "00000908",
+    "text": "그러게! 표정이 완전 밝아졌어!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000909",
+    "before": "00000907"
+  },
+  {
+    "ID": "00000909",
+    "text": "새로운 활동을 즐겁게 받아들이는 것 같아서 보기 좋네요.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000910",
+    "before": "00000908"
+  },
+  {
+    "ID": "00000910",
+    "text": "언니! 그러면 우리랑 같이 부스 운영하면 되겠다!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000911",
+    "before": "00000909"
+  },
+  {
+    "ID": "00000911",
+    "text": "음… 좋은 생각인데?",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000912",
+    "before": "00000910"
+  },
+  {
+    "ID": "00000912",
+    "text": "저희가 이번에 학생들이 즐겁게 참여할 수 있는 체험 부스를 준비하고 있거든요.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000913",
+    "before": "00000911"
+  },
+  {
+    "ID": "00000913",
+    "text": "이렇게 에너지 넘치는 신입생이 있으면 완전 재미있을 것 같아!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000914",
+    "before": "00000912"
+  },
+  {
+    "ID": "00000914",
+    "text": "그러면 저랑 소은이가 담당하는 팀으로 배정할게요.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/thinking.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000915",
+    "before": "00000913"
+  },
+  {
+    "ID": "00000915",
+    "text": "환원제 담당 선배로 한서윤, 정소은이 배정되었습니다.",
+    "role": "시스템",
+    "character_figure": "assets/character/han_seo_yoon/thinking.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": [
+      "00000916",
+      "00000922"
+    ],
+    "before": "00000914",
+    "event": "conditional_branch",
+    "condition_variable": "campus_tour_emotion",
+    "condition_next": {
+      "happy": "00000916",
+      "sad": "00000922",
+      "anxious": "00000922"
+    }
+  },
+  {
+    "ID": "00000916",
+    "text": "어? 또 두 선배님이랑 함께하는 건가요?",
+    "role": "나",
+    "character_figure": "assets/character/han_seo_yoon/thinking.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000917",
+    "before": "00000915"
+  },
+  {
+    "ID": "00000917",
+    "text": "우와! 우리 또 만났네?",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000918",
+    "before": "00000916"
+  },
+  {
+    "ID": "00000918",
+    "text": "이 정도면 운명 아니야?",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000919",
+    "before": "00000917"
+  },
+  {
+    "ID": "00000919",
+    "text": "후후, 캠퍼스 투어에 이어서 축제까지 함께하게 됐네요.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000920",
+    "before": "00000918"
+  },
+  {
+    "ID": "00000920",
+    "text": "앞으로도 잘 부탁드립니다!",
+    "role": "나",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000921",
+    "before": "00000919"
+  },
+  {
+    "ID": "00000921",
+    "text": "좋아! 이번에는 진짜 잊지 못할 추억을 만들어보자고!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000936",
+    "before": "00000920"
+  },
+  {
+    "ID": "00000922",
+    "text": "그러고 보니 아침에 시험 감독할 때 만났었죠?",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000923",
+    "before": "00000915"
+  },
+  {
+    "ID": "00000923",
+    "text": "제대로 이야기해 볼 기회는 없었던 것 같네요.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000924",
+    "before": "00000922"
+  },
+  {
+    "ID": "00000924",
+    "text": "다시 소개할게요. 에너지 AI 연구실에서 연구하고 있는 한서윤이에요.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/greeting.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000925",
+    "before": "00000923"
+  },
+  {
+    "ID": "00000925",
+    "text": "나는 밴드 동아리 반디의 메인 보컬! 정소은이야!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/greeting.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000926",
+    "before": "00000924"
+  },
+  {
+    "ID": "00000926",
+    "text": "아까 면접에서는 나름 진지하게 질문했는데, 평소에는 그렇게 어려운 사람 아니니까 편하게 대해줘!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000927",
+    "before": "00000925"
+  },
+  {
+    "ID": "00000927",
+    "text": "아, 네! 잘 부탁드립니다!",
+    "role": "나",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000928",
+    "before": "00000926"
+  },
+  {
+    "ID": "00000928",
+    "text": "너무 딱딱한 거 아니야? 이제 우리 같은 팀인데!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000929",
+    "before": "00000927"
+  },
+  {
+    "ID": "00000929",
+    "text": "자, 친해지는 의미에서 하이파이브!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000930",
+    "before": "00000928"
+  },
+  {
+    "ID": "00000930",
+    "text": "짝!",
+    "role": "시스템",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000931",
+    "before": "00000929"
+  },
+  {
+    "ID": "00000931",
+    "text": "좋아! 이제 우리 친구야!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000932",
+    "before": "00000930"
+  },
+  {
+    "ID": "00000932",
+    "text": "소은이는 원래 사람들과 금방 친해지는 편이에요.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000933",
+    "before": "00000931"
+  },
+  {
+    "ID": "00000933",
+    "text": "정말 그러신 것 같네요.",
+    "role": "나",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000934",
+    "before": "00000932"
+  },
+  {
+    "ID": "00000934",
+    "text": "헤헤, 칭찬으로 받아들일게!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000935",
+    "before": "00000933"
+  },
+  {
+    "ID": "00000935",
+    "text": "앞으로 함께할 일이 많을 테니까 천천히 친해져 봐요.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000936",
+    "before": "00000934"
+  },
+  {
+    "ID": "00000936",
+    "text": "그러면 이제 본격적으로 축제 준비를 시작해 볼까요?",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000937",
+    "before": [
+      "00000921",
+      "00000935"
+    ]
+  },
+  {
+    "ID": "00000937",
+    "text": "환원제 준비위원회, 출발!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000938",
+    "before": "00000936"
+  },
+  {
+    "ID": "00000938",
+    "text": "오오!",
+    "role": "나",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000939",
+    "before": "00000937"
+  },
+  {
+    "ID": "00000939",
+    "text": "그렇게 나는 두 선배와 함께 대학 생활의 첫 축제를 준비하게 되었다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000940",
+    "before": "00000938"
+  },
+  {
+    "ID": "00000940",
+    "text": "며칠 후, 우리는 환원제 부스 기획을 위해 동아리실에 모였다.",
+    "role": "내레이션",
+    "character_figure": null,
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000941",
+    "before": "00000939"
+  },
+  {
+    "ID": "00000941",
+    "text": "자! 오늘의 목표는 세상에서 제일 재미있는 부스를 만드는 것!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000942",
+    "before": "00000940"
+  },
+  {
+    "ID": "00000942",
+    "text": "그리고 주어진 예산 안에서 만드는 것.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/thinking.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000943",
+    "before": "00000941"
+  },
+  {
+    "ID": "00000943",
+    "text": "으으… 언니는 낭만이 없어.",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/flustered.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000944",
+    "before": "00000942"
+  },
+  {
+    "ID": "00000944",
+    "text": "예산을 초과하면 소은이가 부족한 돈을 내줄 거야?",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/thinking.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000945",
+    "before": "00000943"
+  },
+  {
+    "ID": "00000945",
+    "text": "현실적인 축제를 만들어 봅시다!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/flustered.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000946",
+    "before": "00000944"
+  },
+  {
+    "ID": "00000946",
+    "text": "하하하!",
+    "role": "나",
+    "character_figure": "assets/character/jung_so_eun/flustered.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000947",
+    "before": "00000945"
+  },
+  {
+    "ID": "00000947",
+    "text": "일단 누구나 부담 없이 참여할 수 있는 게임 부스를 생각하고 있어요.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000948",
+    "before": "00000946"
+  },
+  {
+    "ID": "00000948",
+    "text": "게임에 성공하면 상품도 주고, 사진도 찍고!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000949",
+    "before": "00000947"
+  },
+  {
+    "ID": "00000949",
+    "text": "사람들이 우리 부스 앞에 줄을 쫙 서는 거지!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000950",
+    "before": "00000948"
+  },
+  {
+    "ID": "00000950",
+    "text": "에너지공대니까 에너지랑 관련된 게임은 어떨까요?",
+    "role": "나",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000951",
+    "before": "00000949"
+  },
+  {
+    "ID": "00000951",
+    "text": "오! 좋은 생각인데요?",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000952",
+    "before": "00000950"
+  },
+  {
+    "ID": "00000952",
+    "text": "간단한 에너지 퀴즈와 미니게임을 결합하면 재미와 교육적인 요소를 모두 챙길 수 있겠어요.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000953",
+    "before": "00000951"
+  },
+  {
+    "ID": "00000953",
+    "text": "그럼 부스 이름은?",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/thinking.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000954",
+    "before": "00000952"
+  },
+  {
+    "ID": "00000954",
+    "text": "① 에너지 충전소\n② 켄텍 에너지 챌린지\n③ 미녀 선배들과 함께하는 에너지 체험",
+    "role": "선택지",
+    "character_figure": "assets/character/jung_so_eun/thinking.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": [
+      "00000955",
+      "00000957",
+      "00000959"
+    ],
+    "before": "00000953"
+  },
+  {
+    "ID": "00000955",
+    "text": "에너지 충전소라… 친근하고 기억하기도 쉽네요.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000956",
+    "before": "00000954"
+  },
+  {
+    "ID": "00000956",
+    "text": "우리 부스에 오면 행복 에너지까지 충전해 드립니다!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000964",
+    "before": "00000955"
+  },
+  {
+    "ID": "00000957",
+    "text": "오! 뭔가 대회 이름 같아서 멋있는데?",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000958",
+    "before": "00000954"
+  },
+  {
+    "ID": "00000958",
+    "text": "참가자들의 점수를 기록해서 순위를 매겨도 재미있겠어요.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000964",
+    "before": "00000957"
+  },
+  {
+    "ID": "00000959",
+    "text": "푸흡! 잠깐만!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/surprised.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000960",
+    "before": "00000954"
+  },
+  {
+    "ID": "00000960",
+    "text": "어머… 신입생 친구, 꽤 대담하네요?",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/flustered.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000961",
+    "before": "00000959"
+  },
+  {
+    "ID": "00000961",
+    "text": "아, 아무래도 홍보 효과가 좋을 것 같아서…",
+    "role": "나",
+    "character_figure": "assets/character/han_seo_yoon/flustered.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000962",
+    "before": "00000960"
+  },
+  {
+    "ID": "00000962",
+    "text": "뭐야~ 우리 예쁘다는 거야?",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000963",
+    "before": "00000961"
+  },
+  {
+    "ID": "00000963",
+    "text": "후후, 기분은 좋지만 부스 이름은 다시 생각해 보도록 해요.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000964",
+    "before": "00000962"
+  },
+  {
+    "ID": "00000964",
+    "text": "그러면 게임 기획은 어느 정도 정리됐고, 이제 필요한 물품을 정리해 볼까요?",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/thinking.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000965",
+    "before": [
+      "00000956",
+      "00000958",
+      "00000963"
+    ]
+  },
+  {
+    "ID": "00000965",
+    "text": "상품은 맛있는 걸로 하자! 초콜릿이랑 사탕이랑 젤리랑…",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000966",
+    "before": "00000964"
+  },
+  {
+    "ID": "00000966",
+    "text": "소은아, 네가 먹고 싶은 것만 고르는 거 아니지?",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/thinking.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000967",
+    "before": "00000965"
+  },
+  {
+    "ID": "00000967",
+    "text": "들켰다!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/flustered.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000968",
+    "before": "00000966"
+  },
+  {
+    "ID": "00000968",
+    "text": "진지한 기획 회의가 될 줄 알았지만, 동아리실에는 웃음소리가 끊이지 않았다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/jung_so_eun/flustered.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000969",
+    "before": "00000967"
+  },
+  {
+    "ID": "00000969",
+    "text": "부스 운영에 필요한 물품을 구매하기 위해 우리는 학교 밖으로 나왔다.",
+    "role": "내레이션",
+    "character_figure": null,
+    "background": "assets/background/store.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000970",
+    "before": "00000968"
+  },
+  {
+    "ID": "00000970",
+    "text": "오랜만에 학교 밖으로 나오니까 완전 신난다!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/store.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000971",
+    "before": "00000969"
+  },
+  {
+    "ID": "00000971",
+    "text": "놀러 나온 게 아니라 축제 물품을 사러 나온 거야.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/store.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000972",
+    "before": "00000970"
+  },
+  {
+    "ID": "00000972",
+    "text": "장도 보고, 맛있는 것도 먹고, 같이 돌아다니면 그게 데이트지!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/store.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000973",
+    "before": "00000971"
+  },
+  {
+    "ID": "00000973",
+    "text": "데, 데이트요?",
+    "role": "나",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/store.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000974",
+    "before": "00000972"
+  },
+  {
+    "ID": "00000974",
+    "text": "왜? 나랑 데이트하기 싫어?",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/store.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000975",
+    "before": "00000973"
+  },
+  {
+    "ID": "00000975",
+    "text": "어머, 저는 제외되는 건가요?",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/store.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000976",
+    "before": "00000974"
+  },
+  {
+    "ID": "00000976",
+    "text": "아, 아니요! 두 분 다 좋습니다!",
+    "role": "나",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/store.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000977",
+    "before": "00000975"
+  },
+  {
+    "ID": "00000977",
+    "text": "오오오! 들었어, 언니?",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/store.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000978",
+    "before": "00000976"
+  },
+  {
+    "ID": "00000978",
+    "text": "후후, 욕심이 많은 후배네요.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/store.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000979",
+    "before": "00000977"
+  },
+  {
+    "ID": "00000979",
+    "text": "…말려들었다.",
+    "role": "나",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/store.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000980",
+    "before": "00000978"
+  },
+  {
+    "ID": "00000980",
+    "text": "우리는 문구점에 도착해 부스에 필요한 장식품과 게임 물품들을 골랐다.",
+    "role": "내레이션",
+    "character_figure": null,
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000981",
+    "before": "00000979"
+  },
+  {
+    "ID": "00000981",
+    "text": "이것 봐! 이 머리띠 완전 귀엽지 않아?",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000982",
+    "before": "00000980"
+  },
+  {
+    "ID": "00000982",
+    "text": "소은 선배가 토끼 귀 머리띠를 착용했다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000983",
+    "before": "00000981"
+  },
+  {
+    "ID": "00000983",
+    "text": "짠! 어때?",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000984",
+    "before": "00000982"
+  },
+  {
+    "ID": "00000984",
+    "text": "잘 어울리시는데요?",
+    "role": "나",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000985",
+    "before": "00000983"
+  },
+  {
+    "ID": "00000985",
+    "text": "헤헤, 역시 보는 눈이 있네!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000986",
+    "before": "00000984"
+  },
+  {
+    "ID": "00000986",
+    "text": "그러면 저도 하나 써볼까요?",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000987",
+    "before": "00000985"
+  },
+  {
+    "ID": "00000987",
+    "text": "서윤 선배는 고양이 귀 머리띠를 머리에 올렸다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000988",
+    "before": "00000986"
+  },
+  {
+    "ID": "00000988",
+    "text": "후후, 어떠세요?",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000989",
+    "before": "00000987"
+  },
+  {
+    "ID": "00000989",
+    "text": "① 소은 선배가 더 귀여워요.\n② 서윤 선배가 더 귀여워요.\n③ 두 분 다 너무 귀여운데요?",
+    "role": "선택지",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": [
+      "00000990",
+      "00000993",
+      "00000996"
+    ],
+    "before": "00000988"
+  },
+  {
+    "ID": "00000990",
+    "text": "야호! 소은이 승리!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000991",
+    "before": "00000989"
+  },
+  {
+    "ID": "00000991",
+    "text": "역시 우리 신입생이라니까!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000992",
+    "before": "00000990"
+  },
+  {
+    "ID": "00000992",
+    "text": "어머, 조금 분발해야겠네요.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000999",
+    "before": "00000991"
+  },
+  {
+    "ID": "00000993",
+    "text": "어머… 대학원생한테 귀엽다는 말을 들으니 조금 부끄럽네요.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/flustered.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000994",
+    "before": "00000989"
+  },
+  {
+    "ID": "00000994",
+    "text": "으아아! 내 토끼 귀가 졌어!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/flustered.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000995",
+    "before": "00000993"
+  },
+  {
+    "ID": "00000995",
+    "text": "후후, 오늘은 제가 이겼네요.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000999",
+    "before": "00000994"
+  },
+  {
+    "ID": "00000996",
+    "text": "에이~ 그렇게 대답하면 반칙이지!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000997",
+    "before": "00000989"
+  },
+  {
+    "ID": "00000997",
+    "text": "그래도 꽤 기분 좋은 대답인데요?",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000998",
+    "before": "00000996"
+  },
+  {
+    "ID": "00000998",
+    "text": "인정! 이번에는 봐줄게!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000999",
+    "before": "00000997"
+  },
+  {
+    "ID": "00000999",
+    "text": "필요한 물품을 구매하고 밖으로 나오자 맛있는 냄새가 풍겨왔다.",
+    "role": "내레이션",
+    "character_figure": null,
+    "background": "assets/background/store.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001000",
+    "before": [
+      "00000992",
+      "00000995",
+      "00000998"
+    ]
+  },
+  {
+    "ID": "00001000",
+    "text": "언니! 저기 붕어빵!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/store.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001001",
+    "before": "00000999"
+  },
+  {
+    "ID": "00001001",
+    "text": "아까 점심 먹지 않았어?",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/thinking.png",
+    "background": "assets/background/store.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001002",
+    "before": "00001000"
+  },
+  {
+    "ID": "00001002",
+    "text": "붕어빵은 다른 위장에 들어가거든!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/store.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001003",
+    "before": "00001001"
+  },
+  {
+    "ID": "00001003",
+    "text": "저도 조금 먹고 싶긴 하네요.",
+    "role": "나",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/store.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001004",
+    "before": "00001002"
+  },
+  {
+    "ID": "00001004",
+    "text": "후후, 그러면 잠깐 쉬었다 갈까요?",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/store.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001005",
+    "before": "00001003"
+  },
+  {
+    "ID": "00001005",
+    "text": "우리는 붕어빵을 나눠 먹으며 거리를 걸었다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/store.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001006",
+    "before": "00001004"
+  },
+  {
+    "ID": "00001006",
+    "text": "앗, 뜨거워!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/surprised.png",
+    "background": "assets/background/store.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001007",
+    "before": "00001005"
+  },
+  {
+    "ID": "00001007",
+    "text": "천천히 먹으라니까.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/store.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001008",
+    "before": "00001006"
+  },
+  {
+    "ID": "00001008",
+    "text": "신입생아, 이거 하나 먹어봐! 완전 맛있어!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/store.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001009",
+    "before": "00001007"
+  },
+  {
+    "ID": "00001009",
+    "text": "감사합니다!",
+    "role": "나",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/store.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001010",
+    "before": "00001008"
+  },
+  {
+    "ID": "00001010",
+    "text": "입가에 조금 묻었어요. 잠시만요.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/store.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001011",
+    "before": "00001009"
+  },
+  {
+    "ID": "00001011",
+    "text": "서윤 선배가 휴지를 건네주었다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/store.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001012",
+    "before": "00001010"
+  },
+  {
+    "ID": "00001012",
+    "text": "자, 이제 괜찮네요.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/store.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001013",
+    "before": "00001011"
+  },
+  {
+    "ID": "00001013",
+    "text": "오오~ 언니, 자연스러운데?",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/store.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001014",
+    "before": "00001012"
+  },
+  {
+    "ID": "00001014",
+    "text": "무, 무슨 소리야?",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/flustered.png",
+    "background": "assets/background/store.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001015",
+    "before": "00001013"
+  },
+  {
+    "ID": "00001015",
+    "text": "……",
+    "role": "나",
+    "character_figure": "assets/character/han_seo_yoon/flustered.png",
+    "background": "assets/background/store.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001016",
+    "before": "00001014"
+  },
+  {
+    "ID": "00001016",
+    "text": "평범하게 물품을 사러 나온 날이었는데, 왠지 평범하지 않은 하루가 되어가고 있었다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/han_seo_yoon/flustered.png",
+    "background": "assets/background/store.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001017",
+    "before": "00001015"
+  },
+  {
+    "ID": "00001017",
+    "text": "학교로 돌아온 우리는 부스 홍보에 사용할 포스터를 제작하기 시작했다.",
+    "role": "내레이션",
+    "character_figure": null,
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001018",
+    "before": "00001016"
+  },
+  {
+    "ID": "00001018",
+    "text": "부스 이름은 여기에 넣고, 게임 참여 방법은 아래에 정리하면 되겠네요.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/thinking.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001019",
+    "before": "00001017"
+  },
+  {
+    "ID": "00001019",
+    "text": "잠깐! 너무 평범해!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/surprised.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001020",
+    "before": "00001018"
+  },
+  {
+    "ID": "00001020",
+    "text": "사람들의 시선을 확 끌어야 한다고!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001021",
+    "before": "00001019"
+  },
+  {
+    "ID": "00001021",
+    "text": "그러면 어떤 디자인이 좋을까요?",
+    "role": "나",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001022",
+    "before": "00001020"
+  },
+  {
+    "ID": "00001022",
+    "text": "우리 셋의 사진을 넣는 거야!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001023",
+    "before": "00001021"
+  },
+  {
+    "ID": "00001023",
+    "text": "부스 홍보 포스터에 우리 사진을?",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/surprised.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001024",
+    "before": "00001022"
+  },
+  {
+    "ID": "00001024",
+    "text": "응! 신입생 친구가 가운데 서고 우리 둘이 양옆에 서는 거지!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001025",
+    "before": "00001023"
+  },
+  {
+    "ID": "00001025",
+    "text": "완전 아이돌 그룹 같겠다!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001026",
+    "before": "00001024"
+  },
+  {
+    "ID": "00001026",
+    "text": "제가 센터인가요?",
+    "role": "나",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001027",
+    "before": "00001025"
+  },
+  {
+    "ID": "00001027",
+    "text": "당연하지!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001028",
+    "before": "00001026"
+  },
+  {
+    "ID": "00001028",
+    "text": "후후, 재미있겠네요. 한번 찍어볼까요?",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001029",
+    "before": "00001027"
+  },
+  {
+    "ID": "00001029",
+    "text": "소은 선배는 휴대전화를 세워두고 카메라 타이머를 설정했다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001030",
+    "before": "00001028"
+  },
+  {
+    "ID": "00001030",
+    "text": "자! 다들 가까이 붙어!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001031",
+    "before": "00001029"
+  },
+  {
+    "ID": "00001031",
+    "text": "두 선배가 내 양옆으로 다가왔다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001032",
+    "before": "00001030"
+  },
+  {
+    "ID": "00001032",
+    "text": "너무 가까운 거 아닌가요?",
+    "role": "나",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001033",
+    "before": "00001031"
+  },
+  {
+    "ID": "00001033",
+    "text": "사진은 원래 가까이서 찍어야 예쁘게 나온다고!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001034",
+    "before": "00001032"
+  },
+  {
+    "ID": "00001034",
+    "text": "자, 신입생 친구도 웃어야죠.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001035",
+    "before": "00001033"
+  },
+  {
+    "ID": "00001035",
+    "text": "하나! 둘! 셋!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001036",
+    "before": "00001034"
+  },
+  {
+    "ID": "00001036",
+    "text": "찰칵!",
+    "role": "시스템",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001037",
+    "before": "00001035"
+  },
+  {
+    "ID": "00001037",
+    "text": "우와! 완전 잘 나왔어!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001038",
+    "before": "00001036"
+  },
+  {
+    "ID": "00001038",
+    "text": "정말 즐거워 보이네요.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001039",
+    "before": "00001037"
+  },
+  {
+    "ID": "00001039",
+    "text": "우리 이 사진 단체 채팅방 프로필로 하자!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001040",
+    "before": "00001038"
+  },
+  {
+    "ID": "00001040",
+    "text": "단체 채팅방도 만들어요?",
+    "role": "나",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001041",
+    "before": "00001039"
+  },
+  {
+    "ID": "00001041",
+    "text": "당연하지! 앞으로 매일 연락해야 하는데!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001042",
+    "before": "00001040"
+  },
+  {
+    "ID": "00001042",
+    "text": "환원제 준비팀 단체 채팅방에 초대되었습니다.",
+    "role": "시스템",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001043",
+    "before": "00001041"
+  },
+  {
+    "ID": "00001043",
+    "text": "앞으로 축제 관련 연락은 여기로 하면 돼요.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001044",
+    "before": "00001042"
+  },
+  {
+    "ID": "00001044",
+    "text": "축제랑 관련 없는 연락도 환영!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001045",
+    "before": "00001043"
+  },
+  {
+    "ID": "00001045",
+    "text": "어느새 우리는 단순히 축제를 준비하는 팀원 이상의 관계가 되어가고 있었다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/studentroom.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001046",
+    "before": "00001044"
+  },
+  {
+    "ID": "00001046",
+    "text": "시간이 흘러 어느덧 환원제 전날이 되었다.",
+    "role": "내레이션",
+    "character_figure": null,
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001047",
+    "before": "00001045"
+  },
+  {
+    "ID": "00001047",
+    "text": "늦은 시간까지 우리는 부스 장식과 게임 물품을 준비하고 있었다.",
+    "role": "내레이션",
+    "character_figure": null,
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001048",
+    "before": "00001046"
+  },
+  {
+    "ID": "00001048",
+    "text": "후우… 이제 거의 다 끝났네요.",
+    "role": "나",
+    "character_figure": null,
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001049",
+    "before": "00001047"
+  },
+  {
+    "ID": "00001049",
+    "text": "그러게요. 처음 기획했던 게 이렇게 실제로 만들어지니까 신기하네요.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/thinking.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001050",
+    "before": "00001048"
+  },
+  {
+    "ID": "00001050",
+    "text": "내일이면 드디어 축제다아아!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001051",
+    "before": "00001049"
+  },
+  {
+    "ID": "00001051",
+    "text": "아, 너무 기대돼서 오늘 잠 못 자면 어떡하지?",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/thinking.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001052",
+    "before": "00001050"
+  },
+  {
+    "ID": "00001052",
+    "text": "그러다가 내일 지각하면 안 된다?",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/thinking.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001053",
+    "before": "00001051"
+  },
+  {
+    "ID": "00001053",
+    "text": "알람 열 개 맞춰놓을 거야!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001054",
+    "before": "00001052"
+  },
+  {
+    "ID": "00001054",
+    "text": "하하하!",
+    "role": "나",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001055",
+    "before": "00001053"
+  },
+  {
+    "ID": "00001055",
+    "text": "마지막 장식을 붙이고 나자 제법 그럴듯한 부스가 완성되었다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001056",
+    "before": "00001054"
+  },
+  {
+    "ID": "00001056",
+    "text": "신입생 친구, 정말 열심히 해줬네요.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001057",
+    "before": "00001055"
+  },
+  {
+    "ID": "00001057",
+    "text": "처음 하는 일이라 어려웠을 텐데 고마워요.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001058",
+    "before": "00001056"
+  },
+  {
+    "ID": "00001058",
+    "text": "맞아! 너 없었으면 준비하면서 이렇게 재미있지도 않았을걸?",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001059",
+    "before": "00001057"
+  },
+  {
+    "ID": "00001059",
+    "text": "저도 두 선배님이랑 준비해서 정말 재미있었어요.",
+    "role": "나",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001060",
+    "before": "00001058"
+  },
+  {
+    "ID": "00001060",
+    "text": "근데 내일 축제가 끝나면 우리 이제 뭐 하지?",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/thinking.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001061",
+    "before": "00001059"
+  },
+  {
+    "ID": "00001061",
+    "text": "그러게. 부스 준비도 끝나겠네.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/thinking.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001062",
+    "before": "00001060"
+  },
+  {
+    "ID": "00001062",
+    "text": "에이, 그래도 계속 같이 놀 거지?",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001063",
+    "before": "00001061"
+  },
+  {
+    "ID": "00001063",
+    "text": "① 당연하죠! 다음에도 같이 놀아요.\n② 다음에는 축제 말고 진짜 데이트해요.",
+    "role": "선택지",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": [
+      "00001064",
+      "00001067"
+    ],
+    "before": "00001062"
+  },
+  {
+    "ID": "00001064",
+    "text": "약속한 거다!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001065",
+    "before": "00001063"
+  },
+  {
+    "ID": "00001065",
+    "text": "다음에는 내가 재미있는 곳으로 데려가 줄게!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001066",
+    "before": "00001064"
+  },
+  {
+    "ID": "00001066",
+    "text": "저도 시간 맞춰서 함께할게요.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001073",
+    "before": "00001065"
+  },
+  {
+    "ID": "00001067",
+    "text": "…어?",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/surprised.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001068",
+    "before": "00001063"
+  },
+  {
+    "ID": "00001068",
+    "text": "어머?",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/surprised.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001069",
+    "before": "00001067"
+  },
+  {
+    "ID": "00001069",
+    "text": "아, 그게…",
+    "role": "나",
+    "character_figure": "assets/character/han_seo_yoon/surprised.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001070",
+    "before": "00001068"
+  },
+  {
+    "ID": "00001070",
+    "text": "잠깐만! 그거 진짜 데이트 신청이야?",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/flustered.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001071",
+    "before": "00001069"
+  },
+  {
+    "ID": "00001071",
+    "text": "후후, 축제 끝나고 천천히 생각해 볼까요?",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001072",
+    "before": "00001070"
+  },
+  {
+    "ID": "00001072",
+    "text": "언니! 왜 그렇게 자연스럽게 받아들이는 건데!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/flustered.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001073",
+    "before": "00001071"
+  },
+  {
+    "ID": "00001073",
+    "text": "세 사람은 완성된 부스를 바라보았다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/jung_so_eun/flustered.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001074",
+    "before": [
+      "00001066",
+      "00001072"
+    ]
+  },
+  {
+    "ID": "00001074",
+    "text": "내일은 정말 많은 사람이 찾아왔으면 좋겠네요.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001075",
+    "before": "00001073"
+  },
+  {
+    "ID": "00001075",
+    "text": "걱정 마! 우리가 이렇게 열심히 준비했는데!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/thinking.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001076",
+    "before": "00001074"
+  },
+  {
+    "ID": "00001076",
+    "text": "자, 내일의 성공을 위해 손 모아!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001077",
+    "before": "00001075"
+  },
+  {
+    "ID": "00001077",
+    "text": "소은 선배가 손을 앞으로 내밀었다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001078",
+    "before": "00001076"
+  },
+  {
+    "ID": "00001078",
+    "text": "후후, 좋아.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001079",
+    "before": "00001077"
+  },
+  {
+    "ID": "00001079",
+    "text": "서윤 선배와 나도 그 위에 손을 올렸다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001080",
+    "before": "00001078"
+  },
+  {
+    "ID": "00001080",
+    "text": "하나, 둘, 셋!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001081",
+    "before": "00001079"
+  },
+  {
+    "ID": "00001081",
+    "text": "파이팅!",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001082",
+    "before": "00001080"
+  },
+  {
+    "ID": "00001082",
+    "text": "파이팅!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001083",
+    "before": "00001081"
+  },
+  {
+    "ID": "00001083",
+    "text": "파이팅!",
+    "role": "나",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001084",
+    "before": "00001082"
+  },
+  {
+    "ID": "00001084",
+    "text": "내일이 이렇게 기다려지는 것은 정말 오랜만이었다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001085",
+    "before": "00001083"
+  },
+  {
+    "ID": "00001085",
+    "text": "그리고 마침내 기다리고 기다리던 환원제 당일이 찾아왔다.",
+    "role": "내레이션",
+    "character_figure": null,
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001086",
+    "before": "00001084"
+  },
+  {
+    "ID": "00001086",
+    "text": "캠퍼스 곳곳에는 화려한 장식과 다양한 동아리 부스가 설치되어 있었다.",
+    "role": "내레이션",
+    "character_figure": null,
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001087",
+    "before": "00001085"
+  },
+  {
+    "ID": "00001087",
+    "text": "음악 소리와 학생들의 웃음소리가 캠퍼스를 가득 채웠다.",
+    "role": "내레이션",
+    "character_figure": null,
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001088",
+    "before": "00001086"
+  },
+  {
+    "ID": "00001088",
+    "text": "우와아아! 축제다!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001089",
+    "before": "00001087"
+  },
+  {
+    "ID": "00001089",
+    "text": "소은아, 아직 우리 부스 준비 안 끝났어!",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/thinking.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001090",
+    "before": "00001088"
+  },
+  {
+    "ID": "00001090",
+    "text": "아, 맞다!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/surprised.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001091",
+    "before": "00001089"
+  },
+  {
+    "ID": "00001091",
+    "text": "하하하! 빨리 준비해요!",
+    "role": "나",
+    "character_figure": "assets/character/jung_so_eun/surprised.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001092",
+    "before": "00001090"
+  },
+  {
+    "ID": "00001092",
+    "text": "우리는 마지막으로 부스를 점검하고 상품과 게임 물품을 정리했다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/jung_so_eun/surprised.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001093",
+    "before": "00001091"
+  },
+  {
+    "ID": "00001093",
+    "text": "저는 게임 진행과 점수 기록을 담당할게요.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/thinking.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001094",
+    "before": "00001092"
+  },
+  {
+    "ID": "00001094",
+    "text": "나는 홍보 담당! 사람들 잔뜩 데려올게!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/thinking.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001095",
+    "before": "00001093"
+  },
+  {
+    "ID": "00001095",
+    "text": "신입생 친구는 참가자 안내와 게임 운영을 부탁해요.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001096",
+    "before": "00001094"
+  },
+  {
+    "ID": "00001096",
+    "text": "맡겨만 주세요!",
+    "role": "나",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001097",
+    "before": "00001095"
+  },
+  {
+    "ID": "00001097",
+    "text": "오오! 든든한데?",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001098",
+    "before": "00001096"
+  },
+  {
+    "ID": "00001098",
+    "text": "환원제가 시작되었습니다.",
+    "role": "시스템",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001099",
+    "before": "00001097"
+  },
+  {
+    "ID": "00001099",
+    "text": "여러분~! 여기 한번 들러보세요!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001100",
+    "before": "00001098"
+  },
+  {
+    "ID": "00001100",
+    "text": "재미있는 게임도 하고 상품도 받아 가세요!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001101",
+    "before": "00001099"
+  },
+  {
+    "ID": "00001101",
+    "text": "안녕하세요! 참여 방법은 간단해요.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/greeting.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001102",
+    "before": "00001100"
+  },
+  {
+    "ID": "00001102",
+    "text": "소은 선배의 밝은 목소리에 사람들이 하나둘 부스로 모여들기 시작했다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/han_seo_yoon/greeting.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001103",
+    "before": "00001101"
+  },
+  {
+    "ID": "00001103",
+    "text": "안녕하세요! 게임 참여하시겠어요?",
+    "role": "나",
+    "character_figure": "assets/character/han_seo_yoon/greeting.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001104",
+    "before": "00001102"
+  },
+  {
+    "ID": "00001104",
+    "text": "후후, 첫 손님이네요.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001105",
+    "before": "00001103"
+  },
+  {
+    "ID": "00001105",
+    "text": "좋아! 이대로 환원제 최고의 부스를 만들어보자고!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001106",
+    "before": "00001104"
+  },
+  {
+    "ID": "00001106",
+    "text": "그렇게 세 사람이 함께 준비한 부스의 운영이 시작되었다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001107",
+    "before": "00001105"
+  },
+  {
+    "ID": "00001107",
+    "text": "시간이 지나면서 부스를 찾아오는 학생들이 점점 늘어났다.",
+    "role": "내레이션",
+    "character_figure": null,
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001108",
+    "before": "00001106"
+  },
+  {
+    "ID": "00001108",
+    "text": "다음 참가자 안내 부탁해요!",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001109",
+    "before": "00001107"
+  },
+  {
+    "ID": "00001109",
+    "text": "여기 상품 추가요!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001110",
+    "before": "00001108"
+  },
+  {
+    "ID": "00001110",
+    "text": "네! 바로 갈게요!",
+    "role": "나",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001111",
+    "before": "00001109"
+  },
+  {
+    "ID": "00001111",
+    "text": "생각했던 것보다 해야 할 일이 많았다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001112",
+    "before": "00001110"
+  },
+  {
+    "ID": "00001112",
+    "text": "게임을 설명하고, 상품을 나눠주고, 물품을 정리하다 보니 쉴 틈도 없었다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001113",
+    "before": "00001111"
+  },
+  {
+    "ID": "00001113",
+    "text": "신입생아! 힘들지 않아?",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/thinking.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001114",
+    "before": "00001112"
+  },
+  {
+    "ID": "00001114",
+    "text": "아직 괜찮아요!",
+    "role": "나",
+    "character_figure": "assets/character/jung_so_eun/thinking.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001115",
+    "before": "00001113"
+  },
+  {
+    "ID": "00001115",
+    "text": "너무 무리하지는 말아요. 우리 셋이 같이하는 거니까요.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001116",
+    "before": "00001114"
+  },
+  {
+    "ID": "00001116",
+    "text": "맞아! 힘들면 언제든 말해!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001117",
+    "before": "00001115"
+  },
+  {
+    "ID": "00001117",
+    "text": "두 선배와 함께 바쁘게 움직이다 보니 시간은 빠르게 흘러갔다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001118",
+    "before": "00001116"
+  },
+  {
+    "ID": "00001118",
+    "text": "부스 운영 미니게임이 시작됩니다.",
+    "role": "시스템",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001119",
+    "before": "00001117"
+  },
+  {
+    "ID": "00001119",
+    "text": "제한 시간 동안 참가자 안내, 게임 운영, 상품 지급을 진행하세요.",
+    "role": "시스템",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001120",
+    "before": "00001118",
+    "event": "booth_minigame"
+  },
+  {
+    "ID": "00001120",
+    "text": "조금만 더 힘내자!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001121",
+    "before": "00001119"
+  },
+  {
+    "ID": "00001121",
+    "text": "이제 축제 종료까지 얼마 남지 않았어요!",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001122",
+    "before": "00001120"
+  },
+  {
+    "ID": "00001122",
+    "text": "처음 만났던 날부터 오늘까지의 순간들이 머릿속을 스쳐 지나갔다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001123",
+    "before": "00001121"
+  },
+  {
+    "ID": "00001123",
+    "text": "입학시험, 캠퍼스 투어, 동아리연합회 면접, 그리고 환원제.",
+    "role": "내레이션",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001124",
+    "before": "00001122"
+  },
+  {
+    "ID": "00001124",
+    "text": "짧은 시간이었지만 정말 많은 일이 있었다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001125",
+    "before": "00001123"
+  },
+  {
+    "ID": "00001125",
+    "text": "마지막까지 파이팅!",
+    "role": "정소은",
+    "character_figure": "assets/character/jung_so_eun/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001126",
+    "before": "00001124"
+  },
+  {
+    "ID": "00001126",
+    "text": "우리 함께 마무리해 봐요!",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001127",
+    "before": "00001125"
+  },
+  {
+    "ID": "00001127",
+    "text": "환원제 부스 운영 시간이 종료되었습니다.",
+    "role": "시스템",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001128",
+    "before": "00001126"
+  },
+  {
+    "ID": "00001128",
+    "text": "[두 번째 스토리 — 기쁨 루트 종료]",
+    "role": "시스템",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001129",
+    "before": "00001127"
+  },
+  {
+    "ID": "00001129",
+    "text": "[전체 누적 감정 종합 평가 — 최종 엔딩 분기]",
+    "role": "시스템",
+    "character_figure": null,
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": null,
+    "before": "00001128",
+    "event": "final_emotion_evaluation"
+  }
+]
