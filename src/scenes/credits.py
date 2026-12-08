@@ -1,4 +1,4 @@
-  import pygame
+import pygame
 from emotion.detector import LABELS
 
 TITLES = {'happy': '우리의 가장 빛나는 순간', 'sad': '끝나지 않았으면 하는 이야기', 'anxious': '완벽하지 못했던 하루'}

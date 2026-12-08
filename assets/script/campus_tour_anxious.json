@@ -4,7 +4,7 @@
     "text": "시험 결과를 확인한 나는 앞으로의 대학 생활에 대해 생각하기 시작했다.",
     "role": "내레이션",
     "character_figure": null,
-    "background": "assets/background/Creative Zone.jpeg",
+    "background": "assets/background/infrontofschoolroombench.jpeg",
     "dialogue_box": "assets/prompt/system.png",
     "next": "00000417",
     "before": "00000042"
@@ -14,7 +14,7 @@
     "text": "입학하자마자 시험이라니… 앞으로 수업은 얼마나 어려운 거지?",
     "role": "나",
     "character_figure": null,
-    "background": "assets/background/Creative Zone.jpeg",
+    "background": "assets/background/infrontofschoolroombench.jpeg",
     "dialogue_box": "assets/prompt/speak.png",
     "next": "00000418",
     "before": "00000416"
@@ -24,7 +24,7 @@
     "text": "학점도 챙겨야 하고, 연구도 해야 하고, 동아리도 해야 하는데…",
     "role": "나",
     "character_figure": null,
-    "background": "assets/background/Creative Zone.jpeg",
+    "background": "assets/background/infrontofschoolroombench.jpeg",
     "dialogue_box": "assets/prompt/speak.png",
     "next": "00000419",
     "before": "00000417"
@@ -34,7 +34,7 @@
     "text": "신입생 친구? 아까부터 표정이 심각하네요.",
     "role": "한서윤",
     "character_figure": "assets/character/han_seo_yoon/thinking.png",
-    "background": "assets/background/Creative Zone.jpeg",
+    "background": "assets/background/infrontofschoolroombench.jpeg",
     "dialogue_box": "assets/prompt/speak.png",
     "next": "00000420",
     "before": "00000418"
@@ -44,7 +44,7 @@
     "text": "제가 여기서 잘할 수 있을지 조금 걱정돼서요.",
     "role": "나",
     "character_figure": "assets/character/han_seo_yoon/thinking.png",
-    "background": "assets/background/Creative Zone.jpeg",
+    "background": "assets/background/infrontofschoolroombench.jpeg",
     "dialogue_box": "assets/prompt/speak.png",
     "next": "00000421",
     "before": "00000419"
@@ -54,7 +54,7 @@
     "text": "벌써부터 대학 생활이 걱정되는구나?",
     "role": "한서윤",
     "character_figure": "assets/character/han_seo_yoon/thinking.png",
-    "background": "assets/background/Creative Zone.jpeg",
+    "background": "assets/background/infrontofschoolroombench.jpeg",
     "dialogue_box": "assets/prompt/speak.png",
     "next": "00000422",
     "before": "00000420"
@@ -64,7 +64,7 @@
     "text": "그렇다면 학교생활을 꼼꼼하게 알려줄 수 있는 친구들을 소개해 줄게요.",
     "role": "한서윤",
     "character_figure": "assets/character/han_seo_yoon/happy.png",
-    "background": "assets/background/Creative Zone.jpeg",
+    "background": "assets/background/infrontofschoolroombench.jpeg",
     "dialogue_box": "assets/prompt/speak.png",
     "next": "00000423",
     "before": "00000421"
@@ -74,7 +74,7 @@
     "text": "지안아! 가을아! 잠깐 이쪽으로 와줄래?",
     "role": "한서윤",
     "character_figure": "assets/character/han_seo_yoon/greeting.png",
-    "background": "assets/background/Creative Zone.jpeg",
+    "background": "assets/background/infrontofschoolroombench.jpeg",
     "dialogue_box": "assets/prompt/speak.png",
     "next": "00000424",
     "before": "00000422"
@@ -84,7 +84,7 @@
     "text": "네? 지금이요? 잠시만요. 오늘 일정 확인 좀 하고…",
     "role": "박지안",
     "character_figure": "assets/character/park_ji_an/surprised.png",
-    "background": "assets/background/Creative Zone.jpeg",
+    "background": "assets/background/infrontofschoolroombench.jpeg",
     "dialogue_box": "assets/prompt/speak.png",
     "next": "00000425",
     "before": "00000423"
@@ -94,7 +94,7 @@
     "text": "무슨 일이에요? 혹시 누가 다쳤어요?",
     "role": "문가을",
     "character_figure": "assets/character/moon_ga_eul/surprised.png",
-    "background": "assets/background/Creative Zone.jpeg",
+    "background": "assets/background/infrontofschoolroombench.jpeg",
     "dialogue_box": "assets/prompt/speak.png",
     "next": "00000426",
     "before": "00000424"
@@ -104,7 +104,7 @@
     "text": "아니, 그런 게 아니라…",
     "role": "한서윤",
     "character_figure": "assets/character/han_seo_yoon/flustered.png",
-    "background": "assets/background/Creative Zone.jpeg",
+    "background": "assets/background/infrontofschoolroombench.jpeg",
     "dialogue_box": "assets/prompt/speak.png",
     "next": "00000427",
     "before": "00000425"
@@ -114,7 +114,7 @@
     "text": "여기 신입생 친구가 대학 생활에 걱정이 많은 것 같아서.",
     "role": "한서윤",
     "character_figure": "assets/character/han_seo_yoon/greeting.png",
-    "background": "assets/background/Creative Zone.jpeg",
+    "background": "assets/background/infrontofschoolroombench.jpeg",
     "dialogue_box": "assets/prompt/speak.png",
     "next": "00000428",
     "before": "00000426"
@@ -124,7 +124,7 @@
     "text": "너희 둘이라면 학교생활에 필요한 것들을 꼼꼼하게 알려줄 수 있지 않을까?",
     "role": "한서윤",
     "character_figure": "assets/character/han_seo_yoon/greeting.png",
-    "background": "assets/background/Creative Zone.jpeg",
+    "background": "assets/background/infrontofschoolroombench.jpeg",
     "dialogue_box": "assets/prompt/speak.png",
     "next": "00000429",
     "before": "00000427"
@@ -134,7 +134,7 @@
     "text": "캠퍼스 투어라면… 이동 경로랑 예상 소요 시간부터 계산해야겠네요.",
     "role": "박지안",
     "character_figure": "assets/character/park_ji_an/thinking.png",
-    "background": "assets/background/Creative Zone.jpeg",
+    "background": "assets/background/infrontofschoolroombench.jpeg",
     "dialogue_box": "assets/prompt/speak.png",
     "next": "00000430",
     "before": "00000428"
@@ -144,7 +144,7 @@
     "text": "신입생이라고요? 학교 건물 위치는 알아요? 비상 연락망은요? 보건실 위치는 알아요?",
     "role": "문가을",
     "character_figure": "assets/character/moon_ga_eul/thinking.png",
-    "background": "assets/background/Creative Zone.jpeg",
+    "background": "assets/background/infrontofschoolroombench.jpeg",
     "dialogue_box": "assets/prompt/speak.png",
     "next": "00000431",
     "before": "00000429"
@@ -154,7 +154,7 @@
     "text": "아, 아직 아무것도 모르는데요…",
     "role": "나",
     "character_figure": "assets/character/moon_ga_eul/thinking.png",
-    "background": "assets/background/Creative Zone.jpeg",
+    "background": "assets/background/infrontofschoolroombench.jpeg",
     "dialogue_box": "assets/prompt/speak.png",
     "next": "00000432",
     "before": "00000430"
@@ -164,7 +164,7 @@
     "text": "역시! 이대로 혼자 돌아다니게 하면 안 되겠어요.",
     "role": "문가을",
     "character_figure": "assets/character/moon_ga_eul/surprised.png",
-    "background": "assets/background/Creative Zone.jpeg",
+    "background": "assets/background/infrontofschoolroombench.jpeg",
     "dialogue_box": "assets/prompt/speak.png",
     "next": "00000433",
     "before": "00000431"
@@ -174,7 +174,7 @@
     "text": "후후, 역시 든든하네. 그럼 부탁할게!",
     "role": "한서윤",
     "character_figure": "assets/character/han_seo_yoon/happy.png",
-    "background": "assets/background/Creative Zone.jpeg",
+    "background": "assets/background/infrontofschoolroombench.jpeg",
     "dialogue_box": "assets/prompt/speak.png",
     "next": "00000434",
     "before": "00000432"
@@ -184,7 +184,7 @@
     "text": "캠퍼스 투어 멘토로 박지안, 문가을이 배정되었습니다.",
     "role": "시스템",
     "character_figure": null,
-    "background": "assets/background/Creative Zone.jpeg",
+    "background": "assets/background/infrontofschoolroombench.jpeg",
     "dialogue_box": "assets/prompt/system.png",
     "next": "00000435",
     "before": "00000433"
@@ -194,7 +194,7 @@
     "text": "안녕. 나는 알고리즘 스터디에서 활동하고 있는 박지안이야.",
     "role": "박지안",
     "character_figure": "assets/character/park_ji_an/greeting.png",
-    "background": "assets/background/Creative Zone.jpeg",
+    "background": "assets/background/infrontofschoolroombench.jpeg",
     "dialogue_box": "assets/prompt/speak.png",
     "next": "00000436",
     "before": "00000434"
@@ -204,7 +204,7 @@
     "text": "미리 말해두는데, 나는 계획에 없는 상황이 생기는 걸 별로 좋아하지 않아.",
     "role": "박지안",
     "character_figure": "assets/character/park_ji_an/thinking.png",
-    "background": "assets/background/Creative Zone.jpeg",
+    "background": "assets/background/infrontofschoolroombench.jpeg",
     "dialogue_box": "assets/prompt/speak.png",
     "next": "00000437",
     "before": "00000435"
@@ -214,7 +214,7 @@
     "text": "저는 수소에너지 연구실에서 학부연구생으로 활동하고 있는 문가을이에요.",
     "role": "문가을",
     "character_figure": "assets/character/moon_ga_eul/greeting.png",
-    "background": "assets/background/Creative Zone.jpeg",
+    "background": "assets/background/infrontofschoolroombench.jpeg",
     "dialogue_box": "assets/prompt/speak.png",
     "next": "00000438",
     "before": "00000436"
@@ -224,7 +224,7 @@
     "text": "혹시 학교생활 중에 위험한 일이 생기면 꼭 저한테 연락해요. 알겠죠?",
     "role": "문가을",
     "character_figure": "assets/character/moon_ga_eul/greeting.png",
-    "background": "assets/background/Creative Zone.jpeg",
+    "background": "assets/background/infrontofschoolroombench.jpeg",
     "dialogue_box": "assets/prompt/speak.png",
     "next": "00000439",
     "before": "00000437"
@@ -234,7 +234,7 @@
     "text": "네… 잘 부탁드립니다.",
     "role": "나",
     "character_figure": "assets/character/moon_ga_eul/greeting.png",
-    "background": "assets/background/Creative Zone.jpeg",
+    "background": "assets/background/infrontofschoolroombench.jpeg",
     "dialogue_box": "assets/prompt/speak.png",
     "next": "00000440",
     "before": "00000438"
@@ -244,7 +244,7 @@
     "text": "좋아. 지금부터 최적의 캠퍼스 투어 경로를 계산할게.",
     "role": "박지안",
     "character_figure": "assets/character/park_ji_an/thinking.png",
-    "background": "assets/background/Creative Zone.jpeg",
+    "background": "assets/background/infrontofschoolroombench.jpeg",
     "dialogue_box": "assets/prompt/speak.png",
     "next": "00000441",
     "before": "00000439"
@@ -254,7 +254,7 @@
     "text": "잠깐! 출발하기 전에 신발 끈부터 확인해요!",
     "role": "문가을",
     "character_figure": "assets/character/moon_ga_eul/surprised.png",
-    "background": "assets/background/Creative Zone.jpeg",
+    "background": "assets/background/infrontofschoolroombench.jpeg",
     "dialogue_box": "assets/prompt/speak.png",
     "next": "00000442",
     "before": "00000440"
@@ -264,7 +264,7 @@
     "text": "…제가 오히려 더 불안해지는 것 같은데요?",
     "role": "나",
     "character_figure": "assets/character/moon_ga_eul/surprised.png",
-    "background": "assets/background/Creative Zone.jpeg",
+    "background": "assets/background/infrontofschoolroombench.jpeg",
     "dialogue_box": "assets/prompt/speak.png",
     "next": "00000443",
     "before": "00000441"
@@ -274,7 +274,7 @@
     "text": "아무래도 조금 독특한 선배들에게 배정된 것 같다.",
     "role": "내레이션",
     "character_figure": "assets/character/moon_ga_eul/surprised.png",
-    "background": "assets/background/Creative Zone.jpeg",
+    "background": "assets/background/infrontofschoolroombench.jpeg",
     "dialogue_box": "assets/prompt/system.png",
     "next": "00000444",
     "before": "00000442"
@@ -661,7 +661,7 @@
   },
   {
     "ID": "00000482",
-    "text": "햇빛 때문이거든?!",
+    "text": "바람이 차서 그런 거거든?!",
     "role": "문가을",
     "character_figure": "assets/character/moon_ga_eul/flustered.png",
     "background": "assets/background/walking.jpeg",
@@ -2057,7 +2057,7 @@
   },
   {
     "ID": "00000620",
-    "text": "카페 창문 너머로 따뜻한 햇살이 들어왔다.",
+    "text": "카페 창문 너머로 캠퍼스의 불빛이 은은하게 반짝였다.",
     "role": "내레이션",
     "character_figure": null,
     "background": "assets/background/caffee.jpeg",
