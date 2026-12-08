@@ -1,42 +1,5 @@
 [
   {
-    "ID" : "00001",
-    "text" : "대한민국 전라남도 나주. 에너지 분야의 미래를 이끌어갈 인재들이 모이는 한국에너지공과대학교, KENTECH.",
-    "role" : "내레이션",
-    "character_figure" : null,
-    "background" : "",
-    "next" : "00002",
-    "before" : null
-  },
-  {
-  "ID" : "00002",
-  "text" : "오늘은 이곳에서 나의 대학 생활이 시작되는 날이다.",
-  "role" : "내레이션",
-  "character_figure" : null,
-  "background" : "xxxx.png",
-  "next" : "00003",
-  "before" : "00002"
-  },
-  {
-  "ID" : "00003",
-  "text" : "드디어 대학생인가…",
-  "role" : "나",
-  "character_figure" : null,
-  "background" : "xxxx.png",
-  "next" : "00003",
-  "before" : "00002"
-  },
-  {
-  "ID" : "00003",
-  "text" : "드디어 대학생인가…",
-  "role" : "나",
-  "character_figure" : null,
-  "background" : "xxxx.png",
-  "next" : "00003",
-  "before" : "00002"
-  },
-]
-=======
     "ID": "00000001",
     "text": "대한민국 전라남도 나주. 에너지 분야의 미래를 이끌어갈 인재들이 모이는 한국에너지공과대학교, KENTECH.",
     "role": "내레이션",
