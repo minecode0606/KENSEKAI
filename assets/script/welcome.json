@@ -1,5 +1,6 @@
 [
   {
+<<<<<<< Updated upstream
     "ID" : "00001",
     "text" : "대한민국 전라남도 나주. 에너지 분야의 미래를 이끌어갈 인재들이 모이는 한국에너지공과대학교, KENTECH.",
     "role" : "내레이션",
@@ -35,4 +36,425 @@
   "next" : "00003",
   "before" : "00002"
   },
+]
+=======
+    "ID": "00000001",
+    "text": "대한민국 전라남도 나주. 에너지 분야의 미래를 이끌어갈 인재들이 모이는 한국에너지공과대학교, KENTECH.",
+    "role": "내레이션",
+    "character_figure": null,
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000002",
+    "before": null
+  },
+  {
+    "ID": "00000002",
+    "text": "오늘은 이곳에서 나의 대학 생활이 시작되는 날이다.",
+    "role": "내레이션",
+    "character_figure": null,
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000003",
+    "before": "00000001"
+  },
+  {
+    "ID": "00000003",
+    "text": "드디어 대학생인가…",
+    "role": "나",
+    "character_figure": null,
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000004",
+    "before": "00000002"
+  },
+  {
+    "ID": "00000004",
+    "text": "고등학교 때 그렇게 공부했으니까 이제 좀 편하게 살아도 되겠지?",
+    "role": "나",
+    "character_figure": null,
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000005",
+    "before": "00000003"
+  },
+  {
+    "ID": "00000005",
+    "text": "동아리도 하고, 축제도 즐기고… 잘하면 연애도?",
+    "role": "나",
+    "character_figure": null,
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000006",
+    "before": "00000004"
+  },
+  {
+    "ID": "00000006",
+    "text": "크으… 대학 생활 낭만 미쳤다.",
+    "role": "나",
+    "character_figure": null,
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000007",
+    "before": "00000005"
+  },
+  {
+    "ID": "00000007",
+    "text": "행복한 상상을 하며 안내받은 강의실에 들어섰다.",
+    "role": "내레이션",
+    "character_figure": null,
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000008",
+    "before": "00000006"
+  },
+  {
+    "ID": "00000008",
+    "text": "어? 신입생 친구죠? 어서 와요!",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/greeting.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000009",
+    "before": "00000007"
+  },
+  {
+    "ID": "00000009",
+    "text": "아, 네! 안녕하세요!",
+    "role": "나",
+    "character_figure": "assets/character/han_seo_yoon/greeting.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000010",
+    "before": "00000008"
+  },
+  {
+    "ID": "00000010",
+    "text": "반가워요! 저는 에너지 AI 연구실 대학원생 한서윤이라고 해요. 오늘 신입생 시험 감독을 맡았어요.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000011",
+    "before": "00000009"
+  },
+  {
+    "ID": "00000011",
+    "text": "아하, 시험 감독이시구나…",
+    "role": "나",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000012",
+    "before": "00000010"
+  },
+  {
+    "ID": "00000012",
+    "text": "…잠시만요. 무슨 감독이요?",
+    "role": "나",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000013",
+    "before": "00000011"
+  },
+  {
+    "ID": "00000013",
+    "text": "시험 감독이요!",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000014",
+    "before": "00000012"
+  },
+  {
+    "ID": "00000014",
+    "text": "저 오늘 입학했는데요…?",
+    "role": "나",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000015",
+    "before": "00000013"
+  },
+  {
+    "ID": "00000015",
+    "text": "그러니까 입학시험이죠!",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000016",
+    "before": "00000014"
+  },
+  {
+    "ID": "00000016",
+    "text": "…?",
+    "role": "나",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000017",
+    "before": "00000015"
+  },
+  {
+    "ID": "00000017",
+    "text": "후후, 너무 긴장하지 마요. 그렇게 어려운 시험은 아니니까요.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000018",
+    "before": "00000016"
+  },
+  {
+    "ID": "00000018",
+    "text": "선배는 싱긋 웃으며 내 책상 위에 시험지를 내려놓았다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000019",
+    "before": "00000017"
+  },
+  {
+    "ID": "00000019",
+    "text": "입학하자마자 시험이라니…",
+    "role": "나",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000020",
+    "before": "00000018"
+  },
+  {
+    "ID": "00000020",
+    "text": "내 낭만적인 대학 생활은 대체 어디로 간 거지?",
+    "role": "나",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000021",
+    "before": "00000019"
+  },
+  {
+    "ID": "00000021",
+    "text": "자, 여러분! 모두 시험지 받으셨나요?",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/greeting.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000022",
+    "before": "00000020"
+  },
+  {
+    "ID": "00000022",
+    "text": "이번 시험은 여러분의 기초 학업 역량을 확인하기 위한 간단한 시험이에요.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/greeting.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000023",
+    "before": "00000021"
+  },
+  {
+    "ID": "00000023",
+    "text": "총 세 문제니까 너무 부담 갖지 말고 편하게 풀어주세요!",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000024",
+    "before": "00000022"
+  },
+  {
+    "ID": "00000024",
+    "text": "그래도 명색이 켄텍에 입학했는데, 세 문제 정도는 가뿐하지.",
+    "role": "나",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000025",
+    "before": "00000023"
+  },
+  {
+    "ID": "00000025",
+    "text": "그럼 지금부터 시험 시작할게요. 다들 파이팅!",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000026",
+    "before": "00000024"
+  },
+  {
+    "ID": "00000026",
+    "text": "입학시험이 시작됩니다.",
+    "role": "시스템",
+    "character_figure": null,
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000027",
+    "before": "00000025"
+  },
+  {
+    "ID": "00000027",
+    "text": "[제1번 문제]",
+    "role": "시험지",
+    "character_figure": null,
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000028",
+    "before": "00000026"
+  },
+  {
+    "ID": "00000028",
+    "text": "[제2번 문제]",
+    "role": "시험지",
+    "character_figure": null,
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000029",
+    "before": "00000027"
+  },
+  {
+    "ID": "00000029",
+    "text": "[제3번 문제]",
+    "role": "시험지",
+    "character_figure": null,
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000030",
+    "before": "00000028"
+  },
+  {
+    "ID": "00000030",
+    "text": "자, 이제 시간이 거의 다 됐어요. 마지막으로 답안 확인해주세요!",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/greeting.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000031",
+    "before": "00000029"
+  },
+  {
+    "ID": "00000031",
+    "text": "시험 종료! 모두 필기구 내려놓으세요~",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000032",
+    "before": "00000030"
+  },
+  {
+    "ID": "00000032",
+    "text": "서윤 선배는 밝은 미소를 지으며 시험지를 걷어갔다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000033",
+    "before": "00000031"
+  },
+  {
+    "ID": "00000033",
+    "text": "입학 첫날부터 시험 보느라 고생 많았어요!",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000034",
+    "before": "00000032"
+  },
+  {
+    "ID": "00000034",
+    "text": "결과는 바로 확인할 수 있으니까 잠시만 기다려주세요.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/greeting.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000035",
+    "before": "00000033"
+  },
+  {
+    "ID": "00000035",
+    "text": "입학시험 결과가 공개되었습니다.",
+    "role": "시스템",
+    "character_figure": null,
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000036",
+    "before": "00000034"
+  },
+  {
+    "ID": "00000036",
+    "text": "최종 점수 — [점수] / 100점",
+    "role": "시스템",
+    "character_figure": null,
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000037",
+    "before": "00000035"
+  },
+  {
+    "ID": "00000037",
+    "text": "나는 조심스럽게 시험 결과를 확인했다.",
+    "role": "내레이션",
+    "character_figure": null,
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000038",
+    "before": "00000036"
+  },
+  {
+    "ID": "00000038",
+    "text": "이제부터는 선배들과 함께 캠퍼스를 둘러볼 거예요.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/greeting.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000039",
+    "before": "00000037"
+  },
+  {
+    "ID": "00000039",
+    "text": "시험은 끝났으니까 너무 신경 쓰지 말고, 즐거운 대학 생활 보내길 바라요!",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000040",
+    "before": "00000038"
+  },
+  {
+    "ID": "00000040",
+    "text": "그럼 앞으로 학교에서 자주 봐요. 신입생 친구!",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/greeting.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000041",
+    "before": "00000039"
+  },
+  {
+    "ID": "00000041",
+    "text": "그렇게 나의 파란만장한 대학 생활이 시작되었다.",
+    "role": "내레이션",
+    "character_figure": null,
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000042",
+    "before": "00000040"
+  },
+  {
+    "ID": "00000042",
+    "text": "[입학시험 이벤트 종료 — 감정 판정 및 캠퍼스 투어 분기]",
+    "role": "시스템",
+    "character_figure": null,
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": null,
+    "before": "00000041"
+  }
 ]

@@ -1,0 +1,2502 @@
+[
+  {
+    "ID": "00000416",
+    "text": "시험 결과를 확인한 나는 앞으로의 대학 생활에 대해 생각하기 시작했다.",
+    "role": "내레이션",
+    "character_figure": null,
+    "background": "assets/background/Creative Zone.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000417",
+    "before": "00000042"
+  },
+  {
+    "ID": "00000417",
+    "text": "입학하자마자 시험이라니… 앞으로 수업은 얼마나 어려운 거지?",
+    "role": "나",
+    "character_figure": null,
+    "background": "assets/background/Creative Zone.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000418",
+    "before": "00000416"
+  },
+  {
+    "ID": "00000418",
+    "text": "학점도 챙겨야 하고, 연구도 해야 하고, 동아리도 해야 하는데…",
+    "role": "나",
+    "character_figure": null,
+    "background": "assets/background/Creative Zone.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000419",
+    "before": "00000417"
+  },
+  {
+    "ID": "00000419",
+    "text": "신입생 친구? 아까부터 표정이 심각하네요.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/thinking.png",
+    "background": "assets/background/Creative Zone.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000420",
+    "before": "00000418"
+  },
+  {
+    "ID": "00000420",
+    "text": "제가 여기서 잘할 수 있을지 조금 걱정돼서요.",
+    "role": "나",
+    "character_figure": "assets/character/han_seo_yoon/thinking.png",
+    "background": "assets/background/Creative Zone.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000421",
+    "before": "00000419"
+  },
+  {
+    "ID": "00000421",
+    "text": "벌써부터 대학 생활이 걱정되는구나?",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/thinking.png",
+    "background": "assets/background/Creative Zone.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000422",
+    "before": "00000420"
+  },
+  {
+    "ID": "00000422",
+    "text": "그렇다면 학교생활을 꼼꼼하게 알려줄 수 있는 친구들을 소개해 줄게요.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/Creative Zone.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000423",
+    "before": "00000421"
+  },
+  {
+    "ID": "00000423",
+    "text": "지안아! 가을아! 잠깐 이쪽으로 와줄래?",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/greeting.png",
+    "background": "assets/background/Creative Zone.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000424",
+    "before": "00000422"
+  },
+  {
+    "ID": "00000424",
+    "text": "네? 지금이요? 잠시만요. 오늘 일정 확인 좀 하고…",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/surprised.png",
+    "background": "assets/background/Creative Zone.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000425",
+    "before": "00000423"
+  },
+  {
+    "ID": "00000425",
+    "text": "무슨 일이에요? 혹시 누가 다쳤어요?",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/surprised.png",
+    "background": "assets/background/Creative Zone.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000426",
+    "before": "00000424"
+  },
+  {
+    "ID": "00000426",
+    "text": "아니, 그런 게 아니라…",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/flustered.png",
+    "background": "assets/background/Creative Zone.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000427",
+    "before": "00000425"
+  },
+  {
+    "ID": "00000427",
+    "text": "여기 신입생 친구가 대학 생활에 걱정이 많은 것 같아서.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/greeting.png",
+    "background": "assets/background/Creative Zone.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000428",
+    "before": "00000426"
+  },
+  {
+    "ID": "00000428",
+    "text": "너희 둘이라면 학교생활에 필요한 것들을 꼼꼼하게 알려줄 수 있지 않을까?",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/greeting.png",
+    "background": "assets/background/Creative Zone.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000429",
+    "before": "00000427"
+  },
+  {
+    "ID": "00000429",
+    "text": "캠퍼스 투어라면… 이동 경로랑 예상 소요 시간부터 계산해야겠네요.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/thinking.png",
+    "background": "assets/background/Creative Zone.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000430",
+    "before": "00000428"
+  },
+  {
+    "ID": "00000430",
+    "text": "신입생이라고요? 학교 건물 위치는 알아요? 비상 연락망은요? 보건실 위치는 알아요?",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/thinking.png",
+    "background": "assets/background/Creative Zone.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000431",
+    "before": "00000429"
+  },
+  {
+    "ID": "00000431",
+    "text": "아, 아직 아무것도 모르는데요…",
+    "role": "나",
+    "character_figure": "assets/character/moon_ga_eul/thinking.png",
+    "background": "assets/background/Creative Zone.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000432",
+    "before": "00000430"
+  },
+  {
+    "ID": "00000432",
+    "text": "역시! 이대로 혼자 돌아다니게 하면 안 되겠어요.",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/surprised.png",
+    "background": "assets/background/Creative Zone.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000433",
+    "before": "00000431"
+  },
+  {
+    "ID": "00000433",
+    "text": "후후, 역시 든든하네. 그럼 부탁할게!",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/Creative Zone.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000434",
+    "before": "00000432"
+  },
+  {
+    "ID": "00000434",
+    "text": "캠퍼스 투어 멘토로 박지안, 문가을이 배정되었습니다.",
+    "role": "시스템",
+    "character_figure": null,
+    "background": "assets/background/Creative Zone.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000435",
+    "before": "00000433"
+  },
+  {
+    "ID": "00000435",
+    "text": "안녕. 나는 알고리즘 스터디에서 활동하고 있는 박지안이야.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/greeting.png",
+    "background": "assets/background/Creative Zone.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000436",
+    "before": "00000434"
+  },
+  {
+    "ID": "00000436",
+    "text": "미리 말해두는데, 나는 계획에 없는 상황이 생기는 걸 별로 좋아하지 않아.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/thinking.png",
+    "background": "assets/background/Creative Zone.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000437",
+    "before": "00000435"
+  },
+  {
+    "ID": "00000437",
+    "text": "저는 수소에너지 연구실에서 학부연구생으로 활동하고 있는 문가을이에요.",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/greeting.png",
+    "background": "assets/background/Creative Zone.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000438",
+    "before": "00000436"
+  },
+  {
+    "ID": "00000438",
+    "text": "혹시 학교생활 중에 위험한 일이 생기면 꼭 저한테 연락해요. 알겠죠?",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/greeting.png",
+    "background": "assets/background/Creative Zone.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000439",
+    "before": "00000437"
+  },
+  {
+    "ID": "00000439",
+    "text": "네… 잘 부탁드립니다.",
+    "role": "나",
+    "character_figure": "assets/character/moon_ga_eul/greeting.png",
+    "background": "assets/background/Creative Zone.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000440",
+    "before": "00000438"
+  },
+  {
+    "ID": "00000440",
+    "text": "좋아. 지금부터 최적의 캠퍼스 투어 경로를 계산할게.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/thinking.png",
+    "background": "assets/background/Creative Zone.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000441",
+    "before": "00000439"
+  },
+  {
+    "ID": "00000441",
+    "text": "잠깐! 출발하기 전에 신발 끈부터 확인해요!",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/surprised.png",
+    "background": "assets/background/Creative Zone.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000442",
+    "before": "00000440"
+  },
+  {
+    "ID": "00000442",
+    "text": "…제가 오히려 더 불안해지는 것 같은데요?",
+    "role": "나",
+    "character_figure": "assets/character/moon_ga_eul/surprised.png",
+    "background": "assets/background/Creative Zone.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000443",
+    "before": "00000441"
+  },
+  {
+    "ID": "00000443",
+    "text": "아무래도 조금 독특한 선배들에게 배정된 것 같다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/moon_ga_eul/surprised.png",
+    "background": "assets/background/Creative Zone.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000444",
+    "before": "00000442"
+  },
+  {
+    "ID": "00000444",
+    "text": "지안 선배는 가방에서 플래너 세 권을 꺼냈다.",
+    "role": "내레이션",
+    "character_figure": null,
+    "background": "assets/background/walking.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000445",
+    "before": "00000443"
+  },
+  {
+    "ID": "00000445",
+    "text": "선배님… 그건 전부 플래너인가요?",
+    "role": "나",
+    "character_figure": null,
+    "background": "assets/background/walking.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000446",
+    "before": "00000444"
+  },
+  {
+    "ID": "00000446",
+    "text": "응. 학업용, 일상용, 그리고 비상계획용.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/greeting.png",
+    "background": "assets/background/walking.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000447",
+    "before": "00000445"
+  },
+  {
+    "ID": "00000447",
+    "text": "비상계획용이요?",
+    "role": "나",
+    "character_figure": "assets/character/park_ji_an/greeting.png",
+    "background": "assets/background/walking.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000448",
+    "before": "00000446"
+  },
+  {
+    "ID": "00000448",
+    "text": "기존 계획이 틀어졌을 때 사용할 계획을 적어두는 거야.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/thinking.png",
+    "background": "assets/background/walking.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000449",
+    "before": "00000447"
+  },
+  {
+    "ID": "00000449",
+    "text": "역시 지안이는 준비성이 좋다니까.",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/happy.png",
+    "background": "assets/background/walking.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000450",
+    "before": "00000448"
+  },
+  {
+    "ID": "00000450",
+    "text": "계획이 틀어지는 것도 계획하는구나…",
+    "role": "나",
+    "character_figure": "assets/character/moon_ga_eul/happy.png",
+    "background": "assets/background/walking.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000451",
+    "before": "00000449"
+  },
+  {
+    "ID": "00000451",
+    "text": "일단 강의동을 둘러보고, 도서관에 들렀다가 동아리실로 이동할 거야.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/greeting.png",
+    "background": "assets/background/walking.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000452",
+    "before": "00000450"
+  },
+  {
+    "ID": "00000452",
+    "text": "예상 소요 시간은 47분. 오차 범위는 3분 정도.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/thinking.png",
+    "background": "assets/background/walking.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000453",
+    "before": "00000451"
+  },
+  {
+    "ID": "00000453",
+    "text": "중간에 넘어지거나 다칠 수도 있으니까 5분 정도 더 잡아야 하지 않을까?",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/thinking.png",
+    "background": "assets/background/walking.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000454",
+    "before": "00000452"
+  },
+  {
+    "ID": "00000454",
+    "text": "그러면 뒤에 일정도 전부 수정해야 하는데…",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/flustered.png",
+    "background": "assets/background/walking.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000455",
+    "before": "00000453"
+  },
+  {
+    "ID": "00000455",
+    "text": "그냥 천천히 걸으면 안 되나요?",
+    "role": "나",
+    "character_figure": "assets/character/park_ji_an/flustered.png",
+    "background": "assets/background/walking.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000456",
+    "before": "00000454"
+  },
+  {
+    "ID": "00000456",
+    "text": "……",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/surprised.png",
+    "background": "assets/background/walking.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000457",
+    "before": "00000455"
+  },
+  {
+    "ID": "00000457",
+    "text": "……",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/surprised.png",
+    "background": "assets/background/walking.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000458",
+    "before": "00000456"
+  },
+  {
+    "ID": "00000458",
+    "text": "아, 안 되나요?",
+    "role": "나",
+    "character_figure": "assets/character/moon_ga_eul/surprised.png",
+    "background": "assets/background/walking.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000459",
+    "before": "00000457"
+  },
+  {
+    "ID": "00000459",
+    "text": "천천히… 걷는다고?",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/surprised.png",
+    "background": "assets/background/walking.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000460",
+    "before": "00000458"
+  },
+  {
+    "ID": "00000460",
+    "text": "네. 오늘은 시험도 끝났으니까요.",
+    "role": "나",
+    "character_figure": "assets/character/park_ji_an/surprised.png",
+    "background": "assets/background/walking.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000461",
+    "before": "00000459"
+  },
+  {
+    "ID": "00000461",
+    "text": "계획 없이 산책이라니…",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/thinking.png",
+    "background": "assets/background/walking.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000462",
+    "before": "00000460"
+  },
+  {
+    "ID": "00000462",
+    "text": "뭐, 위험한 곳에만 가지 않으면 괜찮지 않을까?",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/thinking.png",
+    "background": "assets/background/walking.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000463",
+    "before": "00000461"
+  },
+  {
+    "ID": "00000463",
+    "text": "지안 선배는 고민하다가 플래너에 무언가를 적었다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/moon_ga_eul/thinking.png",
+    "background": "assets/background/walking.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000464",
+    "before": "00000462"
+  },
+  {
+    "ID": "00000464",
+    "text": "뭐라고 적으셨어요?",
+    "role": "나",
+    "character_figure": "assets/character/moon_ga_eul/thinking.png",
+    "background": "assets/background/walking.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000465",
+    "before": "00000463"
+  },
+  {
+    "ID": "00000465",
+    "text": "자유 산책 시간 15분.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/greeting.png",
+    "background": "assets/background/walking.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000466",
+    "before": "00000464"
+  },
+  {
+    "ID": "00000466",
+    "text": "결국 계획에 넣으셨네요.",
+    "role": "나",
+    "character_figure": "assets/character/park_ji_an/greeting.png",
+    "background": "assets/background/walking.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000467",
+    "before": "00000465"
+  },
+  {
+    "ID": "00000467",
+    "text": "…시끄러워.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/flustered.png",
+    "background": "assets/background/walking.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000468",
+    "before": "00000466"
+  },
+  {
+    "ID": "00000468",
+    "text": "지안 선배의 귀가 살짝 붉어졌다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/park_ji_an/flustered.png",
+    "background": "assets/background/walking.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000469",
+    "before": "00000467"
+  },
+  {
+    "ID": "00000469",
+    "text": "그렇게 세 사람은 계획된 자유 산책을 시작했다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/park_ji_an/flustered.png",
+    "background": "assets/background/walking.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000470",
+    "before": "00000468"
+  },
+  {
+    "ID": "00000470",
+    "text": "어어! 잠깐만요!",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/surprised.png",
+    "background": "assets/background/walking.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000471",
+    "before": "00000469"
+  },
+  {
+    "ID": "00000471",
+    "text": "네?!",
+    "role": "나",
+    "character_figure": "assets/character/moon_ga_eul/surprised.png",
+    "background": "assets/background/walking.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000472",
+    "before": "00000470"
+  },
+  {
+    "ID": "00000472",
+    "text": "가을 선배가 갑자기 내 소매를 잡아당겼다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/moon_ga_eul/surprised.png",
+    "background": "assets/background/walking.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000473",
+    "before": "00000471"
+  },
+  {
+    "ID": "00000473",
+    "text": "앞에 턱 있잖아요! 넘어질 뻔했어요!",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/surprised.png",
+    "background": "assets/background/walking.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000474",
+    "before": "00000472"
+  },
+  {
+    "ID": "00000474",
+    "text": "아… 감사합니다.",
+    "role": "나",
+    "character_figure": "assets/character/moon_ga_eul/surprised.png",
+    "background": "assets/background/walking.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000475",
+    "before": "00000473"
+  },
+  {
+    "ID": "00000475",
+    "text": "정말이지… 제가 옆에서 잘 봐줘야겠네요.",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/thinking.png",
+    "background": "assets/background/walking.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000476",
+    "before": "00000474"
+  },
+  {
+    "ID": "00000476",
+    "text": "가을 언니, 아직도 소매 잡고 있는데.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/greeting.png",
+    "background": "assets/background/walking.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000477",
+    "before": "00000475"
+  },
+  {
+    "ID": "00000477",
+    "text": "…어?",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/surprised.png",
+    "background": "assets/background/walking.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000478",
+    "before": "00000476"
+  },
+  {
+    "ID": "00000478",
+    "text": "으앗! 미안해요!",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/flustered.png",
+    "background": "assets/background/walking.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000479",
+    "before": "00000477"
+  },
+  {
+    "ID": "00000479",
+    "text": "괜찮아요. 오히려 든든한데요?",
+    "role": "나",
+    "character_figure": "assets/character/moon_ga_eul/flustered.png",
+    "background": "assets/background/walking.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000480",
+    "before": "00000478"
+  },
+  {
+    "ID": "00000480",
+    "text": "드, 든든하다고요?",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/flustered.png",
+    "background": "assets/background/walking.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000481",
+    "before": "00000479"
+  },
+  {
+    "ID": "00000481",
+    "text": "가을 언니 얼굴 빨개졌어.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/happy.png",
+    "background": "assets/background/walking.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000482",
+    "before": "00000480"
+  },
+  {
+    "ID": "00000482",
+    "text": "햇빛 때문이거든?!",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/flustered.png",
+    "background": "assets/background/walking.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000483",
+    "before": "00000481"
+  },
+  {
+    "ID": "00000483",
+    "text": "오늘의 캠퍼스 투어는 생각보다 순조롭지 않을 것 같다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/moon_ga_eul/flustered.png",
+    "background": "assets/background/walking.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000484",
+    "before": "00000482"
+  },
+  {
+    "ID": "00000484",
+    "text": "다음으로 향한 곳은 지안 선배가 활동하는 학술동아리의 스터디실이었다.",
+    "role": "내레이션",
+    "character_figure": null,
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000485",
+    "before": "00000483"
+  },
+  {
+    "ID": "00000485",
+    "text": "여기가 내가 알고리즘 공부를 하는 곳이야.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/greeting.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000486",
+    "before": "00000484"
+  },
+  {
+    "ID": "00000486",
+    "text": "선배님도 프로그래밍을 좋아하세요?",
+    "role": "나",
+    "character_figure": "assets/character/park_ji_an/greeting.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000487",
+    "before": "00000485"
+  },
+  {
+    "ID": "00000487",
+    "text": "응. 적어도 컴퓨터는 정해진 규칙대로 움직이니까.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/greeting.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000488",
+    "before": "00000486"
+  },
+  {
+    "ID": "00000488",
+    "text": "입력이 같으면 결과도 같고, 문제가 생기면 원인을 찾을 수 있잖아.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/thinking.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000489",
+    "before": "00000487"
+  },
+  {
+    "ID": "00000489",
+    "text": "지안아, 지난번에 코드 안 돌아가서 새벽까지 울상이었던 건 기억 안 나?",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000490",
+    "before": "00000488"
+  },
+  {
+    "ID": "00000490",
+    "text": "…그 이야기는 하지 마.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/flustered.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000491",
+    "before": "00000489"
+  },
+  {
+    "ID": "00000491",
+    "text": "선배님도 코딩하다가 그런 일이 생기는군요.",
+    "role": "나",
+    "character_figure": "assets/character/park_ji_an/flustered.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000492",
+    "before": "00000490"
+  },
+  {
+    "ID": "00000492",
+    "text": "당연하지. 내가 무슨 천재인 줄 알았어?",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/flustered.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000493",
+    "before": "00000491"
+  },
+  {
+    "ID": "00000493",
+    "text": "지안 선배는 노트북 화면을 보여주었다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/park_ji_an/flustered.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000494",
+    "before": "00000492"
+  },
+  {
+    "ID": "00000494",
+    "text": "지금은 최단 경로 알고리즘을 공부하고 있어.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/greeting.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000495",
+    "before": "00000493"
+  },
+  {
+    "ID": "00000495",
+    "text": "여러 경로 중에서 가장 효율적인 방법을 찾는 거야.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/thinking.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000496",
+    "before": "00000494"
+  },
+  {
+    "ID": "00000496",
+    "text": "그래서 아까 캠퍼스 투어 경로도 계산하신 거군요.",
+    "role": "나",
+    "character_figure": "assets/character/park_ji_an/thinking.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000497",
+    "before": "00000495"
+  },
+  {
+    "ID": "00000497",
+    "text": "맞아. 비효율적인 건 싫으니까.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000498",
+    "before": "00000496"
+  },
+  {
+    "ID": "00000498",
+    "text": "그런데 아까 자유 산책하면서 제일 즐거워 보이던데?",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000499",
+    "before": "00000497"
+  },
+  {
+    "ID": "00000499",
+    "text": "…아니거든.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/flustered.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000500",
+    "before": "00000498"
+  },
+  {
+    "ID": "00000500",
+    "text": "선배님은 모든 일이 계획대로 진행되면 좋겠어요?",
+    "role": "나",
+    "character_figure": "assets/character/park_ji_an/flustered.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000501",
+    "before": "00000499"
+  },
+  {
+    "ID": "00000501",
+    "text": "당연하지.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/greeting.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000502",
+    "before": "00000500"
+  },
+  {
+    "ID": "00000502",
+    "text": "계획이 없으면 내가 뭘 놓치고 있는지 모르잖아.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/thinking.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000503",
+    "before": "00000501"
+  },
+  {
+    "ID": "00000503",
+    "text": "다른 사람들은 앞서가는 것 같은데, 나만 뒤처지고 있는 것 같기도 하고…",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/thinking.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000504",
+    "before": "00000502"
+  },
+  {
+    "ID": "00000504",
+    "text": "그래서 뭐라도 계속 적어두는 거야.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/thinking.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000505",
+    "before": "00000503"
+  },
+  {
+    "ID": "00000505",
+    "text": "지안 선배는 손에 들고 있던 플래너를 내려다보았다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/park_ji_an/thinking.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000506",
+    "before": "00000504"
+  },
+  {
+    "ID": "00000506",
+    "text": "…이상하지?",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/flustered.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000507",
+    "before": "00000505"
+  },
+  {
+    "ID": "00000507",
+    "text": "① 그만큼 선배님이 열심히 살아왔다는 뜻 아닐까요?\n② 가끔은 저랑 계획 없이 놀러 가요.",
+    "role": "선택지",
+    "character_figure": "assets/character/park_ji_an/flustered.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": [
+      "00000508",
+      "00000512"
+    ],
+    "before": "00000506"
+  },
+  {
+    "ID": "00000508",
+    "text": "열심히… 살아왔다는 뜻?",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/surprised.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000509",
+    "before": "00000507"
+  },
+  {
+    "ID": "00000509",
+    "text": "나는 항상 부족하다고만 생각했는데.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/thinking.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000510",
+    "before": "00000508"
+  },
+  {
+    "ID": "00000510",
+    "text": "그렇게 생각해 본 적은 없네.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/thinking.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000511",
+    "before": "00000509"
+  },
+  {
+    "ID": "00000511",
+    "text": "…고마워. 신입생 주제에 제법이잖아.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000519",
+    "before": "00000510"
+  },
+  {
+    "ID": "00000512",
+    "text": "뭐?!",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/surprised.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000513",
+    "before": "00000507"
+  },
+  {
+    "ID": "00000513",
+    "text": "계, 계획도 없이 둘이서?",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/flustered.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000514",
+    "before": "00000512"
+  },
+  {
+    "ID": "00000514",
+    "text": "네. 재미있을 것 같은데요?",
+    "role": "나",
+    "character_figure": "assets/character/park_ji_an/flustered.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000515",
+    "before": "00000513"
+  },
+  {
+    "ID": "00000515",
+    "text": "그건… 일단 가능한 날짜를 확인하고…",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/flustered.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000516",
+    "before": "00000514"
+  },
+  {
+    "ID": "00000516",
+    "text": "계획 없이요.",
+    "role": "나",
+    "character_figure": "assets/character/park_ji_an/flustered.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000517",
+    "before": "00000515"
+  },
+  {
+    "ID": "00000517",
+    "text": "으으… 진짜 사람 곤란하게 만드네.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/flustered.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000518",
+    "before": "00000516"
+  },
+  {
+    "ID": "00000518",
+    "text": "…한 번 정도는 괜찮을지도.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/flustered.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000519",
+    "before": "00000517"
+  },
+  {
+    "ID": "00000519",
+    "text": "어머, 지안이가 신입생한테 마음을 열었네?",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000520",
+    "before": [
+      "00000511",
+      "00000518"
+    ]
+  },
+  {
+    "ID": "00000520",
+    "text": "언니는 좀 조용히 해!",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/flustered.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000521",
+    "before": "00000519"
+  },
+  {
+    "ID": "00000521",
+    "text": "지안 선배는 플래너를 펼쳐 작은 글씨로 무언가를 적었다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/park_ji_an/flustered.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000522",
+    "before": "00000520"
+  },
+  {
+    "ID": "00000522",
+    "text": "이번에는 뭐라고 적으셨어요?",
+    "role": "나",
+    "character_figure": "assets/character/park_ji_an/flustered.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000523",
+    "before": "00000521"
+  },
+  {
+    "ID": "00000523",
+    "text": "…안 알려줄 거야.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/flustered.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000524",
+    "before": "00000522"
+  },
+  {
+    "ID": "00000524",
+    "text": "다음으로 향한 곳은 가을 선배가 활동하고 있는 수소에너지 연구실이었다.",
+    "role": "내레이션",
+    "character_figure": null,
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000525",
+    "before": "00000523"
+  },
+  {
+    "ID": "00000525",
+    "text": "자! 여기가 제가 연구하는 곳이에요.",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/greeting.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000526",
+    "before": "00000524"
+  },
+  {
+    "ID": "00000526",
+    "text": "우와! 저 장비는 뭐예요?",
+    "role": "나",
+    "character_figure": "assets/character/moon_ga_eul/greeting.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000527",
+    "before": "00000525"
+  },
+  {
+    "ID": "00000527",
+    "text": "잠깐! 함부로 만지면 안 돼요!",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/surprised.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000528",
+    "before": "00000526"
+  },
+  {
+    "ID": "00000528",
+    "text": "아, 네!",
+    "role": "나",
+    "character_figure": "assets/character/moon_ga_eul/surprised.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000529",
+    "before": "00000527"
+  },
+  {
+    "ID": "00000529",
+    "text": "연구실에서는 반드시 안전수칙을 지켜야 해요.",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/greeting.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000530",
+    "before": "00000528"
+  },
+  {
+    "ID": "00000530",
+    "text": "수소는 미래의 중요한 에너지원이지만, 안전 설계도 정말 중요하거든요.",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/thinking.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000531",
+    "before": "00000529"
+  },
+  {
+    "ID": "00000531",
+    "text": "아무리 좋은 기술이라도 사람이 안전하게 사용할 수 없다면 소용없으니까요.",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/thinking.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000532",
+    "before": "00000530"
+  },
+  {
+    "ID": "00000532",
+    "text": "언니, 신입생한테 안전교육 전체를 할 생각은 아니지?",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/thinking.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000533",
+    "before": "00000531"
+  },
+  {
+    "ID": "00000533",
+    "text": "어? 기본적인 것만 알려주려고 했는데…",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/flustered.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000534",
+    "before": "00000532"
+  },
+  {
+    "ID": "00000534",
+    "text": "기본적인 게 몇 페이지인데?",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/thinking.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000535",
+    "before": "00000533"
+  },
+  {
+    "ID": "00000535",
+    "text": "…38페이지?",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/flustered.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000536",
+    "before": "00000534"
+  },
+  {
+    "ID": "00000536",
+    "text": "교수님 수업인가요?",
+    "role": "나",
+    "character_figure": "assets/character/moon_ga_eul/flustered.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000537",
+    "before": "00000535"
+  },
+  {
+    "ID": "00000537",
+    "text": "으으… 안전은 아무리 강조해도 부족하단 말이에요.",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/flustered.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000538",
+    "before": "00000536"
+  },
+  {
+    "ID": "00000538",
+    "text": "가을 선배는 연구 장비와 안전관리 시스템을 하나씩 설명해 주었다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/moon_ga_eul/flustered.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000539",
+    "before": "00000537"
+  },
+  {
+    "ID": "00000539",
+    "text": "선배님은 왜 수소에너지 연구를 시작하셨어요?",
+    "role": "나",
+    "character_figure": "assets/character/moon_ga_eul/flustered.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000540",
+    "before": "00000538"
+  },
+  {
+    "ID": "00000540",
+    "text": "저요?",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/surprised.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000541",
+    "before": "00000539"
+  },
+  {
+    "ID": "00000541",
+    "text": "음… 처음에는 그냥 새로운 에너지 기술이 신기했어요.",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/thinking.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000542",
+    "before": "00000540"
+  },
+  {
+    "ID": "00000542",
+    "text": "그런데 공부하다 보니까 기술을 개발하는 것만큼이나 사람들을 보호하는 일도 중요하더라고요.",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/thinking.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000543",
+    "before": "00000541"
+  },
+  {
+    "ID": "00000543",
+    "text": "누군가 안심하고 사용할 수 있는 기술을 만들고 싶었어요.",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/happy.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000544",
+    "before": "00000542"
+  },
+  {
+    "ID": "00000544",
+    "text": "멋있네요.",
+    "role": "나",
+    "character_figure": "assets/character/moon_ga_eul/happy.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000545",
+    "before": "00000543"
+  },
+  {
+    "ID": "00000545",
+    "text": "네?",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/surprised.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000546",
+    "before": "00000544"
+  },
+  {
+    "ID": "00000546",
+    "text": "선배님이 다른 사람들을 그렇게 걱정하는 이유를 조금 알 것 같아요.",
+    "role": "나",
+    "character_figure": "assets/character/moon_ga_eul/surprised.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000547",
+    "before": "00000545"
+  },
+  {
+    "ID": "00000547",
+    "text": "아… 그게…",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/flustered.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000548",
+    "before": "00000546"
+  },
+  {
+    "ID": "00000548",
+    "text": "그렇게 대단한 건 아닌데…",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/flustered.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000549",
+    "before": "00000547"
+  },
+  {
+    "ID": "00000549",
+    "text": "그 순간, 실험과 무관한 장비에서 갑자기 알림음이 울렸다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/moon_ga_eul/flustered.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000550",
+    "before": "00000548"
+  },
+  {
+    "ID": "00000550",
+    "text": "삐삐삐!",
+    "role": "시스템",
+    "character_figure": null,
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000551",
+    "before": "00000549"
+  },
+  {
+    "ID": "00000551",
+    "text": "으악!",
+    "role": "나",
+    "character_figure": "assets/character/moon_ga_eul/flustered.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000552",
+    "before": "00000550"
+  },
+  {
+    "ID": "00000552",
+    "text": "뭐, 뭐야?!",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/surprised.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000553",
+    "before": "00000551"
+  },
+  {
+    "ID": "00000553",
+    "text": "두 사람 모두 잠깐 그 자리에 있어요.",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/thinking.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000554",
+    "before": "00000552"
+  },
+  {
+    "ID": "00000554",
+    "text": "방금 전까지 쑥스러워하던 가을 선배의 표정이 순식간에 진지해졌다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/moon_ga_eul/thinking.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000555",
+    "before": "00000553"
+  },
+  {
+    "ID": "00000555",
+    "text": "가을 선배는 장비의 상태를 확인했다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/moon_ga_eul/thinking.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000556",
+    "before": "00000554"
+  },
+  {
+    "ID": "00000556",
+    "text": "…괜찮아요. 정상적인 점검 알림이네요.",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/greeting.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000557",
+    "before": "00000555"
+  },
+  {
+    "ID": "00000557",
+    "text": "놀랐죠? 이제 안심해도 돼요.",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/happy.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000558",
+    "before": "00000556"
+  },
+  {
+    "ID": "00000558",
+    "text": "선배님, 갑자기 엄청 침착해지셨네요.",
+    "role": "나",
+    "character_figure": "assets/character/moon_ga_eul/happy.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000559",
+    "before": "00000557"
+  },
+  {
+    "ID": "00000559",
+    "text": "가을 언니는 원래 저래. 평소에는 걱정이 많은데 정작 중요한 순간에는 안 떨더라.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/greeting.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000560",
+    "before": "00000558"
+  },
+  {
+    "ID": "00000560",
+    "text": "그야… 제가 떨면 다른 사람들도 불안해지잖아요.",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/thinking.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000561",
+    "before": "00000559"
+  },
+  {
+    "ID": "00000561",
+    "text": "① 선배님 같은 연구자가 있어서 안심이 되네요.\n② 선배님도 제가 지켜드릴게요.",
+    "role": "선택지",
+    "character_figure": "assets/character/moon_ga_eul/thinking.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": [
+      "00000562",
+      "00000566"
+    ],
+    "before": "00000560"
+  },
+  {
+    "ID": "00000562",
+    "text": "정말… 그렇게 생각해요?",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/surprised.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000563",
+    "before": "00000561"
+  },
+  {
+    "ID": "00000563",
+    "text": "맨날 잔소리만 한다는 이야기를 들어서…",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/thinking.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000564",
+    "before": "00000562"
+  },
+  {
+    "ID": "00000564",
+    "text": "그런 말을 들으니까 조금 기쁘네요.",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/happy.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000565",
+    "before": "00000563"
+  },
+  {
+    "ID": "00000565",
+    "text": "앞으로도 열심히 해야겠어요!",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/happy.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000573",
+    "before": "00000564"
+  },
+  {
+    "ID": "00000566",
+    "text": "저, 저를요?!",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/surprised.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000567",
+    "before": "00000561"
+  },
+  {
+    "ID": "00000567",
+    "text": "신입생이 무슨 소리를 하는 거예요!",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/flustered.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000568",
+    "before": "00000566"
+  },
+  {
+    "ID": "00000568",
+    "text": "제가 선배니까 당연히 제가 챙겨줘야죠!",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/flustered.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000569",
+    "before": "00000567"
+  },
+  {
+    "ID": "00000569",
+    "text": "선배님도 누군가 챙겨주면 좋잖아요.",
+    "role": "나",
+    "character_figure": "assets/character/moon_ga_eul/flustered.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000570",
+    "before": "00000568"
+  },
+  {
+    "ID": "00000570",
+    "text": "…그건 그렇지만…",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/flustered.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000571",
+    "before": "00000569"
+  },
+  {
+    "ID": "00000571",
+    "text": "으으… 그런 말 함부로 하는 거 아니에요.",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/flustered.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000572",
+    "before": "00000570"
+  },
+  {
+    "ID": "00000572",
+    "text": "…괜히 기대하게 되니까.",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/flustered.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000573",
+    "before": "00000571"
+  },
+  {
+    "ID": "00000573",
+    "text": "…여기 연구실 맞지?",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/thinking.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000574",
+    "before": [
+      "00000565",
+      "00000572"
+    ]
+  },
+  {
+    "ID": "00000574",
+    "text": "네?",
+    "role": "나",
+    "character_figure": "assets/character/park_ji_an/thinking.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000575",
+    "before": "00000573"
+  },
+  {
+    "ID": "00000575",
+    "text": "아무리 봐도 연애 시뮬레이션 같은데.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/happy.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000576",
+    "before": "00000574"
+  },
+  {
+    "ID": "00000576",
+    "text": "지, 지안아!",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/flustered.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000577",
+    "before": "00000575"
+  },
+  {
+    "ID": "00000577",
+    "text": "가을 선배는 얼른 연구실 안내 자료로 자신의 얼굴을 가렸다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/moon_ga_eul/flustered.png",
+    "background": "assets/background/lab.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000578",
+    "before": "00000576"
+  },
+  {
+    "ID": "00000578",
+    "text": "연구실을 둘러본 우리는 잠시 쉬기 위해 카페에 들렀다.",
+    "role": "내레이션",
+    "character_figure": null,
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000579",
+    "before": "00000577"
+  },
+  {
+    "ID": "00000579",
+    "text": "현재 시각 기준으로 원래 계획보다 23분 늦어졌어.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/thinking.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000580",
+    "before": "00000578"
+  },
+  {
+    "ID": "00000580",
+    "text": "하아… 오늘 일정은 완전히 망했네.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/flustered.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000581",
+    "before": "00000579"
+  },
+  {
+    "ID": "00000581",
+    "text": "그래도 아무도 안 다쳤잖아!",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/happy.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000582",
+    "before": "00000580"
+  },
+  {
+    "ID": "00000582",
+    "text": "언니의 성공 기준은 대체 뭐야?",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/thinking.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000583",
+    "before": "00000581"
+  },
+  {
+    "ID": "00000583",
+    "text": "모두가 안전하게 돌아가는 것!",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/happy.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000584",
+    "before": "00000582"
+  },
+  {
+    "ID": "00000584",
+    "text": "저는 오늘 엄청 재미있었는데요.",
+    "role": "나",
+    "character_figure": "assets/character/moon_ga_eul/happy.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000585",
+    "before": "00000583"
+  },
+  {
+    "ID": "00000585",
+    "text": "…정말?",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/surprised.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000586",
+    "before": "00000584"
+  },
+  {
+    "ID": "00000586",
+    "text": "네. 두 선배님 덕분에 학교에 대해서도 많이 알게 됐고요.",
+    "role": "나",
+    "character_figure": "assets/character/park_ji_an/surprised.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000587",
+    "before": "00000585"
+  },
+  {
+    "ID": "00000587",
+    "text": "다행이다… 혹시 재미없었을까 봐 걱정했는데.",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/happy.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000588",
+    "before": "00000586"
+  },
+  {
+    "ID": "00000588",
+    "text": "나도 아까부터 신경 쓰였어.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/thinking.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000589",
+    "before": "00000587"
+  },
+  {
+    "ID": "00000589",
+    "text": "두 분 다 걱정이 정말 많으시네요.",
+    "role": "나",
+    "character_figure": "assets/character/park_ji_an/thinking.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000590",
+    "before": "00000588"
+  },
+  {
+    "ID": "00000590",
+    "text": "어쩔 수 없어요. 걱정되는 게 너무 많으니까…",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/thinking.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000591",
+    "before": "00000589"
+  },
+  {
+    "ID": "00000591",
+    "text": "그러게. 아무 생각 없이 살 수 있으면 좋겠다.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/thinking.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000592",
+    "before": "00000590"
+  },
+  {
+    "ID": "00000592",
+    "text": "그럼 지금부터는 아무 걱정도 하지 말고 음료나 마셔요.",
+    "role": "나",
+    "character_figure": "assets/character/park_ji_an/thinking.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000593",
+    "before": "00000591"
+  },
+  {
+    "ID": "00000593",
+    "text": "그렇게 쉽게 되는 일이 아니거든.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/flustered.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000594",
+    "before": "00000592"
+  },
+  {
+    "ID": "00000594",
+    "text": "맞아요. 카페인 섭취량도 조절해야 하고…",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/thinking.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000595",
+    "before": "00000593"
+  },
+  {
+    "ID": "00000595",
+    "text": "…두 분 정말 대단하시네요.",
+    "role": "나",
+    "character_figure": "assets/character/moon_ga_eul/thinking.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000596",
+    "before": "00000594"
+  },
+  {
+    "ID": "00000596",
+    "text": "우리는 음료를 주문하고 창가 자리에 앉았다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/moon_ga_eul/thinking.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000597",
+    "before": "00000595"
+  },
+  {
+    "ID": "00000597",
+    "text": "그런데 너는 앞으로 대학에서 뭘 하고 싶어?",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/greeting.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000598",
+    "before": "00000596"
+  },
+  {
+    "ID": "00000598",
+    "text": "① 지안 선배랑 같이 알고리즘 공부를 하고 싶어요.\n② 가을 선배처럼 멋진 연구를 해보고 싶어요.\n③ 두 선배님이랑 자주 데이트하고 싶어요.",
+    "role": "선택지",
+    "character_figure": "assets/character/park_ji_an/greeting.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": [
+      "00000599",
+      "00000604",
+      "00000610"
+    ],
+    "before": "00000597"
+  },
+  {
+    "ID": "00000599",
+    "text": "나랑 같이?",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/surprised.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000600",
+    "before": "00000598"
+  },
+  {
+    "ID": "00000600",
+    "text": "그러면 일주일에 두 번 정도 스터디를 하고… 문제집은 이걸로 하고…",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/happy.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000601",
+    "before": "00000599"
+  },
+  {
+    "ID": "00000601",
+    "text": "지안아, 표정이 엄청 밝아졌는데?",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/happy.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000602",
+    "before": "00000600"
+  },
+  {
+    "ID": "00000602",
+    "text": "…새로운 스터디원이 생기니까 그런 거야.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/flustered.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000603",
+    "before": "00000601"
+  },
+  {
+    "ID": "00000603",
+    "text": "다른 이유는 없어!",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/flustered.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000620",
+    "before": "00000602"
+  },
+  {
+    "ID": "00000604",
+    "text": "정말요? 연구에 관심 있어요?",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/surprised.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000605",
+    "before": "00000598"
+  },
+  {
+    "ID": "00000605",
+    "text": "그러면 제가 기초부터 알려줄게요!",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/happy.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000606",
+    "before": "00000604"
+  },
+  {
+    "ID": "00000606",
+    "text": "물론 안전교육부터 받아야 하지만…",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/thinking.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000607",
+    "before": "00000605"
+  },
+  {
+    "ID": "00000607",
+    "text": "38페이지요?",
+    "role": "나",
+    "character_figure": "assets/character/moon_ga_eul/thinking.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000608",
+    "before": "00000606"
+  },
+  {
+    "ID": "00000608",
+    "text": "…신입생 특별 할인으로 20페이지!",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/happy.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000609",
+    "before": "00000607"
+  },
+  {
+    "ID": "00000609",
+    "text": "그게 무슨 할인이야…",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/thinking.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000620",
+    "before": "00000608"
+  },
+  {
+    "ID": "00000610",
+    "text": "…콜록! 콜록!",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/surprised.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000611",
+    "before": "00000598"
+  },
+  {
+    "ID": "00000611",
+    "text": "지안아! 괜찮아?! 물 마셔!",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/surprised.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000612",
+    "before": "00000610"
+  },
+  {
+    "ID": "00000612",
+    "text": "아니, 갑자기 무슨 소리를 하는 거야?!",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/flustered.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000613",
+    "before": "00000611"
+  },
+  {
+    "ID": "00000613",
+    "text": "데이트라니… 아직 만난 지 하루밖에 안 됐잖아요!",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/flustered.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000614",
+    "before": "00000612"
+  },
+  {
+    "ID": "00000614",
+    "text": "오늘도 데이트 같아서 좋았거든요.",
+    "role": "나",
+    "character_figure": "assets/character/moon_ga_eul/flustered.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000615",
+    "before": "00000613"
+  },
+  {
+    "ID": "00000615",
+    "text": "데, 데이트…",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/flustered.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000616",
+    "before": "00000614"
+  },
+  {
+    "ID": "00000616",
+    "text": "지안 선배가 조용히 플래너를 펼쳤다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/park_ji_an/flustered.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000617",
+    "before": "00000615"
+  },
+  {
+    "ID": "00000617",
+    "text": "지안아, 너 지금 설마 다음 데이트 일정 확인하는 거야?",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/surprised.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000618",
+    "before": "00000616"
+  },
+  {
+    "ID": "00000618",
+    "text": "아니거든?! 그냥 확인하는 거거든?!",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/flustered.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000619",
+    "before": "00000617"
+  },
+  {
+    "ID": "00000619",
+    "text": "하하하!",
+    "role": "나",
+    "character_figure": "assets/character/park_ji_an/flustered.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000620",
+    "before": "00000618"
+  },
+  {
+    "ID": "00000620",
+    "text": "카페 창문 너머로 따뜻한 햇살이 들어왔다.",
+    "role": "내레이션",
+    "character_figure": null,
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000621",
+    "before": [
+      "00000603",
+      "00000609",
+      "00000619"
+    ]
+  },
+  {
+    "ID": "00000621",
+    "text": "오늘은 계획대로 된 게 거의 없네.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/thinking.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000622",
+    "before": "00000620"
+  },
+  {
+    "ID": "00000622",
+    "text": "그래서 별로였어요?",
+    "role": "나",
+    "character_figure": "assets/character/park_ji_an/thinking.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000623",
+    "before": "00000621"
+  },
+  {
+    "ID": "00000623",
+    "text": "…아니.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/flustered.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000624",
+    "before": "00000622"
+  },
+  {
+    "ID": "00000624",
+    "text": "이상하게도 그렇게 나쁘지는 않았어.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/happy.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000625",
+    "before": "00000623"
+  },
+  {
+    "ID": "00000625",
+    "text": "저도 오늘은 걱정했던 것보다 훨씬 즐거웠어요.",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/happy.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000626",
+    "before": "00000624"
+  },
+  {
+    "ID": "00000626",
+    "text": "다음에는 조금 더 편하게 놀러 가도 좋겠네요.",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/happy.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000627",
+    "before": "00000625"
+  },
+  {
+    "ID": "00000627",
+    "text": "그러면 다음 투어 일정은…",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/thinking.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000628",
+    "before": "00000626"
+  },
+  {
+    "ID": "00000628",
+    "text": "또 계획 세우시려고요?",
+    "role": "나",
+    "character_figure": "assets/character/park_ji_an/thinking.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000629",
+    "before": "00000627"
+  },
+  {
+    "ID": "00000629",
+    "text": "…이번에는 반만 세울게.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/happy.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000630",
+    "before": "00000628"
+  },
+  {
+    "ID": "00000630",
+    "text": "세 사람은 서로의 얼굴을 바라보다 웃음을 터뜨렸다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/park_ji_an/happy.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000631",
+    "before": "00000629"
+  },
+  {
+    "ID": "00000631",
+    "text": "동아리연합회 면접 안내 알림이 도착했습니다.",
+    "role": "시스템",
+    "character_figure": null,
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000632",
+    "before": "00000630"
+  },
+  {
+    "ID": "00000632",
+    "text": "아! 벌써 면접 시간이 다 됐네요.",
+    "role": "나",
+    "character_figure": "assets/character/park_ji_an/happy.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000633",
+    "before": "00000631"
+  },
+  {
+    "ID": "00000633",
+    "text": "잠깐. 동아리연합회 면접이 있다고?",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/surprised.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000634",
+    "before": "00000632"
+  },
+  {
+    "ID": "00000634",
+    "text": "네. 지원했거든요.",
+    "role": "나",
+    "character_figure": "assets/character/park_ji_an/surprised.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000635",
+    "before": "00000633"
+  },
+  {
+    "ID": "00000635",
+    "text": "예상 질문은 준비했어? 자기소개는? 지원 동기는? 마지막으로 하고 싶은 말은?",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/thinking.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000636",
+    "before": "00000634"
+  },
+  {
+    "ID": "00000636",
+    "text": "긴장해서 말이 안 나오면 어떡하지? 물은 챙겼어요? 면접장 위치는 알아요?",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/thinking.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000637",
+    "before": "00000635"
+  },
+  {
+    "ID": "00000637",
+    "text": "두 분 덕분에 갑자기 엄청 긴장되기 시작했어요.",
+    "role": "나",
+    "character_figure": "assets/character/moon_ga_eul/thinking.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000638",
+    "before": "00000636"
+  },
+  {
+    "ID": "00000638",
+    "text": "아…",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/flustered.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000639",
+    "before": "00000637"
+  },
+  {
+    "ID": "00000639",
+    "text": "미, 미안해요…",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/flustered.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000640",
+    "before": "00000638"
+  },
+  {
+    "ID": "00000640",
+    "text": "두 선배는 서로를 바라보았다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/moon_ga_eul/flustered.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000641",
+    "before": "00000639"
+  },
+  {
+    "ID": "00000641",
+    "text": "…뭐, 예상하지 못한 질문이 나올 수도 있겠지.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/thinking.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000642",
+    "before": "00000640"
+  },
+  {
+    "ID": "00000642",
+    "text": "그래도 모든 상황을 완벽하게 준비할 필요는 없을지도 몰라.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/thinking.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000643",
+    "before": "00000641"
+  },
+  {
+    "ID": "00000643",
+    "text": "오늘도 계획대로 된 건 별로 없었지만 재미있었으니까.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/happy.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000644",
+    "before": "00000642"
+  },
+  {
+    "ID": "00000644",
+    "text": "맞아요. 면접에서 조금 실수해도 괜찮아요.",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/happy.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000645",
+    "before": "00000643"
+  },
+  {
+    "ID": "00000645",
+    "text": "실수한다고 큰일이 나는 건 아니니까요.",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/greeting.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000646",
+    "before": "00000644"
+  },
+  {
+    "ID": "00000646",
+    "text": "선배님들이 그런 말씀을 하시니까 신기하네요.",
+    "role": "나",
+    "character_figure": "assets/character/moon_ga_eul/greeting.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000647",
+    "before": "00000645"
+  },
+  {
+    "ID": "00000647",
+    "text": "…나도 내가 이런 말을 하게 될 줄 몰랐어.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/flustered.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000648",
+    "before": "00000646"
+  },
+  {
+    "ID": "00000648",
+    "text": "후후, 우리도 신입생 친구한테 배운 게 있나 봐요.",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/happy.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000649",
+    "before": "00000647"
+  },
+  {
+    "ID": "00000649",
+    "text": "아, 그리고 연락처 알려줘.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/greeting.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000650",
+    "before": "00000648"
+  },
+  {
+    "ID": "00000650",
+    "text": "면접 결과도 궁금하고… 다음에 만날 일정도 잡아야 하니까.",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/flustered.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000651",
+    "before": "00000649"
+  },
+  {
+    "ID": "00000651",
+    "text": "저도요! 학교생활 하다가 곤란한 일이 생기면 연락해요.",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/happy.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000652",
+    "before": "00000650"
+  },
+  {
+    "ID": "00000652",
+    "text": "박지안, 문가을의 연락처를 획득했습니다.",
+    "role": "시스템",
+    "character_figure": null,
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000653",
+    "before": "00000651"
+  },
+  {
+    "ID": "00000653",
+    "text": "감사합니다. 다음에 또 봬요!",
+    "role": "나",
+    "character_figure": "assets/character/moon_ga_eul/happy.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000654",
+    "before": "00000652"
+  },
+  {
+    "ID": "00000654",
+    "text": "면접 잘 보고 와요! 뛰어가다가 넘어지지 말고!",
+    "role": "문가을",
+    "character_figure": "assets/character/moon_ga_eul/happy.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000655",
+    "before": "00000653"
+  },
+  {
+    "ID": "00000655",
+    "text": "면접장까지 걸어서 4분이면 충분해. 천천히 가!",
+    "role": "박지안",
+    "character_figure": "assets/character/park_ji_an/happy.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000656",
+    "before": "00000654"
+  },
+  {
+    "ID": "00000656",
+    "text": "네에!",
+    "role": "나",
+    "character_figure": "assets/character/park_ji_an/happy.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000657",
+    "before": "00000655"
+  },
+  {
+    "ID": "00000657",
+    "text": "두 선배의 배웅을 받으며 면접장으로 향했다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/park_ji_an/happy.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000658",
+    "before": "00000656"
+  },
+  {
+    "ID": "00000658",
+    "text": "앞으로의 대학 생활에는 분명 예상하지 못한 일들이 많이 생길 것이다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/park_ji_an/happy.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000659",
+    "before": "00000657"
+  },
+  {
+    "ID": "00000659",
+    "text": "실패할 수도 있고, 계획이 틀어질 수도 있다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/park_ji_an/happy.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000660",
+    "before": "00000658"
+  },
+  {
+    "ID": "00000660",
+    "text": "하지만 가끔은 그런 순간에 예상하지 못했던 좋은 일이 찾아오는지도 모르겠다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/park_ji_an/happy.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000661",
+    "before": "00000659"
+  },
+  {
+    "ID": "00000661",
+    "text": "…그래도 면접은 제발 잘 봤으면 좋겠다.",
+    "role": "나",
+    "character_figure": "assets/character/park_ji_an/happy.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00000662",
+    "before": "00000660"
+  },
+  {
+    "ID": "00000662",
+    "text": "[첫 번째 스토리 — 불안 루트 종료]",
+    "role": "시스템",
+    "character_figure": null,
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00000663",
+    "before": "00000661"
+  },
+  {
+    "ID": "00000663",
+    "text": "[두 번째 스토리 — 동아리연합회 면접 시작]",
+    "role": "시스템",
+    "character_figure": null,
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": null,
+    "before": "00000662"
+  }
+]

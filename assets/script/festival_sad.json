@@ -1,0 +1,2793 @@
+[
+  {
+    "ID": "00001130",
+    "text": "동아리연합회 면접을 마치고 합격 소식을 들은 나는 담당 선배 배정을 기다리고 있었다.",
+    "role": "내레이션",
+    "character_figure": null,
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001131",
+    "before": "00000905"
+  },
+  {
+    "ID": "00001131",
+    "text": "합격했는데도 뭔가 생각이 많아 보이네요.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/greeting.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001132",
+    "before": "00001130"
+  },
+  {
+    "ID": "00001132",
+    "text": "아… 면접에서 했던 대답들이 자꾸 생각나서요.",
+    "role": "나",
+    "character_figure": "assets/character/han_seo_yoon/greeting.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001133",
+    "before": "00001131"
+  },
+  {
+    "ID": "00001133",
+    "text": "조금 더 잘할 수 있었을 것 같기도 하고…",
+    "role": "나",
+    "character_figure": "assets/character/han_seo_yoon/greeting.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001134",
+    "before": "00001132"
+  },
+  {
+    "ID": "00001134",
+    "text": "저는 충분히 좋은 대답이었다고 생각해요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/greeting.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001135",
+    "before": "00001133"
+  },
+  {
+    "ID": "00001135",
+    "text": "특히 열심히 준비한 부스에 아무도 찾아오지 않는다는 질문에서요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/greeting.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001136",
+    "before": "00001134"
+  },
+  {
+    "ID": "00001136",
+    "text": "결과뿐만 아니라 그 과정에서 느끼는 감정도 중요하게 생각하는 것 같더군요.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001137",
+    "before": "00001135"
+  },
+  {
+    "ID": "00001137",
+    "text": "그러면 하람이랑 린이가 준비하는 부스에 함께하는 건 어떨까요?",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/thinking.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001138",
+    "before": "00001136"
+  },
+  {
+    "ID": "00001138",
+    "text": "두 사람 모두 학생들에게 의미 있는 추억을 남겨주는 부스를 준비하고 있거든요.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/greeting.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001139",
+    "before": "00001137"
+  },
+  {
+    "ID": "00001139",
+    "text": "저는… 좋아요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001140",
+    "before": "00001138"
+  },
+  {
+    "ID": "00001140",
+    "text": "새로운 팀원이 생기는 건 환영이죠.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001141",
+    "before": "00001139"
+  },
+  {
+    "ID": "00001141",
+    "text": "좋아요! 그러면 그렇게 배정할게요.",
+    "role": "한서윤",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001142",
+    "before": "00001140"
+  },
+  {
+    "ID": "00001142",
+    "text": "환원제 담당 선배로 윤하람, 남궁린이 배정되었습니다.",
+    "role": "시스템",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": [
+      "00001143",
+      "00001150"
+    ],
+    "before": "00001141",
+    "event": "conditional_branch",
+    "condition_variable": "campus_tour_emotion",
+    "condition_next": {
+      "happy": "00001150",
+      "sad": "00001143",
+      "anxious": "00001150"
+    }
+  },
+  {
+    "ID": "00001143",
+    "text": "어? 또 두 선배님이랑 함께하게 됐네요!",
+    "role": "나",
+    "character_figure": "assets/character/han_seo_yoon/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001144",
+    "before": "00001142"
+  },
+  {
+    "ID": "00001144",
+    "text": "그러게요… 생각보다 빨리 다시 만났네요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001145",
+    "before": "00001143"
+  },
+  {
+    "ID": "00001145",
+    "text": "다음 장면에서 만나자고 했었지?",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/thinking.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001146",
+    "before": "00001144"
+  },
+  {
+    "ID": "00001146",
+    "text": "아무래도 우리 이야기는 아직 끝나지 않은 모양이네.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001147",
+    "before": "00001145"
+  },
+  {
+    "ID": "00001147",
+    "text": "저도… 다시 함께할 수 있어서 기뻐요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001148",
+    "before": "00001146"
+  },
+  {
+    "ID": "00001148",
+    "text": "이번에도 잘 부탁드립니다!",
+    "role": "나",
+    "character_figure": "assets/character/yoon_ha_ram/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001149",
+    "before": "00001147"
+  },
+  {
+    "ID": "00001149",
+    "text": "이번에는 조금 더 긴 이야기가 되겠는걸.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001162",
+    "before": "00001148"
+  },
+  {
+    "ID": "00001150",
+    "text": "아까 면접에서는 제대로 인사를 못 드렸네요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/greeting.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001151",
+    "before": "00001142"
+  },
+  {
+    "ID": "00001151",
+    "text": "저는 사진·미술 동아리 메플에서 활동하는 윤하람이라고 해요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/greeting.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001152",
+    "before": "00001150"
+  },
+  {
+    "ID": "00001152",
+    "text": "남궁린. 연극 동아리에서 배우를 하고 있어.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001153",
+    "before": "00001151"
+  },
+  {
+    "ID": "00001153",
+    "text": "안녕하세요! 앞으로 잘 부탁드립니다.",
+    "role": "나",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001154",
+    "before": "00001152"
+  },
+  {
+    "ID": "00001154",
+    "text": "저희가 조금 조용한 편이라… 재미없으실 수도 있어요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001155",
+    "before": "00001153"
+  },
+  {
+    "ID": "00001155",
+    "text": "아니에요! 두 분이랑 함께하게 돼서 좋아요.",
+    "role": "나",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001156",
+    "before": "00001154"
+  },
+  {
+    "ID": "00001156",
+    "text": "…정말요?",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/flustered.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001157",
+    "before": "00001155"
+  },
+  {
+    "ID": "00001157",
+    "text": "처음 만난 선배들을 안심시키는 신입생이라니. 재미있네.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001158",
+    "before": "00001156"
+  },
+  {
+    "ID": "00001158",
+    "text": "하하… 저도 사실 조금 긴장되거든요.",
+    "role": "나",
+    "character_figure": "assets/character/namgung_rin/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001159",
+    "before": "00001157"
+  },
+  {
+    "ID": "00001159",
+    "text": "그럼 서로 긴장하지 않도록 노력해 볼까?",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/thinking.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001160",
+    "before": "00001158"
+  },
+  {
+    "ID": "00001160",
+    "text": "네… 앞으로 천천히 친해져요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001161",
+    "before": "00001159"
+  },
+  {
+    "ID": "00001161",
+    "text": "하람 선배가 조심스럽게 미소 지었다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001162",
+    "before": "00001160"
+  },
+  {
+    "ID": "00001162",
+    "text": "자, 그러면 우리만의 이야기를 만들어 볼까?",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/thinking.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001163",
+    "before": [
+      "00001149",
+      "00001161"
+    ]
+  },
+  {
+    "ID": "00001163",
+    "text": "이번 축제가 오래 기억에 남는 시간이었으면 좋겠어요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001164",
+    "before": "00001162"
+  },
+  {
+    "ID": "00001164",
+    "text": "저도요!",
+    "role": "나",
+    "character_figure": "assets/character/yoon_ha_ram/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001165",
+    "before": "00001163"
+  },
+  {
+    "ID": "00001165",
+    "text": "그렇게 나는 두 선배와 함께 환원제를 준비하게 되었다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/yoon_ha_ram/happy.png",
+    "background": "assets/background/classroom.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001166",
+    "before": "00001164"
+  },
+  {
+    "ID": "00001166",
+    "text": "며칠 후, 우리는 환원제 부스 기획을 위해 메플 동아리실에 모였다.",
+    "role": "내레이션",
+    "character_figure": null,
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001167",
+    "before": "00001165"
+  },
+  {
+    "ID": "00001167",
+    "text": "저는 이번 축제에서 사진을 활용한 부스를 만들어 보고 싶어요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/greeting.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001168",
+    "before": "00001166"
+  },
+  {
+    "ID": "00001168",
+    "text": "사진을 찍어주는 부스인가요?",
+    "role": "나",
+    "character_figure": "assets/character/yoon_ha_ram/greeting.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001169",
+    "before": "00001167"
+  },
+  {
+    "ID": "00001169",
+    "text": "네. 친구들이랑 함께 사진을 찍고, 서로에게 짧은 편지도 남기는 거예요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/greeting.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001170",
+    "before": "00001168"
+  },
+  {
+    "ID": "00001170",
+    "text": "일종의 추억 보관소네.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001171",
+    "before": "00001169"
+  },
+  {
+    "ID": "00001171",
+    "text": "축제는 하루면 끝나지만… 사진과 편지는 그 이후에도 남으니까요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001172",
+    "before": "00001170"
+  },
+  {
+    "ID": "00001172",
+    "text": "좋은 생각인데요?",
+    "role": "나",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001173",
+    "before": "00001171"
+  },
+  {
+    "ID": "00001173",
+    "text": "그러면 사진을 찍을 수 있도록 작은 무대도 만들어 보자.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001174",
+    "before": "00001172"
+  },
+  {
+    "ID": "00001174",
+    "text": "방문객들이 각자 자기 이야기의 주인공이 되는 거야.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001175",
+    "before": "00001173"
+  },
+  {
+    "ID": "00001175",
+    "text": "와… 예쁠 것 같아요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001176",
+    "before": "00001174"
+  },
+  {
+    "ID": "00001176",
+    "text": "그럼 부스 이름은 어떻게 할까요?",
+    "role": "나",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001177",
+    "before": "00001175"
+  },
+  {
+    "ID": "00001177",
+    "text": "① 추억 보관소\n② 오늘이라는 한 장면\n③ 잊지 못할 우리의 순간",
+    "role": "선택지",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": [
+      "00001178",
+      "00001181",
+      "00001184"
+    ],
+    "before": "00001176"
+  },
+  {
+    "ID": "00001178",
+    "text": "추억 보관소…",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001179",
+    "before": "00001177"
+  },
+  {
+    "ID": "00001179",
+    "text": "소중한 순간을 잃어버리지 않도록 보관해 주는 곳 같네요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/greeting.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001180",
+    "before": "00001178"
+  },
+  {
+    "ID": "00001180",
+    "text": "따뜻하고 기억하기 좋은 이름이야.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/thinking.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001188",
+    "before": "00001179"
+  },
+  {
+    "ID": "00001181",
+    "text": "오늘이라는 한 장면이라…",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/thinking.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001182",
+    "before": "00001177"
+  },
+  {
+    "ID": "00001182",
+    "text": "마음에 들어. 연극 제목으로 사용해도 좋겠어.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/happy.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001183",
+    "before": "00001181"
+  },
+  {
+    "ID": "00001183",
+    "text": "오늘이라는 시간이 한 장의 사진으로 남는다는 의미도 있겠네요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001188",
+    "before": "00001182"
+  },
+  {
+    "ID": "00001184",
+    "text": "우리의 순간…",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001185",
+    "before": "00001177"
+  },
+  {
+    "ID": "00001185",
+    "text": "어쩐지 조금 부끄러운 이름이네요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/flustered.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001186",
+    "before": "00001184"
+  },
+  {
+    "ID": "00001186",
+    "text": "부스 이름을 정하는 건지, 우리한테 고백하는 건지 모르겠는걸.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001187",
+    "before": "00001185"
+  },
+  {
+    "ID": "00001187",
+    "text": "그, 그런 의미는 아니었는데요!",
+    "role": "나",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001188",
+    "before": "00001186"
+  },
+  {
+    "ID": "00001188",
+    "text": "사람들이 나중에 사진을 보면서 행복했던 순간을 떠올릴 수 있으면 좋겠어요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/happy.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001189",
+    "before": [
+      "00001180",
+      "00001183",
+      "00001187"
+    ]
+  },
+  {
+    "ID": "00001189",
+    "text": "행복했던 순간만 남는 건 아니겠지만.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001190",
+    "before": "00001188"
+  },
+  {
+    "ID": "00001190",
+    "text": "무슨 뜻이에요?",
+    "role": "나",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001191",
+    "before": "00001189"
+  },
+  {
+    "ID": "00001191",
+    "text": "행복했던 기억은 가끔 슬퍼지기도 하거든.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/thinking.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001192",
+    "before": "00001190"
+  },
+  {
+    "ID": "00001192",
+    "text": "그때로 돌아갈 수 없다는 걸 깨닫게 되면 말이야.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001193",
+    "before": "00001191"
+  },
+  {
+    "ID": "00001193",
+    "text": "…그래도 저는 기억하지 못하는 것보다는 좋은 것 같아요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001194",
+    "before": "00001192"
+  },
+  {
+    "ID": "00001194",
+    "text": "두 선배는 잠시 말없이 서로를 바라보았다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001195",
+    "before": "00001193"
+  },
+  {
+    "ID": "00001195",
+    "text": "그러면 우리도 이번 축제를 꼭 사진으로 남겨요.",
+    "role": "나",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001196",
+    "before": "00001194"
+  },
+  {
+    "ID": "00001196",
+    "text": "…네. 꼭 그래요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/happy.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001197",
+    "before": "00001195"
+  },
+  {
+    "ID": "00001197",
+    "text": "부스에 필요한 물품을 구매하기 위해 우리는 학교 밖으로 나왔다.",
+    "role": "내레이션",
+    "character_figure": null,
+    "background": "assets/background/store.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001198",
+    "before": "00001196"
+  },
+  {
+    "ID": "00001198",
+    "text": "카메라 필름이랑 편지지, 사진을 걸어둘 장식품이 필요해요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/store.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001199",
+    "before": "00001197"
+  },
+  {
+    "ID": "00001199",
+    "text": "무대에 사용할 천이랑 조명 장식도 필요하고.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/thinking.png",
+    "background": "assets/background/store.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001200",
+    "before": "00001198"
+  },
+  {
+    "ID": "00001200",
+    "text": "생각보다 살 게 많네요.",
+    "role": "나",
+    "character_figure": "assets/character/namgung_rin/thinking.png",
+    "background": "assets/background/store.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001201",
+    "before": "00001199"
+  },
+  {
+    "ID": "00001201",
+    "text": "그러게. 둘이서 준비했으면 꽤 힘들었겠어.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/store.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001202",
+    "before": "00001200"
+  },
+  {
+    "ID": "00001202",
+    "text": "함께 와주셔서 감사해요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/happy.png",
+    "background": "assets/background/store.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001203",
+    "before": "00001201"
+  },
+  {
+    "ID": "00001203",
+    "text": "저도 같은 팀원이잖아요!",
+    "role": "나",
+    "character_figure": "assets/character/yoon_ha_ram/happy.png",
+    "background": "assets/background/store.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001204",
+    "before": "00001202"
+  },
+  {
+    "ID": "00001204",
+    "text": "문구점에 도착한 우리는 필요한 물품들을 하나씩 골랐다.",
+    "role": "내레이션",
+    "character_figure": null,
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001205",
+    "before": "00001203"
+  },
+  {
+    "ID": "00001205",
+    "text": "이 편지지… 예쁘지 않아요?",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/happy.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001206",
+    "before": "00001204"
+  },
+  {
+    "ID": "00001206",
+    "text": "하람 선배는 작은 꽃이 그려진 편지지를 내게 보여주었다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/yoon_ha_ram/happy.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001207",
+    "before": "00001205"
+  },
+  {
+    "ID": "00001207",
+    "text": "선배님이랑 잘 어울리네요.",
+    "role": "나",
+    "character_figure": "assets/character/yoon_ha_ram/happy.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001208",
+    "before": "00001206"
+  },
+  {
+    "ID": "00001208",
+    "text": "저랑… 어울린다고요?",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/flustered.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001209",
+    "before": "00001207"
+  },
+  {
+    "ID": "00001209",
+    "text": "네. 뭔가 차분하고 예쁜 느낌이라서요.",
+    "role": "나",
+    "character_figure": "assets/character/yoon_ha_ram/flustered.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001210",
+    "before": "00001208"
+  },
+  {
+    "ID": "00001210",
+    "text": "…감사해요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/happy.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001211",
+    "before": "00001209"
+  },
+  {
+    "ID": "00001211",
+    "text": "하람아, 편지지에 대고 그렇게 웃으면 어떡해.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001212",
+    "before": "00001210"
+  },
+  {
+    "ID": "00001212",
+    "text": "리, 린아…",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/flustered.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001213",
+    "before": "00001211"
+  },
+  {
+    "ID": "00001213",
+    "text": "조금 더 둘러보던 중, 린 선배가 작은 머리 장식을 집어 들었다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/yoon_ha_ram/flustered.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001214",
+    "before": "00001212"
+  },
+  {
+    "ID": "00001214",
+    "text": "이런 건 사진 촬영 소품으로 괜찮겠네.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001215",
+    "before": "00001213"
+  },
+  {
+    "ID": "00001215",
+    "text": "선배님이 한번 착용해 보세요.",
+    "role": "나",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001216",
+    "before": "00001214"
+  },
+  {
+    "ID": "00001216",
+    "text": "내가?",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/surprised.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001217",
+    "before": "00001215"
+  },
+  {
+    "ID": "00001217",
+    "text": "네! 잘 어울릴 것 같은데요.",
+    "role": "나",
+    "character_figure": "assets/character/namgung_rin/surprised.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001218",
+    "before": "00001216"
+  },
+  {
+    "ID": "00001218",
+    "text": "린 선배는 작은 리본 장식을 머리에 올렸다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/namgung_rin/surprised.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001219",
+    "before": "00001217"
+  },
+  {
+    "ID": "00001219",
+    "text": "…어때?",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/thinking.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001220",
+    "before": "00001218"
+  },
+  {
+    "ID": "00001220",
+    "text": "① 인형처럼 귀여워요.\n② 선배님은 뭘 해도 예쁘네요.",
+    "role": "선택지",
+    "character_figure": "assets/character/namgung_rin/thinking.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": [
+      "00001221",
+      "00001224"
+    ],
+    "before": "00001219"
+  },
+  {
+    "ID": "00001221",
+    "text": "인형이라…",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/thinking.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001222",
+    "before": "00001220"
+  },
+  {
+    "ID": "00001222",
+    "text": "작은 키 때문에 그런 말을 자주 듣기는 하는데.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001223",
+    "before": "00001221"
+  },
+  {
+    "ID": "00001223",
+    "text": "네가 말하니까 기분이 조금 다르네.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/flustered.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001227",
+    "before": "00001222"
+  },
+  {
+    "ID": "00001224",
+    "text": "…그런 말을 아무렇지도 않게 하는구나.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/flustered.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001225",
+    "before": "00001220"
+  },
+  {
+    "ID": "00001225",
+    "text": "사실이니까요.",
+    "role": "나",
+    "character_figure": "assets/character/namgung_rin/flustered.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001226",
+    "before": "00001224"
+  },
+  {
+    "ID": "00001226",
+    "text": "후후. 배우보다 관객이 더 능숙하게 사람을 설레게 하네.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/flustered.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001227",
+    "before": "00001225"
+  },
+  {
+    "ID": "00001227",
+    "text": "저기… 저도 사진 한 장 찍어도 될까요?",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001228",
+    "before": [
+      "00001223",
+      "00001226"
+    ]
+  },
+  {
+    "ID": "00001228",
+    "text": "하람아, 설마 지금 내 모습을?",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/surprised.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001229",
+    "before": "00001227"
+  },
+  {
+    "ID": "00001229",
+    "text": "찰칵!",
+    "role": "시스템",
+    "character_figure": "assets/character/namgung_rin/surprised.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001230",
+    "before": "00001228"
+  },
+  {
+    "ID": "00001230",
+    "text": "…귀엽다.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/happy.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001231",
+    "before": "00001229"
+  },
+  {
+    "ID": "00001231",
+    "text": "지워.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/thinking.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001232",
+    "before": "00001230"
+  },
+  {
+    "ID": "00001232",
+    "text": "싫어요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/greeting.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001233",
+    "before": "00001231"
+  },
+  {
+    "ID": "00001233",
+    "text": "하하하!",
+    "role": "나",
+    "character_figure": "assets/character/yoon_ha_ram/greeting.png",
+    "background": "assets/background/insidestore.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001234",
+    "before": "00001232"
+  },
+  {
+    "ID": "00001234",
+    "text": "필요한 물품들을 구매하고 나온 우리는 작은 카페에 들렀다.",
+    "role": "내레이션",
+    "character_figure": null,
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001235",
+    "before": "00001233"
+  },
+  {
+    "ID": "00001235",
+    "text": "이렇게 셋이서 학교 밖에 나오니까… 조금 신기하네요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001236",
+    "before": "00001234"
+  },
+  {
+    "ID": "00001236",
+    "text": "그러게요. 축제 준비보다는 데이트 같기도 하고요.",
+    "role": "나",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001237",
+    "before": "00001235"
+  },
+  {
+    "ID": "00001237",
+    "text": "데, 데이트요?",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/flustered.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001238",
+    "before": "00001236"
+  },
+  {
+    "ID": "00001238",
+    "text": "틀린 말은 아니지.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001239",
+    "before": "00001237"
+  },
+  {
+    "ID": "00001239",
+    "text": "같이 쇼핑하고, 카페에 오고, 서로 사진도 찍었으니까.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001240",
+    "before": "00001238"
+  },
+  {
+    "ID": "00001240",
+    "text": "린아… 그런 말을 너무 자연스럽게 하지 마…",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/flustered.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001241",
+    "before": "00001239"
+  },
+  {
+    "ID": "00001241",
+    "text": "왜? 싫어?",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/thinking.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001242",
+    "before": "00001240"
+  },
+  {
+    "ID": "00001242",
+    "text": "…싫지는 않지만.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/flustered.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001243",
+    "before": "00001241"
+  },
+  {
+    "ID": "00001243",
+    "text": "……",
+    "role": "나",
+    "character_figure": "assets/character/yoon_ha_ram/flustered.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001244",
+    "before": "00001242"
+  },
+  {
+    "ID": "00001244",
+    "text": "커피가 아직 뜨거워서인지, 아니면 다른 이유 때문인지 얼굴이 조금 달아올랐다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/yoon_ha_ram/flustered.png",
+    "background": "assets/background/caffee.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001245",
+    "before": "00001243"
+  },
+  {
+    "ID": "00001245",
+    "text": "학교로 돌아온 우리는 부스에서 사용할 사진과 편지의 예시를 제작하기 시작했다.",
+    "role": "내레이션",
+    "character_figure": null,
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001246",
+    "before": "00001244"
+  },
+  {
+    "ID": "00001246",
+    "text": "방문객들에게 편지를 어떻게 작성하면 되는지 보여줄 예시가 필요해요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001247",
+    "before": "00001245"
+  },
+  {
+    "ID": "00001247",
+    "text": "그러면 우리도 직접 써보자.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001248",
+    "before": "00001246"
+  },
+  {
+    "ID": "00001248",
+    "text": "누구한테 쓰는 건가요?",
+    "role": "나",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001249",
+    "before": "00001247"
+  },
+  {
+    "ID": "00001249",
+    "text": "평소에 하지 못했던 말을 전하고 싶은 사람에게.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001250",
+    "before": "00001248"
+  },
+  {
+    "ID": "00001250",
+    "text": "꼭 실제로 전달하지 않아도 괜찮겠죠?",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001251",
+    "before": "00001249"
+  },
+  {
+    "ID": "00001251",
+    "text": "물론이지.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001252",
+    "before": "00001250"
+  },
+  {
+    "ID": "00001252",
+    "text": "우리는 각자 편지지 한 장을 집어 들었다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001253",
+    "before": "00001251"
+  },
+  {
+    "ID": "00001253",
+    "text": "한동안 동아리실에는 펜이 종이 위를 움직이는 소리만 들렸다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001254",
+    "before": "00001252"
+  },
+  {
+    "ID": "00001254",
+    "text": "선배님들은 누구에게 쓰고 계세요?",
+    "role": "나",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001255",
+    "before": "00001253"
+  },
+  {
+    "ID": "00001255",
+    "text": "저는… 예전에 친했던 친구에게요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001256",
+    "before": "00001254"
+  },
+  {
+    "ID": "00001256",
+    "text": "대학에 오면서 자연스럽게 연락이 줄어들었거든요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/greeting.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001257",
+    "before": "00001255"
+  },
+  {
+    "ID": "00001257",
+    "text": "예전에는 매일 같이 있었는데… 이제는 어떻게 지내는지도 잘 모르겠어요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001258",
+    "before": "00001256"
+  },
+  {
+    "ID": "00001258",
+    "text": "많이 보고 싶으세요?",
+    "role": "나",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001259",
+    "before": "00001257"
+  },
+  {
+    "ID": "00001259",
+    "text": "…가끔요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001260",
+    "before": "00001258"
+  },
+  {
+    "ID": "00001260",
+    "text": "같이 찍었던 사진을 보면, 그때 조금 더 많은 이야기를 나눴으면 좋았겠다는 생각이 들어요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/greeting.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001261",
+    "before": "00001259"
+  },
+  {
+    "ID": "00001261",
+    "text": "…나도 비슷한 사람에게 쓰고 있어.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/thinking.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001262",
+    "before": "00001260"
+  },
+  {
+    "ID": "00001262",
+    "text": "린 선배도요?",
+    "role": "나",
+    "character_figure": "assets/character/namgung_rin/thinking.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001263",
+    "before": "00001261"
+  },
+  {
+    "ID": "00001263",
+    "text": "오래전에 함께 연극을 했던 사람이야.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001264",
+    "before": "00001262"
+  },
+  {
+    "ID": "00001264",
+    "text": "마지막 공연이 끝났을 때 제대로 인사하지 못했거든.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/thinking.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001265",
+    "before": "00001263"
+  },
+  {
+    "ID": "00001265",
+    "text": "다음 공연에서도 당연히 함께할 줄 알았으니까.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001266",
+    "before": "00001264"
+  },
+  {
+    "ID": "00001266",
+    "text": "린 선배는 편지지에 적힌 문장을 바라보았다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001267",
+    "before": "00001265"
+  },
+  {
+    "ID": "00001267",
+    "text": "마지막이라는 걸 미리 알았다면 조금 더 잘해줄 수 있었을 텐데.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/thinking.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001268",
+    "before": "00001266"
+  },
+  {
+    "ID": "00001268",
+    "text": "……",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001269",
+    "before": "00001267"
+  },
+  {
+    "ID": "00001269",
+    "text": "그러면 이번에는 후회하지 않도록 해요.",
+    "role": "나",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001270",
+    "before": "00001268"
+  },
+  {
+    "ID": "00001270",
+    "text": "이번에는?",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/surprised.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001271",
+    "before": "00001269"
+  },
+  {
+    "ID": "00001271",
+    "text": "우리 셋이 함께하는 시간이요.",
+    "role": "나",
+    "character_figure": "assets/character/namgung_rin/surprised.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001272",
+    "before": "00001270"
+  },
+  {
+    "ID": "00001272",
+    "text": "하고 싶은 말이 있으면 하고, 사진도 많이 찍고요.",
+    "role": "나",
+    "character_figure": "assets/character/namgung_rin/surprised.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001273",
+    "before": "00001271"
+  },
+  {
+    "ID": "00001273",
+    "text": "…좋아요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/happy.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001274",
+    "before": "00001272"
+  },
+  {
+    "ID": "00001274",
+    "text": "후후. 신입생에게 위로를 받게 될 줄은 몰랐네.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/happy.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001275",
+    "before": "00001273"
+  },
+  {
+    "ID": "00001275",
+    "text": "그러면 이번에는 서로에게 편지를 써보는 건 어때요?",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001276",
+    "before": "00001274"
+  },
+  {
+    "ID": "00001276",
+    "text": "서로에게요?",
+    "role": "나",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001277",
+    "before": "00001275"
+  },
+  {
+    "ID": "00001277",
+    "text": "네. 나중에 축제가 끝나면 열어보는 거예요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/greeting.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001278",
+    "before": "00001276"
+  },
+  {
+    "ID": "00001278",
+    "text": "좋은 생각이네.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/happy.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001279",
+    "before": "00001277"
+  },
+  {
+    "ID": "00001279",
+    "text": "① 두 선배님께 고마운 마음을 담은 편지를 쓴다.\n② 앞으로도 계속 함께하고 싶다는 편지를 쓴다.",
+    "role": "선택지",
+    "character_figure": "assets/character/namgung_rin/happy.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": [
+      "00001280",
+      "00001284"
+    ],
+    "before": "00001278"
+  },
+  {
+    "ID": "00001280",
+    "text": "나는 두 선배를 만나 즐거웠던 순간들과 고마웠던 일들을 편지에 담았다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/namgung_rin/happy.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001281",
+    "before": "00001279"
+  },
+  {
+    "ID": "00001281",
+    "text": "어떤 내용을 쓰셨는지 궁금하네요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/greeting.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001282",
+    "before": "00001280"
+  },
+  {
+    "ID": "00001282",
+    "text": "축제가 끝나면 알려드릴게요.",
+    "role": "나",
+    "character_figure": "assets/character/yoon_ha_ram/greeting.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001283",
+    "before": "00001281"
+  },
+  {
+    "ID": "00001283",
+    "text": "…기다리고 있을게요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001288",
+    "before": "00001282"
+  },
+  {
+    "ID": "00001284",
+    "text": "나는 축제가 끝난 이후에도 두 선배와 계속 함께하고 싶다는 마음을 편지에 담았다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/namgung_rin/happy.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001285",
+    "before": "00001279"
+  },
+  {
+    "ID": "00001285",
+    "text": "꽤 진지하게 쓰고 있네.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001286",
+    "before": "00001284"
+  },
+  {
+    "ID": "00001286",
+    "text": "중요한 내용이거든요.",
+    "role": "나",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001287",
+    "before": "00001285"
+  },
+  {
+    "ID": "00001287",
+    "text": "…그래? 그러면 나도 제대로 써야겠는걸.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/thinking.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001288",
+    "before": "00001286"
+  },
+  {
+    "ID": "00001288",
+    "text": "우리는 완성된 편지를 각각 봉투에 넣었다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/namgung_rin/happy.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001289",
+    "before": [
+      "00001283",
+      "00001287"
+    ]
+  },
+  {
+    "ID": "00001289",
+    "text": "축제가 끝날 때까지 열어보면 안 돼요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/greeting.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001290",
+    "before": "00001288"
+  },
+  {
+    "ID": "00001290",
+    "text": "약속을 어기면 다음 공연에서 상대 배우로 출연시키겠어.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001291",
+    "before": "00001289"
+  },
+  {
+    "ID": "00001291",
+    "text": "그건 오히려 좋은 거 아닌가요?",
+    "role": "나",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001292",
+    "before": "00001290"
+  },
+  {
+    "ID": "00001292",
+    "text": "…너, 꽤 능숙해졌네.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/thinking.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001293",
+    "before": "00001291"
+  },
+  {
+    "ID": "00001293",
+    "text": "세 사람의 작은 웃음소리가 조용한 동아리실을 채웠다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/namgung_rin/thinking.png",
+    "background": "assets/background/threedprinter.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001294",
+    "before": "00001292"
+  },
+  {
+    "ID": "00001294",
+    "text": "시간이 흘러 어느덧 환원제 전날이 되었다.",
+    "role": "내레이션",
+    "character_figure": null,
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001295",
+    "before": "00001293"
+  },
+  {
+    "ID": "00001295",
+    "text": "우리는 늦은 시간까지 사진 촬영 공간과 부스 장식을 준비하고 있었다.",
+    "role": "내레이션",
+    "character_figure": null,
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001296",
+    "before": "00001294"
+  },
+  {
+    "ID": "00001296",
+    "text": "이 사진은 여기에 걸면 좋을 것 같아요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/greeting.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001297",
+    "before": "00001295"
+  },
+  {
+    "ID": "00001297",
+    "text": "좋아. 그럼 조명은 이쪽에 두자.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001298",
+    "before": "00001296"
+  },
+  {
+    "ID": "00001298",
+    "text": "이제 거의 다 완성된 것 같네요!",
+    "role": "나",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001299",
+    "before": "00001297"
+  },
+  {
+    "ID": "00001299",
+    "text": "작은 조명 아래에는 사진을 찍을 수 있는 무대와 편지를 작성하는 공간이 마련되어 있었다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001300",
+    "before": "00001298"
+  },
+  {
+    "ID": "00001300",
+    "text": "예쁘다…",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001301",
+    "before": "00001299"
+  },
+  {
+    "ID": "00001301",
+    "text": "우리가 생각했던 모습이랑 정말 비슷해요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/greeting.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001302",
+    "before": "00001300"
+  },
+  {
+    "ID": "00001302",
+    "text": "생각보다 괜찮은 무대가 만들어졌네.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001303",
+    "before": "00001301"
+  },
+  {
+    "ID": "00001303",
+    "text": "내일 사람들이 많이 찾아왔으면 좋겠어요.",
+    "role": "나",
+    "character_figure": "assets/character/namgung_rin/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001304",
+    "before": "00001302"
+  },
+  {
+    "ID": "00001304",
+    "text": "그러게요…",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001305",
+    "before": "00001303"
+  },
+  {
+    "ID": "00001305",
+    "text": "하람 선배는 완성된 부스를 바라보며 미소 지었다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001306",
+    "before": "00001304"
+  },
+  {
+    "ID": "00001306",
+    "text": "그런데 조금 이상하네요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/greeting.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001307",
+    "before": "00001305"
+  },
+  {
+    "ID": "00001307",
+    "text": "뭐가요?",
+    "role": "나",
+    "character_figure": "assets/character/yoon_ha_ram/greeting.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001308",
+    "before": "00001306"
+  },
+  {
+    "ID": "00001308",
+    "text": "그렇게 기다렸던 축제인데… 막상 내일이라고 생각하니까 조금 아쉬워요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001309",
+    "before": "00001307"
+  },
+  {
+    "ID": "00001309",
+    "text": "축제가 끝나면 이렇게 셋이서 모일 일도 없어질 테니까요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/greeting.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001310",
+    "before": "00001308"
+  },
+  {
+    "ID": "00001310",
+    "text": "공연도 그래.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001311",
+    "before": "00001309"
+  },
+  {
+    "ID": "00001311",
+    "text": "몇 달 동안 준비해도 막이 내려오는 건 한순간이거든.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001312",
+    "before": "00001310"
+  },
+  {
+    "ID": "00001312",
+    "text": "관객들은 박수를 치고 돌아가지만, 배우에게는 그 이후의 빈 무대가 남지.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001313",
+    "before": "00001311"
+  },
+  {
+    "ID": "00001313",
+    "text": "……",
+    "role": "나",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001314",
+    "before": "00001312"
+  },
+  {
+    "ID": "00001314",
+    "text": "준비하는 동안 정말 즐거웠어요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001315",
+    "before": "00001313"
+  },
+  {
+    "ID": "00001315",
+    "text": "그래서인지 시간이 조금만 더 천천히 흘렀으면 좋겠어요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001316",
+    "before": "00001314"
+  },
+  {
+    "ID": "00001316",
+    "text": "① 축제가 끝나도 우리 계속 만나요.\n② 저도 지금 이 순간이 끝나지 않았으면 좋겠어요.",
+    "role": "선택지",
+    "character_figure": "assets/character/yoon_ha_ram/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": [
+      "00001317",
+      "00001321"
+    ],
+    "before": "00001315"
+  },
+  {
+    "ID": "00001317",
+    "text": "…정말 그래도 될까요?",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001318",
+    "before": "00001316"
+  },
+  {
+    "ID": "00001318",
+    "text": "당연하죠. 이제 친한 사이잖아요.",
+    "role": "나",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001319",
+    "before": "00001317"
+  },
+  {
+    "ID": "00001319",
+    "text": "다행이다…",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001320",
+    "before": "00001318"
+  },
+  {
+    "ID": "00001320",
+    "text": "그러면 우리 이야기의 마지막 장면은 아직 정해지지 않은 거네.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/thinking.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001326",
+    "before": "00001319"
+  },
+  {
+    "ID": "00001321",
+    "text": "…나와 같은 생각을 하고 있었구나.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/thinking.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001322",
+    "before": "00001316"
+  },
+  {
+    "ID": "00001322",
+    "text": "저도요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/greeting.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001323",
+    "before": "00001321"
+  },
+  {
+    "ID": "00001323",
+    "text": "지금 이 순간을 사진으로 남겨두고 싶을 정도로요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/greeting.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001324",
+    "before": "00001322"
+  },
+  {
+    "ID": "00001324",
+    "text": "하지만 시간이 멈추지는 않으니까.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/thinking.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001325",
+    "before": "00001323"
+  },
+  {
+    "ID": "00001325",
+    "text": "남은 시간을 소중하게 보내자.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/thinking.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001326",
+    "before": "00001324"
+  },
+  {
+    "ID": "00001326",
+    "text": "하람 선배가 카메라를 들어 완성된 부스를 촬영했다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/yoon_ha_ram/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001327",
+    "before": [
+      "00001320",
+      "00001325"
+    ]
+  },
+  {
+    "ID": "00001327",
+    "text": "찰칵!",
+    "role": "시스템",
+    "character_figure": "assets/character/yoon_ha_ram/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001328",
+    "before": "00001326"
+  },
+  {
+    "ID": "00001328",
+    "text": "내일도… 좋은 사진을 많이 찍을 수 있었으면 좋겠어요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001329",
+    "before": "00001327"
+  },
+  {
+    "ID": "00001329",
+    "text": "자, 내일은 우리 부스의 첫 공연이야.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001330",
+    "before": "00001328"
+  },
+  {
+    "ID": "00001330",
+    "text": "관객들에게 멋진 장면을 보여주자.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001331",
+    "before": "00001329"
+  },
+  {
+    "ID": "00001331",
+    "text": "네!",
+    "role": "나",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001332",
+    "before": "00001330"
+  },
+  {
+    "ID": "00001332",
+    "text": "축제가 기다려지면서도, 이상하게 마음 한편이 아려왔다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001333",
+    "before": "00001331"
+  },
+  {
+    "ID": "00001333",
+    "text": "마침내 환원제 당일이 찾아왔다.",
+    "role": "내레이션",
+    "character_figure": null,
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001334",
+    "before": "00001332"
+  },
+  {
+    "ID": "00001334",
+    "text": "캠퍼스 곳곳에서 음악이 흘러나오고, 학생들의 웃음소리가 들려왔다.",
+    "role": "내레이션",
+    "character_figure": null,
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001335",
+    "before": "00001333"
+  },
+  {
+    "ID": "00001335",
+    "text": "와… 다들 정말 즐거워 보이네요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001336",
+    "before": "00001334"
+  },
+  {
+    "ID": "00001336",
+    "text": "우리도 슬슬 준비해야겠어.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001337",
+    "before": "00001335"
+  },
+  {
+    "ID": "00001337",
+    "text": "필요한 물품은 전부 준비됐어요!",
+    "role": "나",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001338",
+    "before": "00001336"
+  },
+  {
+    "ID": "00001338",
+    "text": "저는 사진 촬영과 인화를 담당할게요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/greeting.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001339",
+    "before": "00001337"
+  },
+  {
+    "ID": "00001339",
+    "text": "나는 방문객 안내와 촬영 소품을 담당할게.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001340",
+    "before": "00001338"
+  },
+  {
+    "ID": "00001340",
+    "text": "너는 편지 작성 안내와 부스 운영을 부탁해.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001341",
+    "before": "00001339"
+  },
+  {
+    "ID": "00001341",
+    "text": "알겠습니다!",
+    "role": "나",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001342",
+    "before": "00001340"
+  },
+  {
+    "ID": "00001342",
+    "text": "조금 긴장되네요… 사람들이 많이 와주겠죠?",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001343",
+    "before": "00001341"
+  },
+  {
+    "ID": "00001343",
+    "text": "우리가 정성껏 준비한 만큼 찾아오는 사람도 있겠지.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001344",
+    "before": "00001342"
+  },
+  {
+    "ID": "00001344",
+    "text": "두 선배님이랑 함께니까 잘할 수 있을 거예요.",
+    "role": "나",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001345",
+    "before": "00001343"
+  },
+  {
+    "ID": "00001345",
+    "text": "…네!",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001346",
+    "before": "00001344"
+  },
+  {
+    "ID": "00001346",
+    "text": "환원제가 시작되었습니다.",
+    "role": "시스템",
+    "character_figure": "assets/character/yoon_ha_ram/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001347",
+    "before": "00001345"
+  },
+  {
+    "ID": "00001347",
+    "text": "잠시 후, 첫 번째 방문객들이 우리 부스 앞에 멈춰 섰다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/yoon_ha_ram/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001348",
+    "before": "00001346"
+  },
+  {
+    "ID": "00001348",
+    "text": "여기서는 뭘 하는 거예요?",
+    "role": "방문객",
+    "character_figure": null,
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001349",
+    "before": "00001347"
+  },
+  {
+    "ID": "00001349",
+    "text": "친구들과 함께 사진을 찍고 서로에게 편지를 남길 수 있는 부스입니다!",
+    "role": "나",
+    "character_figure": null,
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001350",
+    "before": "00001348"
+  },
+  {
+    "ID": "00001350",
+    "text": "사진은 바로 받아 가실 수 있어요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/greeting.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001351",
+    "before": "00001349"
+  },
+  {
+    "ID": "00001351",
+    "text": "오늘이라는 특별한 날의 주인공이 되어보세요.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001352",
+    "before": "00001350"
+  },
+  {
+    "ID": "00001352",
+    "text": "우와! 재미있겠다. 우리 같이 찍자!",
+    "role": "방문객",
+    "character_figure": null,
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001353",
+    "before": "00001351"
+  },
+  {
+    "ID": "00001353",
+    "text": "방문객들은 준비된 무대 앞에서 다정하게 포즈를 취했다.",
+    "role": "내레이션",
+    "character_figure": null,
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001354",
+    "before": "00001352"
+  },
+  {
+    "ID": "00001354",
+    "text": "하나, 둘, 셋…",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001355",
+    "before": "00001353"
+  },
+  {
+    "ID": "00001355",
+    "text": "찰칵!",
+    "role": "시스템",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001356",
+    "before": "00001354"
+  },
+  {
+    "ID": "00001356",
+    "text": "사진 너무 예쁘다! 감사합니다!",
+    "role": "방문객",
+    "character_figure": null,
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001357",
+    "before": "00001355"
+  },
+  {
+    "ID": "00001357",
+    "text": "…감사합니다.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001358",
+    "before": "00001356"
+  },
+  {
+    "ID": "00001358",
+    "text": "완성된 사진을 건네는 하람 선배의 얼굴에 작은 미소가 번졌다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/yoon_ha_ram/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001359",
+    "before": "00001357"
+  },
+  {
+    "ID": "00001359",
+    "text": "첫 번째 장면은 성공적이네.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001360",
+    "before": "00001358"
+  },
+  {
+    "ID": "00001360",
+    "text": "좋아요! 계속 열심히 해봐요!",
+    "role": "나",
+    "character_figure": "assets/character/namgung_rin/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001361",
+    "before": "00001359"
+  },
+  {
+    "ID": "00001361",
+    "text": "시간이 흐르면서 우리 부스에는 다양한 사람들이 찾아왔다.",
+    "role": "내레이션",
+    "character_figure": null,
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001362",
+    "before": "00001360"
+  },
+  {
+    "ID": "00001362",
+    "text": "입학 후 처음 친해진 친구들, 함께 공부하는 동기들, 졸업을 앞둔 선배들.",
+    "role": "내레이션",
+    "character_figure": null,
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001363",
+    "before": "00001361"
+  },
+  {
+    "ID": "00001363",
+    "text": "저마다 다른 이야기를 가진 사람들이 사진과 편지를 남겼다.",
+    "role": "내레이션",
+    "character_figure": null,
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001364",
+    "before": "00001362"
+  },
+  {
+    "ID": "00001364",
+    "text": "야, 우리 졸업하고도 계속 연락하는 거다?",
+    "role": "방문객",
+    "character_figure": null,
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001365",
+    "before": "00001363"
+  },
+  {
+    "ID": "00001365",
+    "text": "당연하지. 나중에 이 사진 보면서 또 만나자.",
+    "role": "방문객",
+    "character_figure": null,
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001366",
+    "before": "00001364"
+  },
+  {
+    "ID": "00001366",
+    "text": "두 방문객은 서로 웃으며 사진을 나눠 가졌다.",
+    "role": "내레이션",
+    "character_figure": null,
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001367",
+    "before": "00001365"
+  },
+  {
+    "ID": "00001367",
+    "text": "…좋겠다.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001368",
+    "before": "00001366"
+  },
+  {
+    "ID": "00001368",
+    "text": "선배님?",
+    "role": "나",
+    "character_figure": "assets/character/yoon_ha_ram/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001369",
+    "before": "00001367"
+  },
+  {
+    "ID": "00001369",
+    "text": "아… 그냥요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001370",
+    "before": "00001368"
+  },
+  {
+    "ID": "00001370",
+    "text": "저 사진을 나중에 다시 꺼내 봤을 때 어떤 기분일지 궁금해져서요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/greeting.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001371",
+    "before": "00001369"
+  },
+  {
+    "ID": "00001371",
+    "text": "아마 지금과는 조금 다른 기분이겠지.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001372",
+    "before": "00001370"
+  },
+  {
+    "ID": "00001372",
+    "text": "그래도 오늘 함께 웃었다는 사실만큼은 변하지 않을 거야.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001373",
+    "before": "00001371"
+  },
+  {
+    "ID": "00001373",
+    "text": "우리는 다시 각자의 자리에서 부스 운영을 이어갔다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001374",
+    "before": "00001372"
+  },
+  {
+    "ID": "00001374",
+    "text": "부스 운영 미니게임이 시작됩니다.",
+    "role": "시스템",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001375",
+    "before": "00001373"
+  },
+  {
+    "ID": "00001375",
+    "text": "제한 시간 동안 방문객 안내, 사진 촬영 보조, 편지지 및 소품 관리를 진행하세요.",
+    "role": "시스템",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001376",
+    "before": "00001374",
+    "event": "booth_minigame"
+  },
+  {
+    "ID": "00001376",
+    "text": "다음 방문객분들 안내 부탁드려요!",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/greeting.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001377",
+    "before": "00001375"
+  },
+  {
+    "ID": "00001377",
+    "text": "이쪽 촬영 준비도 부탁해!",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001378",
+    "before": "00001376"
+  },
+  {
+    "ID": "00001378",
+    "text": "네! 바로 갈게요!",
+    "role": "나",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001379",
+    "before": "00001377"
+  },
+  {
+    "ID": "00001379",
+    "text": "정신없이 부스를 운영하다 보니 어느새 해가 저물기 시작했다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001380",
+    "before": "00001378"
+  },
+  {
+    "ID": "00001380",
+    "text": "캠퍼스에는 하나둘씩 조명이 켜지고 있었다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001381",
+    "before": "00001379"
+  },
+  {
+    "ID": "00001381",
+    "text": "벌써 시간이 이렇게 됐네요…",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001382",
+    "before": "00001380"
+  },
+  {
+    "ID": "00001382",
+    "text": "마지막 장면이 가까워지고 있군.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/thinking.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001383",
+    "before": "00001381"
+  },
+  {
+    "ID": "00001383",
+    "text": "정말 하루가 짧네요.",
+    "role": "나",
+    "character_figure": "assets/character/namgung_rin/thinking.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001384",
+    "before": "00001382"
+  },
+  {
+    "ID": "00001384",
+    "text": "그러게요. 준비할 때는 그렇게 길게 느껴졌는데…",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001385",
+    "before": "00001383"
+  },
+  {
+    "ID": "00001385",
+    "text": "하람 선배는 우리가 함께 꾸민 부스를 천천히 바라보았다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001386",
+    "before": "00001384"
+  },
+  {
+    "ID": "00001386",
+    "text": "저… 축제가 끝나면 두 분께 하고 싶은 말이 있어요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001387",
+    "before": "00001385"
+  },
+  {
+    "ID": "00001387",
+    "text": "…공교롭네. 나도 있는데.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/thinking.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001388",
+    "before": "00001386"
+  },
+  {
+    "ID": "00001388",
+    "text": "무슨 말인데요?",
+    "role": "나",
+    "character_figure": "assets/character/namgung_rin/thinking.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001389",
+    "before": "00001387"
+  },
+  {
+    "ID": "00001389",
+    "text": "그건… 조금 이따가요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001390",
+    "before": "00001388"
+  },
+  {
+    "ID": "00001390",
+    "text": "아직 공연이 끝나지 않았으니까.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001391",
+    "before": "00001389"
+  },
+  {
+    "ID": "00001391",
+    "text": "문득 며칠 전 서로에게 써두었던 편지가 떠올랐다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001392",
+    "before": "00001390"
+  },
+  {
+    "ID": "00001392",
+    "text": "두 선배는 그 편지에 어떤 마음을 담았을까.",
+    "role": "내레이션",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001393",
+    "before": "00001391"
+  },
+  {
+    "ID": "00001393",
+    "text": "저도… 두 분께 하고 싶은 이야기가 있어요.",
+    "role": "나",
+    "character_figure": "assets/character/namgung_rin/greeting.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001394",
+    "before": "00001392"
+  },
+  {
+    "ID": "00001394",
+    "text": "……",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001395",
+    "before": "00001393"
+  },
+  {
+    "ID": "00001395",
+    "text": "그래? 기대하고 있을게.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001396",
+    "before": "00001394"
+  },
+  {
+    "ID": "00001396",
+    "text": "멀리서 축제 종료를 알리는 안내 방송이 들려왔다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/namgung_rin/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001397",
+    "before": "00001395"
+  },
+  {
+    "ID": "00001397",
+    "text": "환원제 부스 운영 종료까지 얼마 남지 않았습니다.",
+    "role": "시스템",
+    "character_figure": "assets/character/namgung_rin/happy.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001398",
+    "before": "00001396"
+  },
+  {
+    "ID": "00001398",
+    "text": "마지막까지… 함께해요.",
+    "role": "윤하람",
+    "character_figure": "assets/character/yoon_ha_ram/thinking.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001399",
+    "before": "00001397"
+  },
+  {
+    "ID": "00001399",
+    "text": "자, 우리의 마지막 장면을 완성하자.",
+    "role": "남궁린",
+    "character_figure": "assets/character/namgung_rin/thinking.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001400",
+    "before": "00001398"
+  },
+  {
+    "ID": "00001400",
+    "text": "네!",
+    "role": "나",
+    "character_figure": "assets/character/namgung_rin/thinking.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/speak.png",
+    "next": "00001401",
+    "before": "00001399"
+  },
+  {
+    "ID": "00001401",
+    "text": "그렇게 우리의 첫 번째 축제가 끝을 향해 나아가고 있었다.",
+    "role": "내레이션",
+    "character_figure": "assets/character/namgung_rin/thinking.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001402",
+    "before": "00001400"
+  },
+  {
+    "ID": "00001402",
+    "text": "환원제 부스 운영 시간이 종료되었습니다.",
+    "role": "시스템",
+    "character_figure": "assets/character/namgung_rin/thinking.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001403",
+    "before": "00001401"
+  },
+  {
+    "ID": "00001403",
+    "text": "[두 번째 스토리 — 슬픔 루트 종료]",
+    "role": "시스템",
+    "character_figure": "assets/character/namgung_rin/thinking.png",
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": "00001404",
+    "before": "00001402"
+  },
+  {
+    "ID": "00001404",
+    "text": "[전체 누적 감정 종합 평가 — 최종 엔딩 분기]",
+    "role": "시스템",
+    "character_figure": null,
+    "background": "assets/background/schoolfront.jpeg",
+    "dialogue_box": "assets/prompt/system.png",
+    "next": null,
+    "before": "00001403",
+    "event": "final_emotion_evaluation"
+  }
+]
