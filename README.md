@@ -140,6 +140,5 @@ class MyScene(StoryScene):
 - **Backgrounds:** Photos taken inside the KENTECH campus
 
 ## Authors
-
-- [dongy2on](https://github.com/dongy2on)
 - [minecode0606](https://github.com/minecode0606)
+- [dongy2on](https://github.com/dongy2on)

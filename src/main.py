@@ -13,7 +13,6 @@ from scenes.festival import FestivalScene
 from scenes.ending import EndingScene
 from scenes.credits import CreditsScene
  
- 
 class Game:
     def __init__(self, camera_index=0):
         pygame.init()
