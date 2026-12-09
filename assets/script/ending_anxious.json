@@ -1116,7 +1116,8 @@
     "background": "assets/background/walking.jpeg",
     "dialogue_box": "assets/prompt/system.png",
     "next": "00002313",
-    "before": "00002311"
+    "before": "00002311",
+    "phone": "chat"
   },
   {
     "ID": "00002313",
@@ -1126,7 +1127,8 @@
     "background": "assets/background/walking.jpeg",
     "dialogue_box": "assets/prompt/speak.png",
     "next": "00002314",
-    "before": "00002312"
+    "before": "00002312",
+    "phone": "chat"
   },
   {
     "ID": "00002314",
@@ -1136,7 +1138,8 @@
     "background": "assets/background/walking.jpeg",
     "dialogue_box": "assets/prompt/speak.png",
     "next": "00002315",
-    "before": "00002313"
+    "before": "00002313",
+    "phone": "typing"
   },
   {
     "ID": "00002315",
@@ -1146,7 +1149,8 @@
     "background": "assets/background/walking.jpeg",
     "dialogue_box": "assets/prompt/system.png",
     "next": "00002316",
-    "before": "00002314"
+    "before": "00002314",
+    "phone": "typing"
   },
   {
     "ID": "00002316",
@@ -1156,7 +1160,8 @@
     "background": "assets/background/walking.jpeg",
     "dialogue_box": "assets/prompt/speak.png",
     "next": "00002317",
-    "before": "00002315"
+    "before": "00002315",
+    "phone": "typing"
   },
   {
     "ID": "00002317",
@@ -1166,7 +1171,8 @@
     "background": "assets/background/walking.jpeg",
     "dialogue_box": "assets/prompt/speak.png",
     "next": "00002318",
-    "before": "00002316"
+    "before": "00002316",
+    "phone": "typing"
   },
   {
     "ID": "00002318",
@@ -1176,7 +1182,8 @@
     "background": "assets/background/walking.jpeg",
     "dialogue_box": "assets/prompt/system.png",
     "next": "00002319",
-    "before": "00002317"
+    "before": "00002317",
+    "phone": "typing"
   },
   {
     "ID": "00002319",
@@ -1186,7 +1193,8 @@
     "background": "assets/background/walking.jpeg",
     "dialogue_box": "assets/prompt/system.png",
     "next": "00002320",
-    "before": "00002318"
+    "before": "00002318",
+    "phone": "sent"
   },
   {
     "ID": "00002320",
@@ -1196,7 +1204,8 @@
     "background": "assets/background/walking.jpeg",
     "dialogue_box": "assets/prompt/system.png",
     "next": "00002321",
-    "before": "00002319"
+    "before": "00002319",
+    "phone": "read"
   },
   {
     "ID": "00002321",
@@ -1206,7 +1215,8 @@
     "background": "assets/background/walking.jpeg",
     "dialogue_box": "assets/prompt/speak.png",
     "next": "00002322",
-    "before": "00002320"
+    "before": "00002320",
+    "phone": "read"
   },
   {
     "ID": "00002322",
@@ -1216,7 +1226,8 @@
     "background": "assets/background/walking.jpeg",
     "dialogue_box": "assets/prompt/system.png",
     "next": "00002323",
-    "before": "00002321"
+    "before": "00002321",
+    "phone": "read"
   },
   {
     "ID": "00002323",
@@ -1296,7 +1307,8 @@
     "background": "assets/background/walking.jpeg",
     "dialogue_box": "assets/prompt/system.png",
     "next": "00002331",
-    "before": "00002329"
+    "before": "00002329",
+    "phone": "read"
   },
   {
     "ID": "00002331",
@@ -1306,7 +1318,8 @@
     "background": "assets/background/walking.jpeg",
     "dialogue_box": "assets/prompt/system.png",
     "next": "00002332",
-    "before": "00002330"
+    "before": "00002330",
+    "phone": "album"
   },
   {
     "ID": "00002332",
@@ -1316,7 +1329,8 @@
     "background": "assets/background/walking.jpeg",
     "dialogue_box": "assets/prompt/system.png",
     "next": "00002333",
-    "before": "00002331"
+    "before": "00002331",
+    "phone": "album"
   },
   {
     "ID": "00002333",
@@ -1326,7 +1340,8 @@
     "background": "assets/background/walking.jpeg",
     "dialogue_box": "assets/prompt/speak.png",
     "next": "00002334",
-    "before": "00002332"
+    "before": "00002332",
+    "phone": "album"
   },
   {
     "ID": "00002334",
@@ -1336,7 +1351,8 @@
     "background": "assets/background/walking.jpeg",
     "dialogue_box": "assets/prompt/system.png",
     "next": "00002335",
-    "before": "00002333"
+    "before": "00002333",
+    "phone": "album"
   },
   {
     "ID": "00002335",
@@ -1346,7 +1362,8 @@
     "background": "assets/background/walking.jpeg",
     "dialogue_box": "assets/prompt/system.png",
     "next": "00002336",
-    "before": "00002334"
+    "before": "00002334",
+    "phone": "album"
   },
   {
     "ID": "00002336",
@@ -1356,7 +1373,8 @@
     "background": "assets/background/walking.jpeg",
     "dialogue_box": "assets/prompt/speak.png",
     "next": "00002337",
-    "before": "00002335"
+    "before": "00002335",
+    "phone": "album"
   },
   {
     "ID": "00002337",
@@ -1366,7 +1384,8 @@
     "background": "assets/background/walking.jpeg",
     "dialogue_box": "assets/prompt/speak.png",
     "next": "00002338",
-    "before": "00002336"
+    "before": "00002336",
+    "phone": "album"
   },
   {
     "ID": "00002338",
@@ -1376,7 +1395,8 @@
     "background": "assets/background/walking.jpeg",
     "dialogue_box": "assets/prompt/system.png",
     "next": "00002339",
-    "before": "00002337"
+    "before": "00002337",
+    "phone": "album"
   },
   {
     "ID": "00002339",
@@ -1386,17 +1406,19 @@
     "background": "assets/background/walking.jpeg",
     "dialogue_box": "assets/prompt/system.png",
     "next": "00002340",
-    "before": "00002338"
+    "before": "00002338",
+    "phone": "album"
   },
   {
     "ID": "00002340",
-    "text": "휴대전화 화면이 꺼집니다.",
-    "role": "시스템",
+    "text": "휴대전화 화면이 꺼졌다.",
+    "role": "내레이션",
     "character_figure": null,
     "background": "assets/background/walking.jpeg",
     "dialogue_box": "assets/prompt/system.png",
     "next": "00002341",
-    "before": "00002339"
+    "before": "00002339",
+    "phone": "off"
   },
   {
     "ID": "00002341",
@@ -1407,6 +1429,7 @@
     "dialogue_box": "assets/prompt/system.png",
     "next": null,
     "before": "00002340",
-    "event": "fade_out"
+    "event": "fade_out",
+    "phone": "off"
   }
 ]

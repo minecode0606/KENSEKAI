@@ -3214,7 +3214,7 @@
     "character_figure": "assets/character/han_seo_yoon/happy.png",
     "background": "assets/background/walking.jpeg",
     "dialogue_box": "assets/prompt/speak.png",
-    "next": "00002196",
+    "next": "00002201",
     "before": "00002189"
   },
   {
@@ -3224,7 +3224,7 @@
     "character_figure": "assets/character/jung_so_eun/happy.png",
     "background": "assets/background/walking.jpeg",
     "dialogue_box": "assets/prompt/speak.png",
-    "next": "00002196",
+    "next": "00002201",
     "before": "00002189"
   },
   {
@@ -3234,7 +3234,7 @@
     "character_figure": "assets/character/yoon_ha_ram/happy.png",
     "background": "assets/background/walking.jpeg",
     "dialogue_box": "assets/prompt/speak.png",
-    "next": "00002196",
+    "next": "00002201",
     "before": "00002189"
   },
   {
@@ -3244,7 +3244,7 @@
     "character_figure": "assets/character/namgung_rin/happy.png",
     "background": "assets/background/walking.jpeg",
     "dialogue_box": "assets/prompt/speak.png",
-    "next": "00002196",
+    "next": "00002201",
     "before": "00002189"
   },
   {
@@ -3254,7 +3254,7 @@
     "character_figure": "assets/character/park_ji_an/happy.png",
     "background": "assets/background/walking.jpeg",
     "dialogue_box": "assets/prompt/speak.png",
-    "next": "00002196",
+    "next": "00002201",
     "before": "00002189"
   },
   {
@@ -3264,7 +3264,7 @@
     "character_figure": "assets/character/moon_ga_eul/happy.png",
     "background": "assets/background/walking.jpeg",
     "dialogue_box": "assets/prompt/speak.png",
-    "next": "00002196",
+    "next": "00002201",
     "before": "00002189"
   },
   {
@@ -3275,14 +3275,8 @@
     "background": "assets/background/walking.jpeg",
     "dialogue_box": "assets/prompt/system.png",
     "next": "00002197",
-    "before": [
-      "00002190",
-      "00002191",
-      "00002192",
-      "00002193",
-      "00002194",
-      "00002195"
-    ]
+    "before": "00002201",
+    "event": "confession_ending_cg"
   },
   {
     "ID": "00002197",
@@ -3292,7 +3286,8 @@
     "background": "assets/background/walking.jpeg",
     "dialogue_box": "assets/prompt/system.png",
     "next": "00002198",
-    "before": "00002196"
+    "before": "00002196",
+    "event": "confession_ending_cg"
   },
   {
     "ID": "00002198",
@@ -3302,7 +3297,8 @@
     "background": "assets/background/walking.jpeg",
     "dialogue_box": "assets/prompt/system.png",
     "next": "00002199",
-    "before": "00002197"
+    "before": "00002197",
+    "event": "confession_ending_cg"
   },
   {
     "ID": "00002199",
@@ -3312,7 +3308,8 @@
     "background": "assets/background/walking.jpeg",
     "dialogue_box": "assets/prompt/system.png",
     "next": "00002200",
-    "before": "00002198"
+    "before": "00002198",
+    "event": "confession_ending_cg"
   },
   {
     "ID": "00002200",
@@ -3321,8 +3318,9 @@
     "character_figure": null,
     "background": "assets/background/walking.jpeg",
     "dialogue_box": "assets/prompt/system.png",
-    "next": "00002201",
-    "before": "00002199"
+    "next": "00002202",
+    "before": "00002199",
+    "event": "confession_ending_cg"
   },
   {
     "ID": "00002201",
@@ -3331,8 +3329,15 @@
     "character_figure": null,
     "background": "assets/background/walking.jpeg",
     "dialogue_box": "assets/prompt/system.png",
-    "next": "00002202",
-    "before": "00002200",
+    "next": "00002196",
+    "before": [
+      "00002190",
+      "00002191",
+      "00002192",
+      "00002193",
+      "00002194",
+      "00002195"
+    ],
     "event": "confession_ending_cg",
     "character_variable": "selected_character"
   },
@@ -3344,7 +3349,7 @@
     "background": "assets/background/walking.jpeg",
     "dialogue_box": "assets/prompt/system.png",
     "next": null,
-    "before": "00002201",
+    "before": "00002200",
     "event": "fade_out"
   }
 ]
