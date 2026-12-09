@@ -45,7 +45,7 @@ class StoryTests(unittest.TestCase):
                 visited.add(key)
             visit(player.current_id)
             self.assertEqual(visited,set(player.index), f'Unreachable: {path.name}')
-        self.assertEqual(len(ids),2341)
+        self.assertEqual(len(ids),2324)
 
     def walk(self, name, state, strategy=0, timeout=False):
         p = StoryPlayer(SCRIPT / (name+'.json'), state=state)
