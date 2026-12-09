@@ -1091,23 +1091,12 @@
     "character_figure": null,
     "background": "assets/background/schoolfront.jpeg",
     "dialogue_box": "assets/prompt/system.png",
-    "next": "00001859",
+    "next": "00001860",
     "before": [
       "00001828",
       "00001841",
       "00001857"
     ]
-  },
-  {
-    "ID": "00001859",
-    "text": "단체 사진 CG 출력",
-    "role": "시스템",
-    "character_figure": null,
-    "background": "assets/background/schoolfront.jpeg",
-    "dialogue_box": "assets/prompt/system.png",
-    "next": "00001860",
-    "before": "00001858",
-    "event": "group_photo_cg"
   },
   {
     "ID": "00001860",
@@ -1117,7 +1106,7 @@
     "background": "assets/background/schoolfront.jpeg",
     "dialogue_box": "assets/prompt/system.png",
     "next": "00001861",
-    "before": "00001859",
+    "before": "00001858",
     "event": "group_photo_cg"
   },
   {

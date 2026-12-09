@@ -408,17 +408,7 @@
     "character_figure": null,
     "background": "assets/background/classroom.jpeg",
     "dialogue_box": "assets/prompt/system.png",
-    "next": "00000042",
-    "before": "00000040"
-  },
-  {
-    "ID": "00000042",
-    "text": "[입학시험 이벤트 종료 — 감정 판정 및 캠퍼스 투어 분기]",
-    "role": "시스템",
-    "character_figure": null,
-    "background": "assets/background/classroom.jpeg",
-    "dialogue_box": "assets/prompt/system.png",
     "next": null,
-    "before": "00000041"
+    "before": "00000040"
   }
 ]

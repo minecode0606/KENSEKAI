@@ -2252,28 +2252,7 @@
     "character_figure": "assets/character/han_seo_yoon/happy.png",
     "background": "assets/background/schoolfront.jpeg",
     "dialogue_box": "assets/prompt/system.png",
-    "next": "00001128",
-    "before": "00001126"
-  },
-  {
-    "ID": "00001128",
-    "text": "[두 번째 스토리 — 기쁨 루트 종료]",
-    "role": "시스템",
-    "character_figure": "assets/character/han_seo_yoon/happy.png",
-    "background": "assets/background/schoolfront.jpeg",
-    "dialogue_box": "assets/prompt/system.png",
-    "next": "00001129",
-    "before": "00001127"
-  },
-  {
-    "ID": "00001129",
-    "text": "[전체 누적 감정 종합 평가 — 최종 엔딩 분기]",
-    "role": "시스템",
-    "character_figure": null,
-    "background": "assets/background/schoolfront.jpeg",
-    "dialogue_box": "assets/prompt/system.png",
     "next": null,
-    "before": "00001128",
-    "event": "final_emotion_evaluation"
+    "before": "00001126"
   }
 ]

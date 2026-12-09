@@ -2451,17 +2451,7 @@
     "character_figure": "assets/character/moon_ga_eul/thinking.png",
     "background": "assets/background/classroom.jpeg",
     "dialogue_box": "assets/prompt/system.png",
-    "next": "00000905",
-    "before": "00000903"
-  },
-  {
-    "ID": "00000905",
-    "text": "[동아리연합회 면접 이벤트 종료 — 감정 판정 및 환원제 스토리 분기]",
-    "role": "시스템",
-    "character_figure": "assets/character/moon_ga_eul/thinking.png",
-    "background": "assets/background/classroom.jpeg",
-    "dialogue_box": "assets/prompt/system.png",
     "next": null,
-    "before": "00000904"
+    "before": "00000903"
   }
 ]

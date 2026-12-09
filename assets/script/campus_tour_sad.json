@@ -2258,27 +2258,7 @@
     "character_figure": null,
     "background": "assets/background/bench.jpeg",
     "dialogue_box": "assets/prompt/speak.png",
-    "next": "00000414",
-    "before": "00000412"
-  },
-  {
-    "ID": "00000414",
-    "text": "[첫 번째 스토리 — 슬픔 루트 종료]",
-    "role": "시스템",
-    "character_figure": null,
-    "background": "assets/background/bench.jpeg",
-    "dialogue_box": "assets/prompt/system.png",
-    "next": "00000415",
-    "before": "00000413"
-  },
-  {
-    "ID": "00000415",
-    "text": "[두 번째 스토리 — 동아리연합회 면접 시작]",
-    "role": "시스템",
-    "character_figure": null,
-    "background": "assets/background/bench.jpeg",
-    "dialogue_box": "assets/prompt/system.png",
     "next": null,
-    "before": "00000414"
+    "before": "00000412"
   }
 ]

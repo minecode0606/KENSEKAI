@@ -852,18 +852,8 @@
     "character_figure": "assets/character/jung_so_eun/thinking.png",
     "background": "assets/background/band.jpeg",
     "dialogue_box": "assets/prompt/speak.png",
-    "next": "00000128",
-    "before": "00000126"
-  },
-  {
-    "ID": "00000128",
-    "text": "밴드 연주 BGM 재생",
-    "role": "시스템",
-    "character_figure": "assets/character/jung_so_eun/thinking.png",
-    "background": "assets/background/band.jpeg",
-    "dialogue_box": "assets/prompt/system.png",
     "next": "00000129",
-    "before": "00000127"
+    "before": "00000126"
   },
   {
     "ID": "00000129",
@@ -873,7 +863,7 @@
     "background": "assets/background/band.jpeg",
     "dialogue_box": "assets/prompt/system.png",
     "next": "00000130",
-    "before": "00000128"
+    "before": "00000127"
   },
   {
     "ID": "00000130",
@@ -1456,27 +1446,7 @@
     "character_figure": "assets/character/jung_so_eun/happy.png",
     "background": "assets/background/caffee.jpeg",
     "dialogue_box": "assets/prompt/speak.png",
-    "next": "00000187",
-    "before": "00000185"
-  },
-  {
-    "ID": "00000187",
-    "text": "[첫 번째 스토리 — 기쁨 루트 종료]",
-    "role": "시스템",
-    "character_figure": null,
-    "background": "assets/background/caffee.jpeg",
-    "dialogue_box": "assets/prompt/system.png",
-    "next": "00000188",
-    "before": "00000186"
-  },
-  {
-    "ID": "00000188",
-    "text": "[두 번째 스토리 — 동아리연합회 면접 시작]",
-    "role": "시스템",
-    "character_figure": null,
-    "background": "assets/background/caffee.jpeg",
-    "dialogue_box": "assets/prompt/system.png",
     "next": null,
-    "before": "00000187"
+    "before": "00000185"
   }
 ]
