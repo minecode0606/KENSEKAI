@@ -1,16 +1,23 @@
 import os
 from pathlib import Path
+from time import monotonic
 import pygame
 from config import ROOT, ASSETS, WIDTH, HEIGHT
 
 
 class Renderer:
+    CG_FADE = 0.7
+
     def __init__(self):
         self.surface = pygame.Surface((WIDTH, HEIGHT)).convert()
         self.images = {}
         self.fonts = {}
         self.boxes = {}
         self.font_paths = {False: self.find_font(False), True: self.find_font(True)}
+        self.cg_key = None
+        self.cg_start = 0
+        self.cg_from = None
+        self.cg_art = {}
 
     @staticmethod
     def find_font(bold):
@@ -123,6 +130,8 @@ class Renderer:
         return rect
 
     def dialogue(self, node, value=None, visible=None):
+        if node.get('event') == 'fade_out' or node['text'].endswith('CG 출력') or self.cg_busy():
+            return
         role = node['role']
         value = node['text'] if value is None else value
         system = role in ('내레이션', '시스템', '시험지', '선택지', '편지')
@@ -150,8 +159,83 @@ class Renderer:
         self.paragraph(value, rect.x + 48, body_y, rect.width - 120, 24, gap=5, limit=visible)
 
     def frame(self, node):
+        if node.get('event') == 'fade_out' and self.cg_key in self.cg_art:
+            self.surface.blit(self.cg_art[self.cg_key], (0, 0))
+            return
+        self.cg_key = None
         self.background(node.get('background'))
         self.character(node.get('character_figure'))
+        if node.get('phone'):
+            self.phone(node['phone'])
+
+    PHONE_MESSAGE = '선배님들, 오늘 정말 죄송했습니다.'
+    ALBUM = ('studentroom', 'insidestore', 'caffee', 'threedprinter', 'classroom', 'schoolfront')
+
+    def phone(self, state):
+        self.shade(alpha=120)
+        body = pygame.Rect(496, 20, 288, 496)
+        screen = body.inflate(-20, -20)
+        pygame.draw.rect(self.surface, (24, 26, 30), body, border_radius=34)
+        if state == 'off':
+            pygame.draw.rect(self.surface, (8, 9, 11), screen, border_radius=24)
+            return
+        pygame.draw.rect(self.surface, (248, 249, 251), screen, border_radius=24)
+        clip = self.surface.get_clip()
+        self.surface.set_clip(screen)
+        header = pygame.Rect(screen.x, screen.y, screen.w, 54)
+        pygame.draw.rect(self.surface, (255, 255, 255), header)
+        pygame.draw.line(self.surface, (225, 229, 235), header.bottomleft, header.bottomright)
+        if state == 'album':
+            self.text('사진첩', (header.x + 20, header.y + 15), 20, (30, 36, 44), True)
+            size = (screen.w - 36) // 2
+            for i, name in enumerate(self.ALBUM):
+                x = screen.x + 12 + (i % 2) * (size + 12)
+                y = header.bottom + 12 + (i // 2) * (size * 3 // 4 + 12)
+                rect = pygame.Rect(x, y, size, size * 3 // 4)
+                self.surface.blit(self.image(f'assets/background/{name}.jpeg', rect.size), rect)
+            self.surface.set_clip(clip)
+            return
+        chat = pygame.Rect(screen.x, header.bottom, screen.w, screen.h - 54 - 52)
+        pygame.draw.rect(self.surface, (196, 212, 228), chat)
+        self.text('‹', (header.x + 14, header.y + 8), 28, (30, 36, 44))
+        self.text('환원제 준비팀', (header.x + 40, header.y + 15), 20, (30, 36, 44), True)
+        self.text('3', (header.x + 174, header.y + 18), 17, (120, 130, 142))
+        day = pygame.Rect(0, 0, 112, 26)
+        day.center = (screen.centerx, chat.y + 30)
+        pygame.draw.rect(self.surface, (172, 190, 208), day, border_radius=13)
+        self.text('환원제 당일', day.center, 15, (255, 255, 255), center=True)
+        if state in ('sent', 'read'):
+            lines = self.wrap(self.PHONE_MESSAGE, 17, 150)
+            height = len(lines) * self.font(17).get_linesize() + 18
+            bubble = pygame.Rect(0, 0, 176, height)
+            bubble.topright = (chat.right - 14, chat.y + 64)
+            pygame.draw.rect(self.surface, (255, 232, 120), bubble, border_radius=14)
+            y = bubble.y + 9
+            for line in lines:
+                self.text(line, (bubble.x + 13, y), 17, (30, 36, 44))
+                y += self.font(17).get_linesize()
+            self.text('오후 9:12', (bubble.x - 64, bubble.bottom - 18), 13, (90, 104, 120))
+            if state == 'sent':
+                self.text('2', (bubble.x - 16, bubble.bottom - 36), 14, (226, 160, 20), True)
+        bar = pygame.Rect(screen.x, chat.bottom, screen.w, 52)
+        pygame.draw.rect(self.surface, (255, 255, 255), bar)
+        field = pygame.Rect(bar.x + 12, bar.y + 9, bar.w - 64, 34)
+        pygame.draw.rect(self.surface, (241, 243, 246), field, border_radius=17)
+        if state == 'typing':
+            text = self.PHONE_MESSAGE
+            while self.font(15).size(text)[0] > field.w - 24:
+                text = '…' + text[2:].lstrip(', ')
+            self.text(text, (field.x + 12, field.y + 7), 15, (30, 36, 44))
+        else:
+            self.text('메시지 입력', (field.x + 12, field.y + 7), 15, (150, 158, 168))
+        send = pygame.Rect(0, 0, 34, 34)
+        send.midright = (bar.right - 12, bar.centery)
+        pygame.draw.circle(self.surface, (255, 220, 70) if state == 'typing' else (226, 230, 236), send.center, 17)
+        self.text('↑', send.center, 18, (30, 36, 44), True, center=True)
+        self.surface.set_clip(clip)
+
+    def cg_busy(self):
+        return self.cg_key is not None and monotonic() - self.cg_start < self.CG_FADE * 2
 
     def ending_art(self, event, state, node):
         pairs = {'happy': ('han_seo_yoon','jung_so_eun'), 'sad': ('yoon_ha_ram','namgung_rin'), 'anxious': ('park_ji_an','moon_ga_eul')}
@@ -163,9 +247,38 @@ class Renderer:
             key = state['selected_character']
             characters = (key,)
             path = f'assets/cg/confession_{key}.png'
+        if self.cg_key != path:
+            self.cg_from = self.surface.copy()
+            if path not in self.cg_art:
+                self.cg_art[path] = self.make_cg(event, path, characters, node)
+            self.cg_key = path
+            self.cg_start = monotonic()
+        elapsed = monotonic() - self.cg_start
+        if elapsed < self.CG_FADE:
+            self.surface.blit(self.cg_from, (0, 0))
+            self.shade(alpha=int(255 * elapsed / self.CG_FADE), color=(0, 0, 0))
+            return
+        self.surface.blit(self.cg_art[path], (0, 0))
+        if elapsed < self.CG_FADE * 2:
+            self.shade(alpha=int(255 * (2 - elapsed / self.CG_FADE)), color=(0, 0, 0))
+
+    def make_cg(self, event, path, characters, node):
+        screen = self.surface
+        self.surface = pygame.Surface((WIDTH, HEIGHT)).convert()
         if (ROOT / path).is_file():
             self.background(path)
-            return
-        self.background(node.get('background'))
-        for character, x in zip(characters, (425, 855) if len(characters)==2 else (640,)):
-            self.character(f'assets/character/{character}/happy.png', center_x=x)
+        else:
+            self.background(node.get('background'))
+            for character, x in zip(characters, (425, 855) if len(characters)==2 else (640,)):
+                self.character(f'assets/character/{character}/happy.png', center_x=x)
+        art = self.surface
+        self.surface = screen
+        if event != 'group_photo_cg':
+            return art
+        photo = pygame.Surface((WIDTH, HEIGHT)).convert()
+        photo.fill((0, 0, 0))
+        area = pygame.Rect(0, 0, 840, 472)
+        area.center = (WIDTH // 2, 286)
+        pygame.draw.rect(photo, (250, 250, 247), area.inflate(28, 28), border_radius=4)
+        photo.blit(pygame.transform.smoothscale(art, area.size), area)
+        return photo
