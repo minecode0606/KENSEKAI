@@ -1117,7 +1117,8 @@
     "background": "assets/background/schoolfront.jpeg",
     "dialogue_box": "assets/prompt/system.png",
     "next": "00001861",
-    "before": "00001859"
+    "before": "00001859",
+    "event": "group_photo_cg"
   },
   {
     "ID": "00001861",
@@ -1127,7 +1128,8 @@
     "background": "assets/background/schoolfront.jpeg",
     "dialogue_box": "assets/prompt/system.png",
     "next": "00001862",
-    "before": "00001860"
+    "before": "00001860",
+    "event": "group_photo_cg"
   },
   {
     "ID": "00001862",
@@ -1137,7 +1139,8 @@
     "background": "assets/background/schoolfront.jpeg",
     "dialogue_box": "assets/prompt/system.png",
     "next": "00001863",
-    "before": "00001861"
+    "before": "00001861",
+    "event": "group_photo_cg"
   },
   {
     "ID": "00001863",
@@ -1147,7 +1150,8 @@
     "background": "assets/background/schoolfront.jpeg",
     "dialogue_box": "assets/prompt/system.png",
     "next": "00001864",
-    "before": "00001862"
+    "before": "00001862",
+    "event": "group_photo_cg"
   },
   {
     "ID": "00001864",
@@ -1157,7 +1161,8 @@
     "background": "assets/background/schoolfront.jpeg",
     "dialogue_box": "assets/prompt/system.png",
     "next": "00001865",
-    "before": "00001863"
+    "before": "00001863",
+    "event": "group_photo_cg"
   },
   {
     "ID": "00001865",
@@ -1167,7 +1172,8 @@
     "background": "assets/background/schoolfront.jpeg",
     "dialogue_box": "assets/prompt/system.png",
     "next": "00001866",
-    "before": "00001864"
+    "before": "00001864",
+    "event": "group_photo_cg"
   },
   {
     "ID": "00001866",
@@ -1177,7 +1183,8 @@
     "background": "assets/background/schoolfront.jpeg",
     "dialogue_box": "assets/prompt/system.png",
     "next": "00001867",
-    "before": "00001865"
+    "before": "00001865",
+    "event": "group_photo_cg"
   },
   {
     "ID": "00001867",
@@ -1187,7 +1194,8 @@
     "background": "assets/background/schoolfront.jpeg",
     "dialogue_box": "assets/prompt/system.png",
     "next": "00001868",
-    "before": "00001866"
+    "before": "00001866",
+    "event": "group_photo_cg"
   },
   {
     "ID": "00001868",
@@ -1197,7 +1205,8 @@
     "background": "assets/background/schoolfront.jpeg",
     "dialogue_box": "assets/prompt/speak.png",
     "next": "00001869",
-    "before": "00001867"
+    "before": "00001867",
+    "event": "group_photo_cg"
   },
   {
     "ID": "00001869",
@@ -1207,7 +1216,8 @@
     "background": "assets/background/schoolfront.jpeg",
     "dialogue_box": "assets/prompt/system.png",
     "next": "00001870",
-    "before": "00001868"
+    "before": "00001868",
+    "event": "group_photo_cg"
   },
   {
     "ID": "00001870",
@@ -1217,7 +1227,8 @@
     "background": "assets/background/schoolfront.jpeg",
     "dialogue_box": "assets/prompt/system.png",
     "next": "00001871",
-    "before": "00001869"
+    "before": "00001869",
+    "event": "group_photo_cg"
   },
   {
     "ID": "00001871",
@@ -1227,7 +1238,8 @@
     "background": "assets/background/schoolfront.jpeg",
     "dialogue_box": "assets/prompt/system.png",
     "next": "00001872",
-    "before": "00001870"
+    "before": "00001870",
+    "event": "group_photo_cg"
   },
   {
     "ID": "00001872",
@@ -1237,7 +1249,8 @@
     "background": "assets/background/schoolfront.jpeg",
     "dialogue_box": "assets/prompt/system.png",
     "next": "00001873",
-    "before": "00001871"
+    "before": "00001871",
+    "event": "group_photo_cg"
   },
   {
     "ID": "00001873",
@@ -1247,7 +1260,8 @@
     "background": "assets/background/schoolfront.jpeg",
     "dialogue_box": "assets/prompt/speak.png",
     "next": "00001874",
-    "before": "00001872"
+    "before": "00001872",
+    "event": "group_photo_cg"
   },
   {
     "ID": "00001874",
@@ -1257,7 +1271,8 @@
     "background": "assets/background/schoolfront.jpeg",
     "dialogue_box": "assets/prompt/system.png",
     "next": "00001875",
-    "before": "00001873"
+    "before": "00001873",
+    "event": "group_photo_cg"
   },
   {
     "ID": "00001875",
@@ -1267,7 +1282,8 @@
     "background": "assets/background/schoolfront.jpeg",
     "dialogue_box": "assets/prompt/system.png",
     "next": "00001876",
-    "before": "00001874"
+    "before": "00001874",
+    "event": "group_photo_cg"
   },
   {
     "ID": "00001876",

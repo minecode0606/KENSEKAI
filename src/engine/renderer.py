@@ -1,16 +1,23 @@
 import os
 from pathlib import Path
+from time import monotonic
 import pygame
 from config import ROOT, ASSETS, WIDTH, HEIGHT
 
 
 class Renderer:
+    CG_FADE = 0.7
+ 
     def __init__(self):
         self.surface = pygame.Surface((WIDTH, HEIGHT)).convert()
         self.images = {}
         self.fonts = {}
         self.boxes = {}
         self.font_paths = {False: self.find_font(False), True: self.find_font(True)}
+        self.cg_key = None
+        self.cg_start = 0
+        self.cg_from = None
+        self.cg_art = {}
 
     @staticmethod
     def find_font(bold):
@@ -46,7 +53,7 @@ class Renderer:
         rect = image.get_rect(center=pos) if center else image.get_rect(topleft=pos)
         self.surface.blit(image, rect)
         return rect
-
+ 
     def wrap(self, value, size, max_width, bold=False):
         font = self.font(size, bold)
         lines = []
@@ -122,6 +129,8 @@ class Renderer:
         return rect
 
     def dialogue(self, node, value=None, visible=None):
+        if node.get('event') == 'fade_out' or node['text'].endswith('CG 출력') or self.cg_busy():
+            return
         role = node['role']
         value = node['text'] if value is None else value
         system = role in ('내레이션', '시스템', '시험지', '선택지', '편지')
@@ -149,8 +158,15 @@ class Renderer:
         self.paragraph(value, rect.x + 48, body_y, rect.width - 120, 24, gap=5, limit=visible)
 
     def frame(self, node):
+        if node.get('event') == 'fade_out' and self.cg_key in self.cg_art:
+            self.surface.blit(self.cg_art[self.cg_key], (0, 0))
+            return
+        self.cg_key = None
         self.background(node.get('background'))
         self.character(node.get('character_figure'))
+ 
+    def cg_busy(self):
+        return self.cg_key is not None and monotonic() - self.cg_start < self.CG_FADE * 2
 
     def ending_art(self, event, state, node):
         pairs = {'happy': ('han_seo_yoon','jung_so_eun'), 'sad': ('yoon_ha_ram','namgung_rin'), 'anxious': ('park_ji_an','moon_ga_eul')}
@@ -162,9 +178,38 @@ class Renderer:
             key = state['selected_character']
             characters = (key,)
             path = f'assets/cg/confession_{key}.png'
+        if self.cg_key != path:
+            self.cg_from = self.surface.copy()
+            if path not in self.cg_art:
+                self.cg_art[path] = self.make_cg(event, path, characters, node)
+            self.cg_key = path
+            self.cg_start = monotonic()
+        elapsed = monotonic() - self.cg_start
+        if elapsed < self.CG_FADE:
+            self.surface.blit(self.cg_from, (0, 0))
+            self.shade(alpha=int(255 * elapsed / self.CG_FADE), color=(0, 0, 0))
+            return
+        self.surface.blit(self.cg_art[path], (0, 0))
+        if elapsed < self.CG_FADE * 2:
+            self.shade(alpha=int(255 * (2 - elapsed / self.CG_FADE)), color=(0, 0, 0))
+ 
+    def make_cg(self, event, path, characters, node):
+        screen = self.surface
+        self.surface = pygame.Surface((WIDTH, HEIGHT)).convert()
         if (ROOT / path).is_file():
             self.background(path)
-            return
-        self.background(node.get('background'))
-        for character, x in zip(characters, (425, 855) if len(characters)==2 else (640,)):
-            self.character(f'assets/character/{character}/happy.png', center_x=x)
+        else:
+            self.background(node.get('background'))
+            for character, x in zip(characters, (425, 855) if len(characters)==2 else (640,)):
+                self.character(f'assets/character/{character}/happy.png', center_x=x)
+        art = self.surface
+        self.surface = screen
+        if event != 'group_photo_cg':
+            return art
+        photo = pygame.Surface((WIDTH, HEIGHT)).convert()
+        photo.fill((0, 0, 0))
+        area = pygame.Rect(0, 0, 840, 472)
+        area.center = (WIDTH // 2, 286)
+        pygame.draw.rect(photo, (250, 250, 247), area.inflate(28, 28), border_radius=4)
+        photo.blit(pygame.transform.smoothscale(art, area.size), area)
+        return photo
