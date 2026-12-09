@@ -1,6 +1,7 @@
 import pygame
 
 from emotion.detector import LABELS, MAPPING, ROUTES, dominant
+from scenes.exit_confirm import ExitConfirm
 
 
 class EmotionBranchScene:
@@ -19,6 +20,7 @@ class EmotionBranchScene:
         self.elapsed = 0.0
         self.retake_counts = None
         self.retake_route = None
+        self.exit_confirm = ExitConfirm(app)
 
     def choose(self, route, source):
         if source == 'remeasure':
@@ -38,8 +40,19 @@ class EmotionBranchScene:
             self.retake_counts = self.retake_route = None
 
     def handle_event(self, event):
+        if self.exit_confirm.open:
+            answer = self.exit_confirm.handle_event(event)
+            if answer == 'yes':
+                self.app.change_scene('title')
+            elif answer == 'no':
+                self.exit_confirm.close()
+                if self.measuring:
+                    self.app.detector.resume()
+            return
         if event.type == pygame.KEYDOWN and event.key == pygame.K_ESCAPE:
-            self.app.change_scene('title')
+            if self.measuring:
+                self.app.detector.pause()
+            self.exit_confirm.show()
             return
         if self.measuring:
             return
@@ -67,6 +80,8 @@ class EmotionBranchScene:
                     self.start_retake()
 
     def update(self, dt):
+        if self.exit_confirm.open:
+            return
         detector = self.app.detector
         if not detector.enabled:
             self.measuring = False
@@ -158,3 +173,5 @@ class EmotionBranchScene:
             for i, (route, rect) in enumerate(zip(ROUTES, self.OPTIONS)):
                 r.button(rect, f'{i+1}. {LABELS[route]}', mouse)
         r.text('ESC 타이틀로  ·  F8 카메라 끄기', (860, 621), 17, (112, 133, 151))
+        if self.exit_confirm.open:
+            self.exit_confirm.draw(r, mouse)

@@ -3,6 +3,7 @@ import pygame
 from config import SCRIPT, WIDTH, HEIGHT, TEXT_SPEED
 from engine.story import StoryPlayer
 from minigames.booth import BoothGame
+from scenes.exit_confirm import ExitConfirm
 
 
 class StoryScene:
@@ -20,6 +21,9 @@ class StoryScene:
         self.answers = {}
         self.minigame = None
         self.fade_start = None
+        self.exit_confirm = ExitConfirm(app)
+        self.measuring_paused = False
+        self.skip_markers()
         self.enter_node()
 
     @property
@@ -57,8 +61,18 @@ class StoryScene:
         if detector and measuring != detector.active:
             detector.resume() if measuring else detector.pause()
 
+    @staticmethod
+    def is_marker(node):
+        return node['role'] == '시스템' and node['text'].startswith('[')
+
+    def skip_markers(self):
+        moved = True
+        while moved and self.is_marker(self.node):
+            moved = self.story.advance()
+        return moved
+
     def move(self, choice=None, timeout=False, checkpoint=False):
-        if self.story.advance(choice=choice, timeout=timeout):
+        if self.story.advance(choice=choice, timeout=timeout) and self.skip_markers():
             if checkpoint:
                 self.story.checkpoint()
             self.enter_node()
@@ -94,7 +108,28 @@ class StoryScene:
 
     def back(self):
         if self.deadline is None and self.fade_start is None and not self.minigame and self.story.back():
+            while self.is_marker(self.node) and self.story.back():
+                pass
             self.enter_node(reveal=True)
+
+    def resume_after_confirm(self):
+        paused = self.exit_confirm.close()
+        if self.deadline is not None:
+            self.deadline += paused
+        if self.fade_start is not None:
+            self.fade_start += paused
+        if self.minigame:
+            self.minigame.deadline += paused
+        if self.measuring_paused:
+            self.app.detector.resume()
+            self.measuring_paused = False
+
+    def ask_exit(self):
+        detector = self.app.detector
+        self.measuring_paused = bool(detector and detector.active)
+        if self.measuring_paused:
+            detector.pause()
+        self.exit_confirm.show()
 
     def handle_event(self, event):
         if (event.type == pygame.MOUSEBUTTONDOWN and event.button == 1 and
@@ -102,8 +137,15 @@ class StoryScene:
                 pygame.Rect(965, 75, 275, 35).collidepoint(event.pos)):
             self.app.show_camera = not self.app.show_camera
             return
+        if self.exit_confirm.open:
+            answer = self.exit_confirm.handle_event(event)
+            if answer == 'yes':
+                self.app.change_scene('title')
+            elif answer == 'no':
+                self.resume_after_confirm()
+            return
         if event.type == pygame.KEYDOWN and event.key == pygame.K_ESCAPE:
-            self.app.change_scene('title')
+            self.ask_exit()
             return
         if self.fade_start is not None:
             return
@@ -119,7 +161,7 @@ class StoryScene:
                 self.advance()
         elif event.type == pygame.MOUSEBUTTONDOWN and event.button == 1:
             if self.HOME.collidepoint(event.pos):
-                self.app.change_scene('title')
+                self.ask_exit()
             elif self.BACK.collidepoint(event.pos):
                 self.back()
             elif self.options:
@@ -131,6 +173,8 @@ class StoryScene:
                 self.advance()
 
     def update(self, dt):
+        if self.exit_confirm.open:
+            return
         if self.minigame:
             self.minigame.update()
             if self.minigame.confirm:
@@ -176,6 +220,8 @@ class StoryScene:
             r.frame(self.node)
         if self.minigame:
             self.minigame.draw(r, mouse)
+            if self.exit_confirm.open:
+                self.exit_confirm.draw(r, mouse)
             return
         if self.options:
             self.draw_options(r, mouse)
@@ -187,3 +233,5 @@ class StoryScene:
         self.app.draw_camera_status(r)
         if self.fade_start is not None:
             r.shade(alpha=min(255, int((monotonic()-self.fade_start)/1.5*255)), color=(0,0,0))
+        if self.exit_confirm.open:
+            self.exit_confirm.draw(r, mouse)
