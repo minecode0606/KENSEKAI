@@ -2476,27 +2476,7 @@
     "character_figure": "assets/character/park_ji_an/happy.png",
     "background": "assets/background/caffee.jpeg",
     "dialogue_box": "assets/prompt/speak.png",
-    "next": "00000662",
-    "before": "00000660"
-  },
-  {
-    "ID": "00000662",
-    "text": "[첫 번째 스토리 — 불안 루트 종료]",
-    "role": "시스템",
-    "character_figure": null,
-    "background": "assets/background/caffee.jpeg",
-    "dialogue_box": "assets/prompt/system.png",
-    "next": "00000663",
-    "before": "00000661"
-  },
-  {
-    "ID": "00000663",
-    "text": "[두 번째 스토리 — 동아리연합회 면접 시작]",
-    "role": "시스템",
-    "character_figure": null,
-    "background": "assets/background/caffee.jpeg",
-    "dialogue_box": "assets/prompt/system.png",
     "next": null,
-    "before": "00000662"
+    "before": "00000660"
   }
 ]
