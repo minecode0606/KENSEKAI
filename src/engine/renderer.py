@@ -14,7 +14,7 @@ class Renderer:
 
     @staticmethod
     def find_font(bold):
-        local = 'malgunbd.ttf' if bold else 'malgun.ttf'
+        local = 'Pretendard-Bold.otf' if bold else 'Pretendard-Regular.otf'
         candidates = [
             ASSETS / 'fonts' / local,
             ASSETS / 'font' / local,
@@ -37,7 +37,8 @@ class Renderer:
         key = (size, bold)
         if key not in self.fonts:
             font = pygame.font.Font(self.font_paths[bold], size)
-            font.set_bold(bold)
+            if bold and self.font_paths[True] == self.font_paths[False]:
+                font.set_bold(True)
             self.fonts[key] = font
         return self.fonts[key]
 

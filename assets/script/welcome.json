@@ -287,7 +287,9 @@
     "background": "assets/background/classroom.jpeg",
     "dialogue_box": "assets/prompt/system.png",
     "next": "00000030",
-    "before": "00000028"
+    "before": "00000028",
+    "time_limit": 15,
+    "timeout_next": "00000030"
   },
   {
     "ID": "00000030",

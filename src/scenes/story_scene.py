@@ -154,6 +154,8 @@ class StoryScene:
         r.text(title, (190, 145), 29, bold=True)
         if self.question:
             r.paragraph(self.question[1], 190, 190, 900, 25)
+        if self.question and self.deadline is not None:
+            r.text(f'남은 시간 {max(0, self.deadline-monotonic()):.1f}초', (900, 520), 24, (180,64,58), True)
         elif self.deadline is not None:
             r.text(f'남은 시간 {max(0, self.deadline-monotonic()):.1f}초', (190, 190), 24, (180,64,58), True)
         for i, (rect, option) in enumerate(zip(self.option_rects, self.options)):
@@ -187,3 +189,4 @@ class StoryScene:
         self.app.draw_camera_status(r)
         if self.fade_start is not None:
             r.shade(alpha=min(255, int((monotonic()-self.fade_start)/1.5*255)), color=(0,0,0))
+ 
