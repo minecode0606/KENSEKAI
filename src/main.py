@@ -2,6 +2,7 @@ import argparse
 import pygame
 from config import WIDTH, HEIGHT, FPS, GAME_TITLE
 from engine.renderer import Renderer
+from engine.sound import Sound, SceneWatcher
 from emotion.detector import EmotionDetector, dominant
 from scenes.emotion_branch import EmotionBranchScene
 from scenes.title import TitleScene
@@ -11,8 +12,8 @@ from scenes.club_interview import ClubInterviewScene
 from scenes.festival import FestivalScene
 from scenes.ending import EndingScene
 from scenes.credits import CreditsScene
-
-
+ 
+ 
 class Game:
     def __init__(self, camera_index=0):
         pygame.init()
@@ -20,6 +21,8 @@ class Game:
         pygame.display.set_caption(GAME_TITLE)
         self.clock = pygame.time.Clock()
         self.renderer = Renderer()
+        self.sound = Sound()
+        self.watcher = SceneWatcher(self.sound)
         self.running = True
         self.state = {}
         self.camera_index = camera_index
@@ -36,7 +39,7 @@ class Game:
             'credits': CreditsScene,
         }
         self.change_scene('title')
-
+ 
     def new_game(self, camera=False):
         self.stop_camera()
         self.state = {
@@ -48,18 +51,20 @@ class Game:
         self.detector = EmotionDetector(enabled=camera, camera_index=self.camera_index)
         self.detector.start()
         self.change_scene('welcome')
-
+ 
     def stop_camera(self):
         if self.detector:
             self.detector.stop()
             self.detector = None
-
+ 
     def change_scene(self, name):
         if name in ('title', 'credits'):
             self.stop_camera()
         self.scene_name = name
         self.scene = self.scenes[name](self)
-
+        if name == 'title':
+            self.sound.bgm('title')
+ 
     def select_route(self, key, destination, overall=False):
         self.detector.pause()
         counts = self.detector.snapshot(overall=overall)
@@ -67,7 +72,7 @@ class Game:
         route = dominant(counts) if self.detector.enabled else None
         self.scene_name = 'emotion_branch'
         self.scene = EmotionBranchScene(self, key, destination, counts, route)
-
+ 
     def set_route(self, key, destination, route, source):
         self.state[key] = route
         self.state['route_sources'][key] = source
@@ -76,7 +81,7 @@ class Game:
         else:
             self.detector.reset_stage(active=False)
         self.change_scene(destination)
-
+ 
     def on_story_complete(self, name):
         # The three checkpoints are independent from the exam and booth scores.
         if name == 'welcome':
@@ -94,7 +99,7 @@ class Game:
         else:
             raise ValueError(f'Unknown completion: {name}')
         # Add future transitions here.
-
+ 
     def draw_camera_status(self, r):
         detector = self.detector
         if detector is None or not detector.active:
@@ -125,7 +130,7 @@ class Game:
             text = f'{latest[0]}  {latest[1]:.0%}' if latest else '얼굴을 한 명만 보여 주세요'
             r.text(text, (978, 286), 17, (230, 242, 252))
             r.text(f'유효 표본 {sum(detector.snapshot().values())}회 · F8 끄기', (978, 313), 16, (230, 242, 252))
-
+ 
     def disable_camera(self):
         if self.detector and self.detector.enabled:
             old = self.detector
@@ -137,17 +142,17 @@ class Game:
                 self.scene.route = None
                 self.scene.retake_route = None
                 self.scene.measuring = False
-
+ 
     def viewport(self):
         w, h = self.window.get_size()
         scale = min(w/WIDTH, h/HEIGHT)
         sw, sh = max(1,round(WIDTH*scale)), max(1,round(HEIGHT*scale))
         return pygame.Rect((w-sw)//2,(h-sh)//2,sw,sh)
-
+ 
     def logical_pos(self, pos):
         rect = self.viewport()
         return (int((pos[0]-rect.x)*WIDTH/rect.w), int((pos[1]-rect.y)*HEIGHT/rect.h))
-
+ 
     def run(self):
         while self.running:
             dt = min(self.clock.tick(FPS)/1000.0, 0.1)
@@ -174,13 +179,14 @@ class Game:
             if not self.running:
                 break
             self.scene.update(dt)
+            self.watcher.update(self.scene)
             self.scene.draw(self.renderer, self.logical_pos(pygame.mouse.get_pos()))
             viewport = self.viewport()
             self.window.fill((0,0,0))
             self.window.blit(pygame.transform.smoothscale(self.renderer.surface, viewport.size), viewport.topleft)
             pygame.display.flip()
-
-
+ 
+ 
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--camera', type=int, default=0, help='Camera device index')
@@ -193,7 +199,7 @@ def main():
         if app:
             app.stop_camera()
         pygame.quit()
-
-
+ 
+ 
 if __name__ == '__main__':
     main()
