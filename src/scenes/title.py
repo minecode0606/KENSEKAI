@@ -6,7 +6,7 @@ class TitleScene:
     CAMERA = pygame.Rect(76, 411, 470, 60)
     MANUAL = pygame.Rect(76, 484, 470, 56)
     QUIT = pygame.Rect(76, 562, 174, 46)
-    PORTRAIT = 'assets/character/han_seo_yoon/greeting.png'
+    BACKGROUND = 'assets/background/img.png'
 
     def __init__(self, app):
         self.app = app
@@ -55,13 +55,12 @@ class TitleScene:
         r.text(label, (rect.x + 18, label_top), 22, ink, True)
 
     def draw(self, r, mouse):
-        r.background('assets/background/schoolfront.jpeg')
+        r.background(None)
+        width, height = r.image(self.BACKGROUND).get_size()
+        scale = max(WIDTH / width, HEIGHT / height)
+        background = r.image(self.BACKGROUND, (round(width * scale), round(height * scale)))
+        r.surface.blit(background, background.get_rect(center=r.surface.get_rect().center))
         r.surface.blit(self.scrim, (0, 0))
-        portrait = r.image(self.PORTRAIT)
-        height = HEIGHT - 25
-        width = round(portrait.get_width() * height / portrait.get_height())
-        portrait = r.image(self.PORTRAIT, (width, height))
-        r.surface.blit(portrait, portrait.get_rect(midbottom=(WIDTH - 311, HEIGHT)))
 
         ice = (155, 222, 241)
         white = (247, 250, 253)
