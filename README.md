@@ -1,7 +1,7 @@
 # KENSEKAI
 
-### 어쩌다 켄텍에 입학했는데 연구도 대외활동도 만렙을 찍어버린 건에 대하여 ~엣, 연애까지도?!?!~
-*I Somehow Got Into KENTECH and Maxed Out Research and Campus Life ~Eh, Even Romance?!?!~*
+### 어쩌다 켄텍에 입학했는데 연구도 대외활동도 만렙을 찍어버린 건에 대하여 \~엣, 연애까지도?!?!\~
+*I Somehow Got Into KENTECH and Maxed Out Research and Campus Life \~Eh, Even Romance?!?!\~*
 
 A visual novel set at KENTECH (Korea Institute of Energy Technology) where the story changes based on the facial expressions your webcam reads.
 
@@ -39,6 +39,18 @@ The game reads your facial expressions through the webcam and classifies them as
 | <img src="assets/character/moon_ga_eul/greeting.png" width="110"> | **Moon Gaeul** | Anxiety | Undergraduate researcher in the Hydrogen Energy Lab. A worrier who stays calmest in a crisis |
 
 ## Installation and Running
+
+### macOS (Apple Silicon)
+
+The disk image is built for Apple Silicon Macs running macOS 14 or later. The local build is `dist/KENSEKAI-macOS-arm64.dmg`.
+
+1. Open `KENSEKAI-macOS-arm64.dmg`.
+2. Drag `KENSEKAI.app` into `Applications`.
+3. Open KENSEKAI from `Applications`.
+
+The app includes Python and the emotion recognition model. This test build is not notarized, so macOS may show a security warning.
+
+### Run from source
 
 Python 3.11 is recommended. All required packages are listed in `requirements.txt`.
 
