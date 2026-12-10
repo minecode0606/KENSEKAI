@@ -13,7 +13,7 @@ from scenes.festival import FestivalScene
 from scenes.ending import EndingScene
 from scenes.credits import CreditsScene
 
-BOOTH_PASS = 5
+BOOTH_PASS = 6
  
 class Game:
     def __init__(self, camera_index=0):
