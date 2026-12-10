@@ -83,7 +83,6 @@ class Booth:
         r.text(self.TITLE, (640, 122), 33, bold=True, center=True)
         if self.done:
             r.text('부스 운영 시간이 끝났습니다.', (640, 300), 40, bold=True, center=True)
-            r.text('스토리 엔딩은 누적 표정 판정으로 결정됩니다.', (640, 402), 23, center=True)
             r.button(DONE_BUTTON, '스토리 계속', mouse, primary=True)
             return
         r.text(f'남은 시간 {self.remaining:.1f}초   |   {self.index}/{self.MAX_TASKS}', (245, 165), 22)

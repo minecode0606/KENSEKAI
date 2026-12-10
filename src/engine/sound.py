@@ -20,7 +20,8 @@ SFX_PART = {
     '연락처를 획득했습니다': 'notify',
     '채팅방에 초대되었습니다': 'notify',
 }
-FESTIVAL_START = {'happy': 1098, 'sad': 1346, 'anxious': 1669}
+SFX_MAXTIME = {'shutter': 600}
+BGM_START = {'band_song': 17.0}
  
  
 def bgm_for(script, node_id):
@@ -34,8 +35,7 @@ def bgm_for(script, node_id):
     if name == 'club_interview':
         return 'title' if node_id >= 880 else 'interview'
     if name.startswith('festival_'):
-        route = name.removeprefix('festival_')
-        return 'festival' if node_id >= FESTIVAL_START.get(route, 0) else 'tour_' + route
+        return 'tour_' + name.removeprefix('festival_')
     if name.startswith('ending_'):
         return 'end_' + name.removeprefix('ending_')
     return None
@@ -73,10 +73,10 @@ class Sound:
         if not path.exists():
             return
         try:
-            pygame.mixer.music.fadeout(400)
             pygame.mixer.music.load(str(path))
             pygame.mixer.music.set_volume(self.BGM_VOLUME)
-            pygame.mixer.music.play(-1, fade_ms=800)
+            start = BGM_START.get(name, 0)
+            pygame.mixer.music.play(-1, start=start, fade_ms=0 if start else 800)
             self.current = name
         except pygame.error as error:
             print('BGM error:', error)
@@ -93,12 +93,14 @@ class Sound:
                     print('SFX error:', error)
             self.cache[name] = sound
         return self.cache[name]
- 
+
     def sfx(self, name, loops=0):
         if not self.enabled or not name:
             return None
         sound = self.load(name)
-        return sound.play(loops=loops) if sound else None
+        if not sound:
+            return None
+        return sound.play(loops=loops, maxtime = SFX_MAXTIME.get(name, 0))
  
     def start_tick(self):
         if self.tick_channel is None:

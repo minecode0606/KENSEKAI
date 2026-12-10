@@ -166,6 +166,7 @@ class StoryScene:
             self.minigame.update()
             if self.minigame.confirm:
                 self.app.state['booth_score'] = self.minigame.score
+                self.app.state['booth_correct'] = self.minigame.correct
                 self.minigame = None
                 self.move(checkpoint=True)
             return
