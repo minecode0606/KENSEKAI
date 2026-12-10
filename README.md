@@ -8,9 +8,7 @@ A visual novel set at KENTECH (Korea Institute of Energy Technology) where the s
 > The game is in Korean.
 
 <p align="center">
-  <img src="docs/screenshots/title.png" width="32%">
-  <img src="docs/screenshots/dialogue.png" width="32%">
-  <img src="docs/screenshots/emotion.png" width="32%">
+  <img src="assets/title.png" alt="KENSEKAI title screen" width="100%">
 </p>
 
 ## Emotion System
