@@ -12,7 +12,8 @@ from scenes.club_interview import ClubInterviewScene
 from scenes.festival import FestivalScene
 from scenes.ending import EndingScene
 from scenes.credits import CreditsScene
- 
+
+BOOTH_PASS = 5
  
 class Game:
     def __init__(self, camera_index=0):
@@ -43,7 +44,7 @@ class Game:
     def new_game(self, camera=False):
         self.stop_camera()
         self.state = {
-            'exam_score': 0, 'booth_score': 0,
+            'exam_score': 0, 'booth_score': 0, 'booth_correct': 0,
             'campus_tour_emotion': None, 'festival_emotion': None,
             'final_emotion': None, 'selected_character': None,
             'route_sources': {}, 'emotion_counts': {},
@@ -74,6 +75,8 @@ class Game:
         self.scene = EmotionBranchScene(self, key, destination, counts, route)
  
     def set_route(self, key, destination, route, source):
+        if key == 'final_emotion' and route == 'anxious' and self.state.get('booth_correct', 0) >= BOOTH_PASS:
+            route = 'happy'
         self.state[key] = route
         self.state['route_sources'][key] = source
         if destination == 'ending':
